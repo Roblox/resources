@@ -100,7 +100,10 @@ function StickerPatternToolUI.new(
 
 	table.insert(componentsList, scrollingFrame)
 
-	self.panel = Panel.createComponentFrame("Pattern", onClosePanelCallback, onDeleteCallback, componentsList)
+	self.panel = Panel.createComponentFrame("Pattern", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, componentsList)
 	self.panel.Name = "PatternStickerToolPanel"
 
 	self:Close()

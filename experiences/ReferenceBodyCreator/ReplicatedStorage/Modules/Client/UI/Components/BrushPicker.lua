@@ -47,8 +47,8 @@ function BrushPicker:AddBrushTile(index: number, brushInfo: BrushCardInfo)
 	local thumbnail, icon = BaseTile.createComponentFrame(brushInfo.previewImageId, onActivated)
 	thumbnail.Name = "BrushPickerThumbnail"
 	thumbnail.LayoutOrder = 1
-	-- BaseTile forces a square (1:1) aspect; the BrushPickerThumbnail tag drives a
-	-- high-priority style rule that overrides it back to the 68x46 thumbnail aspect.
+	-- BaseTile defaults to a square aspect ratio; BrushPickerThumbnail overrides
+	-- it to the desired rectangular ratio.
 	StyleUtils.AddStyleTag(thumbnail, StyleConsts.tags.BrushPickerThumbnail)
 	thumbnail.Parent = tile
 

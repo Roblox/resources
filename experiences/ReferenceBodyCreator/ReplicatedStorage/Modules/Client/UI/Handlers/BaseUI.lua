@@ -31,7 +31,7 @@ local PreviewUI = require(Handlers.PreviewUI)
 local BaseUI = {}
 BaseUI.__index = BaseUI
 
-function BaseUI.new(manager, fabricTool, stickerTool, stampTool, brushTool, kitbashTool, previewTool, layerTool)
+function BaseUI.new(manager, tools)
 	local self = {}
 	setmetatable(self, BaseUI)
 
@@ -65,23 +65,23 @@ function BaseUI.new(manager, fabricTool, stickerTool, stampTool, brushTool, kitb
 	self.style = StyleSheet.new()
 	self.style:LinkGui(self.screenGui)
 
-	if stickerTool then
-		stickerTool:ConnectHandlesToStyle(self.style)
+	if tools.stickerTool then
+		tools.stickerTool:ConnectHandlesToStyle(self.style)
 	end
-	if stampTool then
-		stampTool:ConnectHandlesToStyle(self.style)
+	if tools.stampTool then
+		tools.stampTool:ConnectHandlesToStyle(self.style)
 	end
-	kitbashTool:ConnectHandlesToStyle(self.style)
+	tools.kitbashTool:ConnectHandlesToStyle(self.style)
 
 	self.TopBarUI = TopBarUI.new(self, manager)
 	self.ResetEditsModalUI = ResetEditsModalUI.new(self, manager)
 	self.AccessoryAdjustmentModalUI = AccessoryAdjustmentModalUI.new(self, manager)
-	if stampTool then
+	if tools.stampTool then
 		-- The stamp bake modal only exists during makeup, where the stamp tool is present.
 		self.StampBakeModalUI = StampBakeModalUI.new(self, manager)
 	end
-	self.EditingUI = EditingUI.new(self, manager, fabricTool, stickerTool, stampTool, brushTool, kitbashTool, layerTool)
-	self.PreviewUI = PreviewUI.new(self, manager, previewTool)
+	self.EditingUI = EditingUI.new(self, manager, tools)
+	self.PreviewUI = PreviewUI.new(self, manager, tools.previewTool)
 
 	return self
 end

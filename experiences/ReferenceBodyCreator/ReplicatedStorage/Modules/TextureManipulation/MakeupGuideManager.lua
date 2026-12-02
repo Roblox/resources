@@ -15,9 +15,9 @@ local MakeupProjectionUtils = require(Modules:WaitForChild("MeshManipulation"):W
 local HEAD_PART_NAME = "Head"
 
 local GUIDE_ASSET_IDS: { [string]: string } = {
-	[Constants.MAKEUP_ASSET_TYPES.Face] = "rbxassetid://97074796080001",
-	[Constants.MAKEUP_ASSET_TYPES.Eyes] = "rbxassetid://76063788745016",
-	[Constants.MAKEUP_ASSET_TYPES.Lips] = "rbxassetid://92080138105208",
+	[Constants.MAKEUP_ASSET_TYPES.Face] = "rbxassetid://136205465408072",
+	[Constants.MAKEUP_ASSET_TYPES.Eyes] = "rbxassetid://73088380755550",
+	[Constants.MAKEUP_ASSET_TYPES.Lips] = "rbxassetid://107553435903836",
 }
 
 local MakeupGuideManager = {}

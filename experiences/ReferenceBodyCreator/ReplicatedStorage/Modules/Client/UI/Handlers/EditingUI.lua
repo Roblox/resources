@@ -1335,7 +1335,7 @@ function EditingUI:getDefaultSliderVal(brushId)
 	return (defaultSize - minSize) / (maxSize - minSize)
 end
 
-function EditingUI.new(baseUI, manager, fabricTool, stickerTool, stampTool, brushTool, kitbashTool, layerTool)
+function EditingUI.new(baseUI, manager, tools)
 	local self = {}
 	setmetatable(self, EditingUI)
 
@@ -1346,16 +1346,16 @@ function EditingUI.new(baseUI, manager, fabricTool, stickerTool, stampTool, brus
 	self.inputManager = manager:GetInputManager()
 	self.style = baseUI.style
 
-	self.fabricTool = fabricTool
-	self.stickerTool = stickerTool
-	self.stampTool = stampTool
-	self.brushTool = brushTool
-	self.kitbashTool = kitbashTool
-	self.layerTool = layerTool
-	self.previewAccessoryTool = manager.previewAccessoryTool
+	self.fabricTool = tools.fabricTool
+	self.stickerTool = tools.stickerTool
+	self.stampTool = tools.stampTool
+	self.brushTool = tools.brushTool
+	self.kitbashTool = tools.kitbashTool
+	self.layerTool = tools.layerTool
+	self.previewAccessoryTool = tools.previewAccessoryTool
 
 	self.sliderValuesByContext = { default = {}, makeupAccessory = {} }
-	local sizeContext = if brushTool.modelInfo.blankData.isMakeupAccessory then "makeupAccessory" else "default"
+	local sizeContext = if self.brushTool.modelInfo.blankData.isMakeupAccessory then "makeupAccessory" else "default"
 	self.lastSliderValueById = self.sliderValuesByContext[sizeContext]
 
 	-- Setup screen gui

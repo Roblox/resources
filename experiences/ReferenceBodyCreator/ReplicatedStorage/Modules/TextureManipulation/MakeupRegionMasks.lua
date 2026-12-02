@@ -13,7 +13,7 @@ local Constants = require(Config:WaitForChild("Constants"))
 local MakeupRegionMasks = {}
 
 local REGION_ASSET_IDS: { [string]: string } = {
-	[Constants.MAKEUP_ASSET_TYPES.Face] = "rbxassetid://127838549635683",
+	[Constants.MAKEUP_ASSET_TYPES.Face] = "rbxassetid://117343639969922",
 	[Constants.MAKEUP_ASSET_TYPES.Eyes] = "rbxassetid://93404713470721",
 	[Constants.MAKEUP_ASSET_TYPES.Lips] = "rbxassetid://114194999975463",
 }

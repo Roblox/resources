@@ -39,12 +39,11 @@ function StampToolUI.new(
 	local grid = self:createStickerGridComponent()
 	grid.Parent = scrollingFrame
 
-	self.panel = Panel.createComponentFrame(
-		"Stamps",
-		onClosePanelCallback,
-		nil, -- stamp panel has no trash/delete icon
-		{ scrollingFrame }
-	)
+	self.panel = Panel.createComponentFrame("Stamps", {
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "StampToolPanel"
 
 	self:Close()

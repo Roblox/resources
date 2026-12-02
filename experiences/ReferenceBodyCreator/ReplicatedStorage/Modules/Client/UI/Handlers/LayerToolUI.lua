@@ -235,7 +235,11 @@ function LayerToolUI.new(
 		sectionFrame.Parent = scrollingFrame
 	end
 
-	self.panel = Panel.createComponentFrame("Creation Layers", onClosePanelCallback, nil, { scrollingFrame })
+	self.panel = Panel.createComponentFrame("Creation Layers", {
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "LayerToolPanel"
 
 	self:Close()

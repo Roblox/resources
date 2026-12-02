@@ -12,6 +12,21 @@ local HistoryEditActions =
 local ActionQueue = {}
 ActionQueue.__index = ActionQueue
 
+local function summarizeBuffers(value: any): any
+	if typeof(value) == "buffer" then
+		return string.format("<buffer: %d bytes>", buffer.len(value))
+	elseif type(value) == "table" then
+		-- Copy nested metadata so logging never changes the queued action.
+		local summary = {}
+		for key, child in value do
+			summary[key] = summarizeBuffers(child)
+		end
+		return summary
+	end
+
+	return value
+end
+
 function ActionQueue.new(player: Player)
 	local self = setmetatable({}, ActionQueue)
 
@@ -55,7 +70,7 @@ function ActionQueue:ProcessQueue()
 					.. " with actionType "
 					.. action.actionType
 			)
-			warn("Action Metadata:", HttpService:JSONEncode(action.actionMetaData))
+			warn("Action Metadata:", HttpService:JSONEncode(summarizeBuffers(action.actionMetaData)))
 			continue
 		end
 

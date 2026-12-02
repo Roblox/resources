@@ -194,8 +194,12 @@ function ExampleUI:SetupPanel(panelParent: Frame)
 	end
 
 	-- Then we create the panel, passing in the components.
-	self.panel =
-		Panel.createComponentFrame("Example Panel", onClosePanelCallback, onDeleteCallback, { pillbarToolFrame })
+	self.panel = Panel.createComponentFrame("Example Panel", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		pillbarToolFrame,
+	})
 	-- The panel component doesn't have any internal state, so the component
 	-- frame is the same as the panel itself. You can tell because the component
 	-- is called with a `.createComponentFrame()` method instead of `.new()`.

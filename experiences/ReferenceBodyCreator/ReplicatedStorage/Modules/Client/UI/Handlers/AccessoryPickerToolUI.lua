@@ -56,14 +56,15 @@ function AccessoryPickerToolUI.new(
 		end
 	end
 
-	self.panel = Panel.createComponentFrame(
-		"Accessory Catalog",
-		onClosePanelCallback,
-		onDeleteActiveCategory,
-		{ self.scrollingFrame }
-	)
+	local panel, headerButtons = Panel.createComponentFrame("Accessory Catalog", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteActiveCategory },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		self.scrollingFrame,
+	})
+	self.panel = panel
 	self.panel.Name = "AccessoryPickerToolPanel"
-	self.trashButton = self.panel.PanelHeaderBar.IconFrame.TrashButton
+	self.trashButton = headerButtons[1]
 	self.trashButton.Visible = false
 	self.thumbnailCache = Instance.new("Folder")
 	self.thumbnailCache.Name = "ThumbnailCache"

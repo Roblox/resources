@@ -42,7 +42,10 @@ function AccessoryCustomizeToolUI.new(
 	StyleUtils.AddStyleTag(bannerFrame, StyleConsts.tags.BannerEmphasis)
 	StyleUtils.AddStyleTag(bannerFrame, StyleConsts.tags.BannerCompact)
 	bannerFrame.Parent = self.scrollingFrame
-	self.panel = Panel.createComponentFrame("Customize", onClosePanelCallback, onDeleteCallback, {
+	self.panel = Panel.createComponentFrame("Customize", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
 		self.scrollingFrame,
 	})
 	self.panel.Name = "AccessoryCustomizeToolPanel"

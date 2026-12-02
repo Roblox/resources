@@ -14,7 +14,9 @@ local IconButton = require(Components:WaitForChild("IconButton"))
 
 local Panel = {}
 
-local function createHeaderBar(title, onClose, onTrash)
+export type ButtonInfo = IconButton.IconButtonInfo
+
+local function createHeaderBar(title: string, buttonInfos: { ButtonInfo })
 	local headerBar = Instance.new("Frame")
 	headerBar.Name = "PanelHeaderBar"
 	StyleUtils.AddStyleTag(headerBar, StyleConsts.tags.PanelHeader)
@@ -30,23 +32,19 @@ local function createHeaderBar(title, onClose, onTrash)
 	iconsFrame.Parent = headerBar
 	iconsFrame.Name = "IconFrame"
 
-	if onTrash then
-		local trashButton = IconButton.createComponentFrame(StyleConsts.icons.Delete, onTrash)
-		trashButton.Name = "TrashButton"
-		trashButton.Parent = iconsFrame
-		trashButton.LayoutOrder = 3
-		StyleUtils.AddStyleTag(trashButton, StyleConsts.tags.MediumIconButton)
+	local buttons = {}
+	for i, buttonInfo in buttonInfos do
+		local button = IconButton.createComponentFrame(buttonInfo.iconId, buttonInfo.callback)
+		button.Parent = iconsFrame
+		button.LayoutOrder = i
+		StyleUtils.AddStyleTag(button, StyleConsts.tags.MediumIconButton)
+		buttons[i] = button
 	end
 
-	local closeButton = IconButton.createComponentFrame(StyleConsts.icons.XButton, onClose)
-	closeButton.Parent = iconsFrame
-	closeButton.LayoutOrder = 4
-	StyleUtils.AddStyleTag(closeButton, StyleConsts.tags.MediumIconButton)
-
-	return headerBar
+	return headerBar, buttons
 end
 
-function Panel.createComponentFrame(title, onClose, onTrash, toolFrames: { GuiObject })
+function Panel.createComponentFrame(title: string, buttonInfos: { ButtonInfo }, toolFrames: { GuiObject })
 	local self = {}
 	setmetatable(self, Panel)
 
@@ -56,7 +54,7 @@ function Panel.createComponentFrame(title, onClose, onTrash, toolFrames: { GuiOb
 	-- Most styling is done via StyleSheets -- see UI/Style.lua
 	StyleUtils.AddStyleTag(self.panel, StyleConsts.tags.Panel)
 
-	local headerBar = createHeaderBar(title, onClose, onTrash)
+	local headerBar, buttons = createHeaderBar(title, buttonInfos)
 	headerBar.Parent = self.panel
 
 	local toolsContainer = Instance.new("Frame")
@@ -68,7 +66,7 @@ function Panel.createComponentFrame(title, onClose, onTrash, toolFrames: { GuiOb
 	end
 	toolsContainer.Parent = self.panel
 
-	return self.panel
+	return self.panel, buttons
 end
 
 return Panel

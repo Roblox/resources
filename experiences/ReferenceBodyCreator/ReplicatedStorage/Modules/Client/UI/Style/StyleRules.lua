@@ -18,7 +18,7 @@ local styleTokens = StyleConsts.styleTokens
 local fontTokens = StyleConsts.fontTokens
 local themeTokens = StyleThemes.themeTokens
 
--- Rules that, generally, we want to apply to all components for convenience.
+-- Shared defaults that component-specific rules can override.
 local DEFAULT_RULES = {
 	-- General
 	["TextLabel"] = {
@@ -37,6 +37,31 @@ local DEFAULT_RULES = {
 		TopImage = styleTokens.ScrollBarImages.Top,
 		MidImage = styleTokens.ScrollBarImages.Middle,
 		BottomImage = styleTokens.ScrollBarImages.Bottom,
+	},
+
+	-- Base tiles
+	[`.{tags.BaseTile}`] = {
+		BackgroundColor3 = styleTokens.OverMedia_200.Color3,
+		BackgroundTransparency = styleTokens.OverMedia_200.Transparency,
+		Size = UDim2.fromScale(1, 1),
+	},
+	[`.{tags.BaseTile}::UICorner, .{tags.BaseTileButton} >> ImageLabel::UICorner, .{tags.BaseTileButton} >> ViewportFrame::UICorner`] = {
+		CornerRadius = styleTokens.Radius.Medium,
+	},
+	[`.{tags.BaseTile}::UIAspectRatioConstraint`] = {
+		AspectRatio = 1,
+	},
+
+	[`.{tags.BaseTileButton}`] = {
+		Size = UDim2.fromScale(1, 1),
+		BackgroundTransparency = 1,
+		AutoButtonColor = false,
+	},
+	[`.{tags.BaseTileButton} > ImageLabel, .{tags.BaseTileButton} > ViewportFrame`] = {
+		Size = UDim2.fromScale(1, 1),
+	},
+	[`.{tags.BaseTileButton} > ViewportFrame`] = {
+		BackgroundTransparency = 1,
 	},
 }
 
@@ -740,30 +765,6 @@ local MODAL_RULES = {
 
 -- Rules for the tile grid component, which is used for sticker/kitbash selection.
 local GRID_RULES = {
-	[`.{tags.BaseTile}`] = {
-		BackgroundColor3 = styleTokens.OverMedia_200.Color3,
-		BackgroundTransparency = styleTokens.OverMedia_200.Transparency,
-		Size = UDim2.fromScale(1, 1),
-	},
-	[`.{tags.BaseTile}::UICorner, .{tags.BaseTileButton} >> ImageLabel::UICorner, .{tags.BaseTileButton} >> ViewportFrame::UICorner`] = {
-		CornerRadius = styleTokens.Radius.Medium,
-	},
-	[`.{tags.BaseTile}::UIAspectRatioConstraint`] = {
-		AspectRatio = 1,
-	},
-
-	[`.{tags.BaseTileButton}`] = {
-		Size = UDim2.fromScale(1, 1),
-		BackgroundTransparency = 1,
-		AutoButtonColor = false,
-	},
-	[`.{tags.BaseTileButton} > ImageLabel, .{tags.BaseTileButton} > ViewportFrame`] = {
-		Size = UDim2.fromScale(1, 1),
-	},
-	[`.{tags.BaseTileButton} > ViewportFrame`] = {
-		BackgroundTransparency = 1,
-	},
-
 	[`.{tags.TileGrid}`] = {
 		BackgroundTransparency = 1,
 		Size = UDim2.fromScale(1, 0),
@@ -941,6 +942,9 @@ local BRUSH_PICKER_RULES = {
 	},
 	[`.{tags.BrushPickerThumbnail}::UICorner`] = {
 		CornerRadius = styleTokens.Radius.Medium,
+	},
+	[`.{tags.BrushPickerThumbnail}::UIAspectRatioConstraint`] = {
+		AspectRatio = styleTokens.BrushPickerThumbnailSize.X.Offset / styleTokens.BrushPickerThumbnailSize.Y.Offset,
 	},
 
 	[`.{tags.BrushPickerSelectionOutline}`] = {
@@ -1615,6 +1619,9 @@ local SLIDER_RULES = {
 		Size = styleTokens.IconSize.XXLarge,
 		BackgroundTransparency = 1,
 	},
+	[`.{tags.BrushSizePreviewFrame} > .{tags.BrushSizePreviewTile}`] = {
+		BackgroundTransparency = 1,
+	},
 	[`.{tags.BrushSizePreviewTile}::UIStroke`] = {
 		Color = styleTokens.Stroke_Default.Color,
 		Transparency = styleTokens.Stroke_Default.Transparency,
@@ -1753,7 +1760,11 @@ local LAYER_TILE_RULES = {
 	},
 
 	-- Thumbnail
-	-- LayerTileThumbnail size is set in the high priority rules to override base tile.
+	[`.{tags.LayerTileThumbnail}`] = {
+		Size = styleTokens.LayerTileThumbnailSize,
+		BackgroundColor3 = styleTokens.Surface_0.Color3,
+		BackgroundTransparency = styleTokens.Surface_0.Transparency,
+	},
 	[`.{tags.LayerTileThumbnail}::UIPadding`] = {
 		PaddingTop = UDim.new(0, styleTokens.Stroke_Default.Thickness),
 		PaddingBottom = UDim.new(0, styleTokens.Stroke_Default.Thickness),
@@ -2077,20 +2088,9 @@ local HIGH_PRIORITY_RULE_MAP = {
 		BackgroundTransparency = styleTokens.Shift_200.Transparency,
 	},
 
-	-- The brush picker reuses BaseTile for its thumbnails, but needs a
-	-- non-square size. This overrides the BaseTile's aspect ratio constraint
-	[`.{tags.BrushPickerThumbnail}::UIAspectRatioConstraint`] = {
-		AspectRatio = styleTokens.BrushPickerThumbnailSize.X.Offset / styleTokens.BrushPickerThumbnailSize.Y.Offset,
-	},
-
 	-- Reduce the vertical gap between the title and brush-size slider.
 	[`.{tags.BrushSizeSliderTool} > .{tags.ToolFrame}::UIListLayout`] = {
 		Padding = styleTokens.Padding.XSmall,
-	},
-
-	-- The preview tile fills its fixed-size parent with a transparent background.
-	[`.{tags.BrushSizePreviewFrame} > .{tags.BrushSizePreviewTile}`] = {
-		BackgroundTransparency = 1,
 	},
 
 	-- Fades an icon button to signal a muted/disabled state. Higher priority than
@@ -2104,11 +2104,6 @@ local HIGH_PRIORITY_RULE_MAP = {
 		ImageTransparency = 0.6,
 	},
 
-	[`.{tags.LayerTileThumbnail}`] = {
-		Size = styleTokens.LayerTileThumbnailSize,
-		BackgroundColor3 = styleTokens.Surface_0.Color3,
-		BackgroundTransparency = styleTokens.Surface_0.Transparency,
-	},
 	[`.{tags.LayerOpacitySlider}`] = {
 		-- Keep the handle inside the panel when it is centered on the track's endpoint.
 		Size = UDim2.fromScale(1, 0),

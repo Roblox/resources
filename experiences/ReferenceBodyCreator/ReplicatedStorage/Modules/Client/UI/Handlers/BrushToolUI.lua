@@ -90,7 +90,12 @@ function BrushToolUI.new(
 	colorPickerTool.Parent = scrollingFrame
 	colorPickerTool.LayoutOrder = 4
 
-	self.panel = Panel.createComponentFrame("Paintbrush", onClosePanelCallback, onDeleteCallback, { scrollingFrame })
+	self.panel = Panel.createComponentFrame("Paintbrush", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "BrushToolPanel"
 
 	self:Close()

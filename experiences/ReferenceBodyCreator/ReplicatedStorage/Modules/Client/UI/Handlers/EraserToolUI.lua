@@ -84,7 +84,12 @@ function EraserToolUI.new(
 	opacitySliderTool.Parent = scrollingFrame
 	opacitySliderTool.LayoutOrder = 4
 
-	self.panel = Panel.createComponentFrame("Eraser", onClosePanelCallback, onDeleteCallback, { scrollingFrame })
+	self.panel = Panel.createComponentFrame("Eraser", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "EraserToolPanel"
 
 	self:Close()

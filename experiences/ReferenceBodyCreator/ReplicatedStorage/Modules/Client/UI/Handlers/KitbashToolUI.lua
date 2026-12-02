@@ -78,12 +78,13 @@ function KitbashToolUI.new(onClosePanelCallback: () -> (), onDeleteCallback: () 
 	self.scrollingFrame = scrollingFrame
 	self:SetKitbashTool(kitbashTool)
 
-	self.panel = Panel.createComponentFrame(
-		"Add-Ons",
-		onClosePanelCallback,
-		onDeleteCallback,
-		{ pieceCounterFrame, scrollingFrame }
-	)
+	self.panel = Panel.createComponentFrame("Add-Ons", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		pieceCounterFrame,
+		scrollingFrame,
+	})
 	self.panel.Name = "KitbashToolPanel"
 
 	self:Close()

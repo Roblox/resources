@@ -2,6 +2,7 @@
 	A glitter brush. Useful as an example of a random brush.
 ]]
 
+local AssetService = game:GetService("AssetService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Modules = ReplicatedStorage:WaitForChild("Modules")
@@ -33,6 +34,10 @@ local STAMP_SPACING_FACTOR = 0.6
 function GlitterBrush.new()
 	local self = BaseRandomBrush.new()
 	setmetatable(self, GlitterBrush)
+	self.mirroredEditableImages = {} :: Constants.EditableImageSet
+	for channel, image in self.editableImages do
+		self.mirroredEditableImages[channel] = AssetService:CreateEditableImage({ Size = image.Size })
+	end
 
 	return self
 end
@@ -77,6 +82,14 @@ function GlitterBrush:getBrushEIs(): Constants.EditableImageSet
 			drawCircle(images.metalness, Constants.PBR_DEFAULT_METAL_COLOR)
 			drawCircle(images.roughness, Constants.PBR_DEFAULT_ROUGH_COLOR)
 		end
+	end
+	-- The reflected projection reverses the decal's horizontal axis, so flip the
+	-- completed scatter pattern instead of drawing another set of random dots.
+	for channel, image in images do
+		self.mirroredEditableImages[channel]:DrawImageTransformed(size / 2, Vector2.new(-1, 1), 0, image, {
+			CombineType = Enum.ImageCombineType.Overwrite,
+			SamplingMode = Enum.ResamplerMode.Pixelated,
+		})
 	end
 	return images
 end

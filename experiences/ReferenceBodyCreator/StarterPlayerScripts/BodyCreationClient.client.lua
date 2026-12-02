@@ -198,16 +198,16 @@ function CreationManager.new(modelInfo: ModelInfo.ModelInfoClass, editableManage
 		end
 	end
 
-	self.baseUI = BaseUI.new(
-		self,
-		self.fabricTool,
-		self.stickerTool,
-		self.stampTool,
-		self.brushTool,
-		self.kitbashTool,
-		self.previewTool,
-		self.layerTool
-	)
+	self.baseUI = BaseUI.new(self, {
+		fabricTool = self.fabricTool,
+		stickerTool = self.stickerTool,
+		stampTool = self.stampTool,
+		brushTool = self.brushTool,
+		kitbashTool = self.kitbashTool,
+		previewTool = self.previewTool,
+		layerTool = self.layerTool,
+		previewAccessoryTool = self.previewAccessoryTool,
+	})
 
 	self.meshEditingWidgetManager =
 		MeshEditingWidgetManager.new(self.modelInfo, self.modelDisplay, self.inputManager, self.cameraManager)

@@ -63,12 +63,13 @@ function StickerToolUI.new(onClosePanelCallback: () -> (), onDeleteCallback: () 
 	local grid = self:createStickerGridComponent()
 	grid.Parent = scrollingFrame
 
-	self.panel = Panel.createComponentFrame(
-		"Stickers",
-		onClosePanelCallback,
-		onDeleteCallback,
-		{ itemSelectorFrame, scrollingFrame }
-	)
+	self.panel = Panel.createComponentFrame("Stickers", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		itemSelectorFrame,
+		scrollingFrame,
+	})
 	self.panel.Name = "StickerToolPanel"
 
 	self:Close()

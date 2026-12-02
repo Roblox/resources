@@ -144,12 +144,13 @@ function MakeupPreviewUI.new(onClosePanelCallback, modelInfo, onHeadChanged, can
 	local swatchBar = SwatchBar.createComponentFrame(onSelectSwatchColor, nil, nil, nil, Constants.PREVIEW_SKIN_TONES)
 	self.swatchTool = ToolFrame.createComponentFrame(swatchBar, "Skin Tone")
 	self.swatchTool.Visible = not self.editingPlayer
-	self.panel = Panel.createComponentFrame(
-		"Avatars",
-		onClosePanelCallback,
-		nil,
-		{ self.headGrid, self.previewTools, self.swatchTool }
-	)
+	self.panel = Panel.createComponentFrame("Avatars", {
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		self.headGrid,
+		self.previewTools,
+		self.swatchTool,
+	})
 	self.panel.Name = "MakeupPreviewPanel"
 	self:Close()
 	return self

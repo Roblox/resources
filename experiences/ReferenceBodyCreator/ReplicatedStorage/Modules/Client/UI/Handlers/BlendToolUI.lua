@@ -76,7 +76,12 @@ function BlendToolUI.new(
 	sliderToolFrame.Parent = scrollingFrame
 	sliderToolFrame.LayoutOrder = 3
 
-	self.panel = Panel.createComponentFrame("Blend", onClosePanelCallback, onDeleteCallback, { scrollingFrame })
+	self.panel = Panel.createComponentFrame("Blend", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "BlendToolPanel"
 
 	self:Close()

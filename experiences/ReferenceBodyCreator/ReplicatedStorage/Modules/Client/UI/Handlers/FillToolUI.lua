@@ -54,7 +54,12 @@ function FillToolUI.new(
 	colorPickerTool.Parent = scrollingFrame
 	colorPickerTool.LayoutOrder = 2
 
-	self.panel = Panel.createComponentFrame("Recolor", onClosePanelCallback, onDeleteCallback, { scrollingFrame })
+	self.panel = Panel.createComponentFrame("Recolor", {
+		{ iconId = StyleConsts.icons.Delete, callback = onDeleteCallback },
+		{ iconId = StyleConsts.icons.XButton, callback = onClosePanelCallback },
+	}, {
+		scrollingFrame,
+	})
 	self.panel.Name = "FillToolPanel"
 
 	self:Close()
