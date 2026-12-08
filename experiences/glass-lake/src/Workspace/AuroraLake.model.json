@@ -1,0 +1,12 @@
+{
+  "className": "Folder",
+  "children": [
+    {
+      "name": "Surface",
+      "className": "Model",
+      "properties": {
+        "ModelStreamingMode": "Persistent"
+      }
+    }
+  ]
+}

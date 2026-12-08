@@ -1,0 +1,5 @@
+# Toolchain for this project, managed by Rokit (https://github.com/rojo-rbx/rokit).
+# Run `rokit install` after cloning.
+
+[tools]
+rojo = "rojo-rbx/rojo@7.7.0"

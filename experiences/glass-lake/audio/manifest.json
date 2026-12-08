@@ -1,0 +1,102 @@
+{
+  "glide_loop": {
+    "file": "sfx/glide_loop.wav",
+    "seconds": 4.0,
+    "loop": true,
+    "use": "Continuous while skating; scale volume and pitch with speed"
+  },
+  "push_carve_1": {
+    "file": "sfx/push_carve_1.wav",
+    "seconds": 0.5,
+    "loop": false,
+    "use": "One per push; pick a random variant, vary pitch/volume per style"
+  },
+  "push_carve_2": {
+    "file": "sfx/push_carve_2.wav",
+    "seconds": 0.5,
+    "loop": false,
+    "use": "One per push; pick a random variant, vary pitch/volume per style"
+  },
+  "push_carve_3": {
+    "file": "sfx/push_carve_3.wav",
+    "seconds": 0.5,
+    "loop": false,
+    "use": "One per push; pick a random variant, vary pitch/volume per style"
+  },
+  "toe_tap": {
+    "file": "sfx/toe_tap.wav",
+    "seconds": 0.3,
+    "loop": false,
+    "use": "General toe pick tap"
+  },
+  "idle_blade_check": {
+    "file": "sfx/idle_blade_check.wav",
+    "seconds": 3.933,
+    "loop": false,
+    "syncs_with": "IdleBladeCheck",
+    "use": "Start together with the IdleBladeCheck animation"
+  },
+  "idle_warm_hands": {
+    "file": "sfx/idle_warm_hands.wav",
+    "seconds": 4.267,
+    "loop": false,
+    "syncs_with": "IdleWarmHands",
+    "use": "Start together with the IdleWarmHands animation"
+  },
+  "idle_spin": {
+    "file": "sfx/idle_spin.wav",
+    "seconds": 4.867,
+    "loop": false,
+    "syncs_with": "IdleSpin",
+    "use": "Start together with the IdleSpin animation"
+  },
+  "pirouette": {
+    "file": "sfx/pirouette.wav",
+    "seconds": 4.267,
+    "loop": false,
+    "syncs_with": "ContactPirouette",
+    "use": "Start together with the ContactPirouette animation (the chime marks the bump)"
+  },
+  "ambient_wind_loop": {
+    "file": "ambient/ambient_wind_loop.wav",
+    "seconds": 60.0,
+    "loop": true,
+    "use": "Swells in and out at varying volumes, taking turns with the aurora shimmer; stereo"
+  },
+  "ambient_aurora_loop": {
+    "file": "ambient/ambient_aurora_loop.wav",
+    "seconds": 30.0,
+    "loop": true,
+    "use": "Swells in and out at varying volumes, taking turns with the wind; very quiet"
+  },
+  "ambient_ice_sing_1": {
+    "file": "ambient/ambient_ice_sing_1.wav",
+    "seconds": 7.5,
+    "loop": false,
+    "use": "Plays with a shooting star, one of the three picked at random by the server so everyone hears the same"
+  },
+  "ambient_ice_sing_2": {
+    "file": "ambient/ambient_ice_sing_2.wav",
+    "seconds": 7.5,
+    "loop": false,
+    "use": "Plays with a shooting star, one of the three picked at random by the server so everyone hears the same"
+  },
+  "ambient_ice_sing_3": {
+    "file": "ambient/ambient_ice_sing_3.wav",
+    "seconds": 7.5,
+    "loop": false,
+    "use": "Plays with a shooting star, one of the three picked at random by the server so everyone hears the same"
+  },
+  "ambient_ice_boom_1": {
+    "file": "ambient/ambient_ice_boom_1.wav",
+    "seconds": 8.0,
+    "loop": false,
+    "use": "From the direction of a relic station or another skater as it comes into view, at most every 3 minutes"
+  },
+  "ambient_ice_boom_2": {
+    "file": "ambient/ambient_ice_boom_2.wav",
+    "seconds": 8.0,
+    "loop": false,
+    "use": "From the direction of a relic station or another skater as it comes into view, at most every 3 minutes"
+  }
+}

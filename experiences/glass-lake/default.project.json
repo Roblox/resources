@@ -1,0 +1,68 @@
+{
+  "name": "glass-lake",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "$path": "src/ReplicatedFirst"
+    },
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$path": "src/ReplicatedStorage",
+      "$ignoreUnknownInstances": true
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/ServerScriptService",
+      "$ignoreUnknownInstances": true
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$path": "src/StarterPlayerScripts"
+      }
+    },
+
+    "Workspace": {
+      "$className": "Workspace",
+      "$path": "src/Workspace",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamOutBehavior": "Opportunistic",
+        "StreamingIntegrityMode": "PauseOutsideLoadedArea"
+      }
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$path": "src/Lighting",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "ClockTime": 17.9,
+        "GeographicLatitude": 0,
+        "Brightness": 2,
+        "ExposureCompensation": 0,
+        "Ambient": [0.156863, 0.141176, 0.235294],
+        "OutdoorAmbient": [0.372549, 0.345098, 0.490196],
+        "ColorShift_Top": [1, 0.72549, 0.588235],
+        "ColorShift_Bottom": [0.235294, 0.27451, 0.54902],
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "GlobalShadows": true
+      }
+    },
+
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$properties": {
+        "Use2022Materials": true
+      }
+    }
+  }
+}

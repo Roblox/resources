@@ -1,0 +1,49 @@
+{
+  "owner": { "creatorType": "User", "creatorId": 2817396195 },
+  "animations": {
+    "SkateWalk": 117303953471327,
+    "SkateRun": 82396474658640,
+    "SkateWalk_Speed": 74975921041369,
+    "SkateRun_Speed": 139047442408744,
+    "SkateWalk_Casual": 73092341463680,
+    "SkateRun_Casual": 115881617682298,
+    "SkateWalk_Showtime": 99612292260091,
+    "SkateRun_Showtime": 83076297002633,
+    "SkateSprint_Graceful": 136787815187019,
+    "SkateSprint_Speed": 106411503927239,
+    "SkateSprint_Casual": 117097933997564,
+    "SkateSprint_Showtime": 113920755737022,
+    "JumpPirouette_Graceful": 96966076872370,
+    "JumpPirouette_Speed": 125701651097589,
+    "JumpPirouette_Casual": 103706107333612,
+    "JumpPirouette_Showtime": 114597419952289,
+    "IdleBladeCheck": 107254661309335,
+    "IdleWarmHands": 112900552717622,
+    "IdleSpin": 137519711529488,
+    "ContactPirouette": 134427475328275
+  },
+  "sounds": {
+    "glide_loop": 109336567011181,
+    "push_carve_1": 129595123382321,
+    "push_carve_2": 100312680758307,
+    "push_carve_3": 123091709559176,
+    "toe_tap": 80809241435250,
+    "idle_blade_check": 104787520867127,
+    "idle_warm_hands": 86102698079543,
+    "idle_spin": 104430743670524,
+    "pirouette": 115779171060122,
+    "ambient_wind_loop": 112833351499268,
+    "ambient_aurora_loop": 77400824004257,
+    "ambient_ice_sing_1": 111573227626766,
+    "ambient_ice_sing_2": 101527945929599,
+    "ambient_ice_sing_3": 85450826143215,
+    "ambient_ice_boom_1": 132427985153154,
+    "ambient_ice_boom_2": 133091396907699
+  },
+  "images": {
+    "style_preview_Graceful": 82755499701255,
+    "style_preview_Speed": 102803520337716,
+    "style_preview_Casual": 117323114800236,
+    "style_preview_Showtime": 117758169541428
+  }
+}

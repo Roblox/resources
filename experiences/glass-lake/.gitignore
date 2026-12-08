@@ -1,0 +1,26 @@
+# Rojo build output and place files
+/build/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor tooling
+sourcemap.json
+
+# Generated asset previews from tools/
+/tools/out/
+
+# Generated audio: audio/make_sounds.py rebuilds the WAVs; the sound board is for auditioning
+/audio/sfx/
+/audio/ambient/
+/audio/review/
+/audio/SoundBoard*
+
+# Blender pipeline caches, review renders, and Blender's automatic backups
+__pycache__/
+*.pyc
+/blender/review/
+*.blend1
+
+.DS_Store
