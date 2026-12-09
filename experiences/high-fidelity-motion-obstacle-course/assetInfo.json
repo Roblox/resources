@@ -1,0 +1,10 @@
+{
+  "production": {
+    "universeId": 10781121847,
+    "placeId": 99968606128588
+  },
+  "staging": {
+    "universeId": 0,
+    "placeId": 0
+  }
+}
