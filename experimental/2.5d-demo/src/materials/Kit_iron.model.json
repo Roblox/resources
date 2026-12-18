@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Metal",
+    "StudsPerTile": 6.4,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://86352538730863",
+    "NormalMap": "rbxassetid://85188853842275",
+    "RoughnessMap": "rbxassetid://99030747206591"
+  }
+}

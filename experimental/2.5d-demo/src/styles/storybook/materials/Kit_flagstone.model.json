@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Pavement",
+    "StudsPerTile": 25.6,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://121146832683517",
+    "NormalMap": "rbxassetid://103667860708094",
+    "RoughnessMap": "rbxassetid://113018125064464"
+  }
+}

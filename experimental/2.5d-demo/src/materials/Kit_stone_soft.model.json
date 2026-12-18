@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Limestone",
+    "StudsPerTile": 6.4,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://110722067739008",
+    "NormalMap": "rbxassetid://79510258957015",
+    "RoughnessMap": "rbxassetid://132785870879528"
+  }
+}

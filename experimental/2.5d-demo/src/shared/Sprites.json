@@ -1,0 +1,3100 @@
+{
+  "about": "Character sprite sheets, read by src/client/SpriteView. Each character: cell (art pixels, width and height), scale (the whole-number pre-scale of its sheets), foot (the foot pixel in a cell), studsPerPixel (world size of one art pixel), facings (sheet rows, top first; RS draws LS mirrored), lightInfluence and brightness (the field billboard's: 0.3 and 0.6 keep the sun and the bloom off the sprites), shadowStuds, and clips (sheet, frames, fps; a sheet holds one clip, frames along a row). images: the uploaded image id of each clip's sheet (billboards and busts), each atlas (the prefabs' texture packs) and the shadow blob; the lit-quad sheets the atlases are packed from (quad, battleQuad, each clip's normal) stay source files.",
+  "player": "warrior",
+  "characters": {
+    "farmer": {
+      "cell": [
+        64,
+        64
+      ],
+      "scale": 2,
+      "foot": [
+        32,
+        61
+      ],
+      "studsPerPixel": 0.1,
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "shadowStuds": 2,
+      "clips": {
+        "idle": {
+          "sheet": "farmer_idle",
+          "frames": 1,
+          "fps": 1,
+          "normal": "farmer_idle_n"
+        },
+        "walk": {
+          "sheet": "farmer_walk",
+          "frames": 6,
+          "fps": 8,
+          "normal": "farmer_walk_n"
+        }
+      },
+      "quad": {
+        "scale": 4,
+        "clips": {
+          "idle": {
+            "frames": 1,
+            "columns": 1,
+            "rows": 1,
+            "sheets": {
+              "FR": {
+                "color": "farmer_idle_FR",
+                "normal": "farmer_idle_FR_n"
+              },
+              "BK": {
+                "color": "farmer_idle_BK",
+                "normal": "farmer_idle_BK_n"
+              },
+              "LS": {
+                "color": "farmer_idle_LS",
+                "normal": "farmer_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "frames": 6,
+            "columns": 3,
+            "rows": 2,
+            "sheets": {
+              "FR": {
+                "color": "farmer_walk_FR",
+                "normal": "farmer_walk_FR_n"
+              },
+              "BK": {
+                "color": "farmer_walk_BK",
+                "normal": "farmer_walk_BK_n"
+              },
+              "LS": {
+                "color": "farmer_walk_LS",
+                "normal": "farmer_walk_LS_n"
+              }
+            }
+          }
+        }
+      },
+      "atlas": {
+        "color": "farmer_atlas",
+        "normal": "farmer_atlas_n",
+        "layout": "8x3",
+        "pack": 106765065065930
+      }
+    },
+    "goblin_mage": {
+      "cell": [
+        64,
+        64
+      ],
+      "scale": 2,
+      "foot": [
+        32,
+        61
+      ],
+      "studsPerPixel": 0.1,
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "goblin_mage_idle_n",
+          "sheet": "goblin_mage_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "goblin_mage_walk_n",
+          "sheet": "goblin_mage_walk"
+        }
+      },
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "shadowStuds": 2,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "goblin_mage_idle_BK",
+                "normal": "goblin_mage_idle_BK_n"
+              },
+              "FR": {
+                "color": "goblin_mage_idle_FR",
+                "normal": "goblin_mage_idle_FR_n"
+              },
+              "LS": {
+                "color": "goblin_mage_idle_LS",
+                "normal": "goblin_mage_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "goblin_mage_walk_BK",
+                "normal": "goblin_mage_walk_BK_n"
+              },
+              "FR": {
+                "color": "goblin_mage_walk_FR",
+                "normal": "goblin_mage_walk_FR_n"
+              },
+              "LS": {
+                "color": "goblin_mage_walk_LS",
+                "normal": "goblin_mage_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "atlas": {
+        "color": "goblin_mage_atlas",
+        "normal": "goblin_mage_atlas_n",
+        "layout": "8x3",
+        "pack": 74349649708208
+      }
+    },
+    "archer_battle": {
+      "cell": [
+        64,
+        64
+      ],
+      "scale": 2,
+      "foot": [
+        32,
+        61
+      ],
+      "studsPerPixel": 0.1,
+      "facings": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "clips": {
+        "battle": {
+          "sheet": "archer_battle_battle",
+          "frames": 8,
+          "fps": 6,
+          "normal": "archer_battle_battle_n"
+        }
+      },
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "shadowStuds": 2,
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 7,
+            "frame": 1,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 0,
+            "frame": 2,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 1,
+            "frame": 3,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 2,
+            "frame": 4,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 3,
+            "frame": 5,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 4,
+            "frame": 0,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 5,
+            "frame": 1,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 6,
+            "frame": 2,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 7,
+            "frame": 3,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 0,
+            "frame": 4,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 1,
+            "frame": 5,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 2,
+            "frame": 0,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 3,
+            "frame": 1,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 4,
+            "frame": 2,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 5,
+            "frame": 3,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 6,
+            "frame": 4,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 7,
+            "frame": 5,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 2,
+            "frame": 4,
+            "page": 3,
+            "row": 4
+          },
+          {
+            "column": 3,
+            "frame": 5,
+            "page": 3,
+            "row": 4
+          },
+          {
+            "column": 4,
+            "frame": 2,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 5,
+            "frame": 3,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 6,
+            "frame": 4,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 0,
+            "frame": 5,
+            "page": 1,
+            "row": 5
+          },
+          {
+            "column": 1,
+            "frame": 0,
+            "page": 2,
+            "row": 5
+          },
+          {
+            "column": 2,
+            "frame": 1,
+            "page": 2,
+            "row": 5
+          },
+          {
+            "column": 3,
+            "frame": 1,
+            "page": 3,
+            "row": 5
+          },
+          {
+            "column": 4,
+            "frame": 5,
+            "page": 2,
+            "row": 5
+          }
+        ],
+        "mirror": false,
+        "pages": [
+          {
+            "color": "archer_battle_page_1",
+            "columns": 3,
+            "normal": "archer_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "archer_battle_page_2",
+            "columns": 3,
+            "normal": "archer_battle_page_2_n",
+            "rows": 2
+          },
+          {
+            "color": "archer_battle_page_3",
+            "columns": 3,
+            "normal": "archer_battle_page_3_n",
+            "rows": 2
+          },
+          {
+            "color": "archer_battle_page_4",
+            "columns": 3,
+            "normal": "archer_battle_page_4_n",
+            "rows": 2
+          },
+          {
+            "color": "archer_battle_page_5",
+            "columns": 3,
+            "normal": "archer_battle_page_5_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "atlas": {
+        "color": "archer_battle_atlas",
+        "normal": "archer_battle_atlas_n",
+        "layout": "8x5",
+        "pack": 75880943244471
+      }
+    },
+    "cleric_battle": {
+      "cell": [
+        64,
+        64
+      ],
+      "scale": 2,
+      "foot": [
+        32,
+        61
+      ],
+      "studsPerPixel": 0.1,
+      "facings": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "clips": {
+        "battle": {
+          "sheet": "cleric_battle_battle",
+          "frames": 8,
+          "fps": 6,
+          "normal": "cleric_battle_battle_n"
+        }
+      },
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "shadowStuds": 2,
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 7,
+            "frame": 1,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 0,
+            "frame": 2,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 1,
+            "frame": 3,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 2,
+            "frame": 4,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 3,
+            "frame": 5,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 4,
+            "frame": 0,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 5,
+            "frame": 1,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 0,
+            "frame": 2,
+            "page": 2,
+            "row": 3
+          },
+          {
+            "column": 1,
+            "frame": 3,
+            "page": 2,
+            "row": 3
+          },
+          {
+            "column": 2,
+            "frame": 4,
+            "page": 2,
+            "row": 3
+          },
+          {
+            "column": 3,
+            "frame": 2,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 4,
+            "frame": 3,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 5,
+            "frame": 4,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 0,
+            "frame": 5,
+            "page": 3,
+            "row": 4
+          },
+          {
+            "column": 1,
+            "frame": 0,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 2,
+            "frame": 1,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 3,
+            "frame": 2,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 4,
+            "frame": 3,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 5,
+            "frame": 4,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 6,
+            "frame": 5,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 7,
+            "frame": 0,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 0,
+            "frame": 1,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 1,
+            "frame": 2,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 2,
+            "frame": 3,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 3,
+            "frame": 4,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 4,
+            "frame": 5,
+            "page": 5,
+            "row": 5
+          }
+        ],
+        "mirror": false,
+        "pages": [
+          {
+            "color": "cleric_battle_page_1",
+            "columns": 3,
+            "normal": "cleric_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "cleric_battle_page_2",
+            "columns": 3,
+            "normal": "cleric_battle_page_2_n",
+            "rows": 2
+          },
+          {
+            "color": "cleric_battle_page_3",
+            "columns": 3,
+            "normal": "cleric_battle_page_3_n",
+            "rows": 2
+          },
+          {
+            "color": "cleric_battle_page_4",
+            "columns": 3,
+            "normal": "cleric_battle_page_4_n",
+            "rows": 2
+          },
+          {
+            "color": "cleric_battle_page_5",
+            "columns": 3,
+            "normal": "cleric_battle_page_5_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "atlas": {
+        "color": "cleric_battle_atlas",
+        "normal": "cleric_battle_atlas_n",
+        "layout": "8x5",
+        "pack": 83927804681242
+      }
+    },
+    "archer": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "archer_idle_n",
+          "sheet": "archer_idle"
+        },
+        "run": {
+          "fps": 12,
+          "frames": 6,
+          "normal": "archer_run_n",
+          "sheet": "archer_run"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "archer_walk_n",
+          "sheet": "archer_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "archer_idle_BK",
+                "normal": "archer_idle_BK_n"
+              },
+              "FR": {
+                "color": "archer_idle_FR",
+                "normal": "archer_idle_FR_n"
+              },
+              "LS": {
+                "color": "archer_idle_LS",
+                "normal": "archer_idle_LS_n"
+              }
+            }
+          },
+          "run": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "archer_run_BK",
+                "normal": "archer_run_BK_n"
+              },
+              "FR": {
+                "color": "archer_run_FR",
+                "normal": "archer_run_FR_n"
+              },
+              "LS": {
+                "color": "archer_run_LS",
+                "normal": "archer_run_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "archer_walk_BK",
+                "normal": "archer_walk_BK_n"
+              },
+              "FR": {
+                "color": "archer_walk_FR",
+                "normal": "archer_walk_FR_n"
+              },
+              "LS": {
+                "color": "archer_walk_LS",
+                "normal": "archer_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "archer_atlas",
+        "normal": "archer_atlas_n",
+        "layout": "8x5",
+        "pack": 95184941471328
+      }
+    },
+    "baker_mara": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "baker_mara_idle_n",
+          "sheet": "baker_mara_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "baker_mara_walk_n",
+          "sheet": "baker_mara_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "baker_mara_idle_BK",
+                "normal": "baker_mara_idle_BK_n"
+              },
+              "FR": {
+                "color": "baker_mara_idle_FR",
+                "normal": "baker_mara_idle_FR_n"
+              },
+              "LS": {
+                "color": "baker_mara_idle_LS",
+                "normal": "baker_mara_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "baker_mara_walk_BK",
+                "normal": "baker_mara_walk_BK_n"
+              },
+              "FR": {
+                "color": "baker_mara_walk_FR",
+                "normal": "baker_mara_walk_FR_n"
+              },
+              "LS": {
+                "color": "baker_mara_walk_LS",
+                "normal": "baker_mara_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "baker_mara_atlas",
+        "normal": "baker_mara_atlas_n",
+        "layout": "8x3",
+        "pack": 98897354257507
+      }
+    },
+    "cleric": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "cleric_idle_n",
+          "sheet": "cleric_idle"
+        },
+        "run": {
+          "fps": 12,
+          "frames": 6,
+          "normal": "cleric_run_n",
+          "sheet": "cleric_run"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "cleric_walk_n",
+          "sheet": "cleric_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "cleric_idle_BK",
+                "normal": "cleric_idle_BK_n"
+              },
+              "FR": {
+                "color": "cleric_idle_FR",
+                "normal": "cleric_idle_FR_n"
+              },
+              "LS": {
+                "color": "cleric_idle_LS",
+                "normal": "cleric_idle_LS_n"
+              }
+            }
+          },
+          "run": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "cleric_run_BK",
+                "normal": "cleric_run_BK_n"
+              },
+              "FR": {
+                "color": "cleric_run_FR",
+                "normal": "cleric_run_FR_n"
+              },
+              "LS": {
+                "color": "cleric_run_LS",
+                "normal": "cleric_run_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "cleric_walk_BK",
+                "normal": "cleric_walk_BK_n"
+              },
+              "FR": {
+                "color": "cleric_walk_FR",
+                "normal": "cleric_walk_FR_n"
+              },
+              "LS": {
+                "color": "cleric_walk_LS",
+                "normal": "cleric_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "cleric_atlas",
+        "normal": "cleric_atlas_n",
+        "layout": "8x5",
+        "pack": 99356527558075
+      }
+    },
+    "goblin_bow": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "goblin_bow_idle_n",
+          "sheet": "goblin_bow_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "goblin_bow_walk_n",
+          "sheet": "goblin_bow_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "goblin_bow_idle_BK",
+                "normal": "goblin_bow_idle_BK_n"
+              },
+              "FR": {
+                "color": "goblin_bow_idle_FR",
+                "normal": "goblin_bow_idle_FR_n"
+              },
+              "LS": {
+                "color": "goblin_bow_idle_LS",
+                "normal": "goblin_bow_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "goblin_bow_walk_BK",
+                "normal": "goblin_bow_walk_BK_n"
+              },
+              "FR": {
+                "color": "goblin_bow_walk_FR",
+                "normal": "goblin_bow_walk_FR_n"
+              },
+              "LS": {
+                "color": "goblin_bow_walk_LS",
+                "normal": "goblin_bow_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "goblin_bow_atlas",
+        "normal": "goblin_bow_atlas_n",
+        "layout": "8x3",
+        "pack": 87928046740706
+      }
+    },
+    "goblin_bow_battle": {
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 7,
+            "frame": 1,
+            "page": 2,
+            "row": 1
+          }
+        ],
+        "mirror": true,
+        "pages": [
+          {
+            "color": "goblin_bow_battle_page_1",
+            "columns": 3,
+            "normal": "goblin_bow_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "goblin_bow_battle_page_2",
+            "columns": 3,
+            "normal": "goblin_bow_battle_page_2_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "battle": {
+          "fps": 6,
+          "frames": 8,
+          "normal": "goblin_bow_battle_battle_n",
+          "sheet": "goblin_bow_battle_battle"
+        }
+      },
+      "facings": [
+        "R1"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "goblin_bow_battle_atlas",
+        "normal": "goblin_bow_battle_atlas_n",
+        "layout": "4x2",
+        "pack": 74419313560207
+      }
+    },
+    "goblin_club": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "goblin_club_idle_n",
+          "sheet": "goblin_club_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "goblin_club_walk_n",
+          "sheet": "goblin_club_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "goblin_club_idle_BK",
+                "normal": "goblin_club_idle_BK_n"
+              },
+              "FR": {
+                "color": "goblin_club_idle_FR",
+                "normal": "goblin_club_idle_FR_n"
+              },
+              "LS": {
+                "color": "goblin_club_idle_LS",
+                "normal": "goblin_club_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "goblin_club_walk_BK",
+                "normal": "goblin_club_walk_BK_n"
+              },
+              "FR": {
+                "color": "goblin_club_walk_FR",
+                "normal": "goblin_club_walk_FR_n"
+              },
+              "LS": {
+                "color": "goblin_club_walk_LS",
+                "normal": "goblin_club_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "goblin_club_atlas",
+        "normal": "goblin_club_atlas_n",
+        "layout": "8x3",
+        "pack": 71650813168510
+      }
+    },
+    "goblin_club_battle": {
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 7,
+            "frame": 1,
+            "page": 2,
+            "row": 1
+          }
+        ],
+        "mirror": true,
+        "pages": [
+          {
+            "color": "goblin_club_battle_page_1",
+            "columns": 3,
+            "normal": "goblin_club_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "goblin_club_battle_page_2",
+            "columns": 3,
+            "normal": "goblin_club_battle_page_2_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "battle": {
+          "fps": 6,
+          "frames": 8,
+          "normal": "goblin_club_battle_battle_n",
+          "sheet": "goblin_club_battle_battle"
+        }
+      },
+      "facings": [
+        "R1"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "goblin_club_battle_atlas",
+        "normal": "goblin_club_battle_atlas_n",
+        "layout": "4x2",
+        "pack": 102307867803401
+      }
+    },
+    "goblin_mage_battle": {
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 7,
+            "frame": 1,
+            "page": 2,
+            "row": 1
+          }
+        ],
+        "mirror": true,
+        "pages": [
+          {
+            "color": "goblin_mage_battle_page_1",
+            "columns": 3,
+            "normal": "goblin_mage_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "goblin_mage_battle_page_2",
+            "columns": 3,
+            "normal": "goblin_mage_battle_page_2_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "battle": {
+          "fps": 6,
+          "frames": 8,
+          "normal": "goblin_mage_battle_battle_n",
+          "sheet": "goblin_mage_battle_battle"
+        }
+      },
+      "facings": [
+        "R1"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "goblin_mage_battle_atlas",
+        "normal": "goblin_mage_battle_atlas_n",
+        "layout": "4x2",
+        "pack": 76882274571821
+      }
+    },
+    "guild_adventurer": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "guild_adventurer_idle_n",
+          "sheet": "guild_adventurer_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "guild_adventurer_walk_n",
+          "sheet": "guild_adventurer_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "guild_adventurer_idle_BK",
+                "normal": "guild_adventurer_idle_BK_n"
+              },
+              "FR": {
+                "color": "guild_adventurer_idle_FR",
+                "normal": "guild_adventurer_idle_FR_n"
+              },
+              "LS": {
+                "color": "guild_adventurer_idle_LS",
+                "normal": "guild_adventurer_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "guild_adventurer_walk_BK",
+                "normal": "guild_adventurer_walk_BK_n"
+              },
+              "FR": {
+                "color": "guild_adventurer_walk_FR",
+                "normal": "guild_adventurer_walk_FR_n"
+              },
+              "LS": {
+                "color": "guild_adventurer_walk_LS",
+                "normal": "guild_adventurer_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "guild_adventurer_atlas",
+        "normal": "guild_adventurer_atlas_n",
+        "layout": "8x3",
+        "pack": 131228982660684
+      }
+    },
+    "innkeeper": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "innkeeper_idle_n",
+          "sheet": "innkeeper_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "innkeeper_walk_n",
+          "sheet": "innkeeper_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "innkeeper_idle_BK",
+                "normal": "innkeeper_idle_BK_n"
+              },
+              "FR": {
+                "color": "innkeeper_idle_FR",
+                "normal": "innkeeper_idle_FR_n"
+              },
+              "LS": {
+                "color": "innkeeper_idle_LS",
+                "normal": "innkeeper_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "innkeeper_walk_BK",
+                "normal": "innkeeper_walk_BK_n"
+              },
+              "FR": {
+                "color": "innkeeper_walk_FR",
+                "normal": "innkeeper_walk_FR_n"
+              },
+              "LS": {
+                "color": "innkeeper_walk_LS",
+                "normal": "innkeeper_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "innkeeper_atlas",
+        "normal": "innkeeper_atlas_n",
+        "layout": "8x3",
+        "pack": 109780487619775
+      }
+    },
+    "scholar_rowan": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "scholar_rowan_idle_n",
+          "sheet": "scholar_rowan_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "scholar_rowan_walk_n",
+          "sheet": "scholar_rowan_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "scholar_rowan_idle_BK",
+                "normal": "scholar_rowan_idle_BK_n"
+              },
+              "FR": {
+                "color": "scholar_rowan_idle_FR",
+                "normal": "scholar_rowan_idle_FR_n"
+              },
+              "LS": {
+                "color": "scholar_rowan_idle_LS",
+                "normal": "scholar_rowan_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "scholar_rowan_walk_BK",
+                "normal": "scholar_rowan_walk_BK_n"
+              },
+              "FR": {
+                "color": "scholar_rowan_walk_FR",
+                "normal": "scholar_rowan_walk_FR_n"
+              },
+              "LS": {
+                "color": "scholar_rowan_walk_LS",
+                "normal": "scholar_rowan_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "scholar_rowan_atlas",
+        "normal": "scholar_rowan_atlas_n",
+        "layout": "8x3",
+        "pack": 112014188512468
+      }
+    },
+    "smith_garrick": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "smith_garrick_idle_n",
+          "sheet": "smith_garrick_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "smith_garrick_walk_n",
+          "sheet": "smith_garrick_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "smith_garrick_idle_BK",
+                "normal": "smith_garrick_idle_BK_n"
+              },
+              "FR": {
+                "color": "smith_garrick_idle_FR",
+                "normal": "smith_garrick_idle_FR_n"
+              },
+              "LS": {
+                "color": "smith_garrick_idle_LS",
+                "normal": "smith_garrick_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "smith_garrick_walk_BK",
+                "normal": "smith_garrick_walk_BK_n"
+              },
+              "FR": {
+                "color": "smith_garrick_walk_FR",
+                "normal": "smith_garrick_walk_FR_n"
+              },
+              "LS": {
+                "color": "smith_garrick_walk_LS",
+                "normal": "smith_garrick_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "smith_garrick_atlas",
+        "normal": "smith_garrick_atlas_n",
+        "layout": "8x3",
+        "pack": 108288567088899
+      }
+    },
+    "steward": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "steward_idle_n",
+          "sheet": "steward_idle"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "steward_walk_n",
+          "sheet": "steward_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "steward_idle_BK",
+                "normal": "steward_idle_BK_n"
+              },
+              "FR": {
+                "color": "steward_idle_FR",
+                "normal": "steward_idle_FR_n"
+              },
+              "LS": {
+                "color": "steward_idle_LS",
+                "normal": "steward_idle_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "steward_walk_BK",
+                "normal": "steward_walk_BK_n"
+              },
+              "FR": {
+                "color": "steward_walk_FR",
+                "normal": "steward_walk_FR_n"
+              },
+              "LS": {
+                "color": "steward_walk_LS",
+                "normal": "steward_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "steward_atlas",
+        "normal": "steward_atlas_n",
+        "layout": "8x3",
+        "pack": 83238919556462
+      }
+    },
+    "warrior": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "warrior_idle_n",
+          "sheet": "warrior_idle"
+        },
+        "run": {
+          "fps": 12,
+          "frames": 6,
+          "normal": "warrior_run_n",
+          "sheet": "warrior_run"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "warrior_walk_n",
+          "sheet": "warrior_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "warrior_idle_BK",
+                "normal": "warrior_idle_BK_n"
+              },
+              "FR": {
+                "color": "warrior_idle_FR",
+                "normal": "warrior_idle_FR_n"
+              },
+              "LS": {
+                "color": "warrior_idle_LS",
+                "normal": "warrior_idle_LS_n"
+              }
+            }
+          },
+          "run": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "warrior_run_BK",
+                "normal": "warrior_run_BK_n"
+              },
+              "FR": {
+                "color": "warrior_run_FR",
+                "normal": "warrior_run_FR_n"
+              },
+              "LS": {
+                "color": "warrior_run_LS",
+                "normal": "warrior_run_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "warrior_walk_BK",
+                "normal": "warrior_walk_BK_n"
+              },
+              "FR": {
+                "color": "warrior_walk_FR",
+                "normal": "warrior_walk_FR_n"
+              },
+              "LS": {
+                "color": "warrior_walk_LS",
+                "normal": "warrior_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "warrior_atlas",
+        "normal": "warrior_atlas_n",
+        "layout": "8x5",
+        "pack": 98155339201534
+      }
+    },
+    "warrior_battle": {
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 0,
+            "frame": 1,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 1,
+            "frame": 2,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 2,
+            "frame": 3,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 3,
+            "frame": 4,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 4,
+            "frame": 5,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 5,
+            "frame": 0,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 0,
+            "frame": 1,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 1,
+            "frame": 2,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 2,
+            "frame": 3,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 3,
+            "frame": 4,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 4,
+            "frame": 5,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 5,
+            "frame": 0,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 6,
+            "frame": 1,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 7,
+            "frame": 2,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 0,
+            "frame": 3,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 1,
+            "frame": 4,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 2,
+            "frame": 5,
+            "page": 5,
+            "row": 5
+          },
+          {
+            "column": 3,
+            "frame": 0,
+            "page": 6,
+            "row": 5
+          }
+        ],
+        "mirror": false,
+        "pages": [
+          {
+            "color": "warrior_battle_page_1",
+            "columns": 3,
+            "normal": "warrior_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "warrior_battle_page_2",
+            "columns": 3,
+            "normal": "warrior_battle_page_2_n",
+            "rows": 2
+          },
+          {
+            "color": "warrior_battle_page_3",
+            "columns": 3,
+            "normal": "warrior_battle_page_3_n",
+            "rows": 2
+          },
+          {
+            "color": "warrior_battle_page_4",
+            "columns": 3,
+            "normal": "warrior_battle_page_4_n",
+            "rows": 2
+          },
+          {
+            "color": "warrior_battle_page_5",
+            "columns": 3,
+            "normal": "warrior_battle_page_5_n",
+            "rows": 2
+          },
+          {
+            "color": "warrior_battle_page_6",
+            "columns": 3,
+            "normal": "warrior_battle_page_6_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "battle": {
+          "fps": 6,
+          "frames": 8,
+          "normal": "warrior_battle_battle_n",
+          "sheet": "warrior_battle_battle"
+        }
+      },
+      "facings": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "warrior_battle_atlas",
+        "normal": "warrior_battle_atlas_n",
+        "layout": "8x5",
+        "pack": 125891256431872
+      }
+    },
+    "wizard": {
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "frames": 1,
+          "normal": "wizard_idle_n",
+          "sheet": "wizard_idle"
+        },
+        "run": {
+          "fps": 12,
+          "frames": 6,
+          "normal": "wizard_run_n",
+          "sheet": "wizard_run"
+        },
+        "walk": {
+          "fps": 8,
+          "frames": 6,
+          "normal": "wizard_walk_n",
+          "sheet": "wizard_walk"
+        }
+      },
+      "facings": [
+        "FR",
+        "BK",
+        "LS"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "quad": {
+        "clips": {
+          "idle": {
+            "columns": 1,
+            "frames": 1,
+            "rows": 1,
+            "sheets": {
+              "BK": {
+                "color": "wizard_idle_BK",
+                "normal": "wizard_idle_BK_n"
+              },
+              "FR": {
+                "color": "wizard_idle_FR",
+                "normal": "wizard_idle_FR_n"
+              },
+              "LS": {
+                "color": "wizard_idle_LS",
+                "normal": "wizard_idle_LS_n"
+              }
+            }
+          },
+          "run": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "wizard_run_BK",
+                "normal": "wizard_run_BK_n"
+              },
+              "FR": {
+                "color": "wizard_run_FR",
+                "normal": "wizard_run_FR_n"
+              },
+              "LS": {
+                "color": "wizard_run_LS",
+                "normal": "wizard_run_LS_n"
+              }
+            }
+          },
+          "walk": {
+            "columns": 3,
+            "frames": 6,
+            "rows": 2,
+            "sheets": {
+              "BK": {
+                "color": "wizard_walk_BK",
+                "normal": "wizard_walk_BK_n"
+              },
+              "FR": {
+                "color": "wizard_walk_FR",
+                "normal": "wizard_walk_FR_n"
+              },
+              "LS": {
+                "color": "wizard_walk_LS",
+                "normal": "wizard_walk_LS_n"
+              }
+            }
+          }
+        },
+        "scale": 4
+      },
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "wizard_atlas",
+        "normal": "wizard_atlas_n",
+        "layout": "8x5",
+        "pack": 129250383074207
+      }
+    },
+    "wizard_battle": {
+      "battleQuad": {
+        "cells": [
+          {
+            "column": 0,
+            "frame": 0,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 1,
+            "frame": 1,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 2,
+            "frame": 2,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 3,
+            "frame": 3,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 4,
+            "frame": 4,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 1,
+            "row": 1
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 2,
+            "row": 1
+          },
+          {
+            "column": 0,
+            "frame": 1,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 1,
+            "frame": 2,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 2,
+            "frame": 3,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 3,
+            "frame": 4,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 4,
+            "frame": 5,
+            "page": 2,
+            "row": 2
+          },
+          {
+            "column": 5,
+            "frame": 0,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 6,
+            "frame": 1,
+            "page": 3,
+            "row": 2
+          },
+          {
+            "column": 0,
+            "frame": 2,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 1,
+            "frame": 3,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 2,
+            "frame": 4,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 3,
+            "frame": 5,
+            "page": 3,
+            "row": 3
+          },
+          {
+            "column": 4,
+            "frame": 0,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 5,
+            "frame": 1,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 6,
+            "frame": 2,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 7,
+            "frame": 3,
+            "page": 4,
+            "row": 3
+          },
+          {
+            "column": 0,
+            "frame": 4,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 1,
+            "frame": 5,
+            "page": 4,
+            "row": 4
+          },
+          {
+            "column": 2,
+            "frame": 0,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 3,
+            "frame": 1,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 4,
+            "frame": 2,
+            "page": 5,
+            "row": 4
+          },
+          {
+            "column": 5,
+            "frame": 5,
+            "page": 3,
+            "row": 4
+          },
+          {
+            "column": 6,
+            "frame": 0,
+            "page": 4,
+            "row": 4
+          }
+        ],
+        "mirror": false,
+        "pages": [
+          {
+            "color": "wizard_battle_page_1",
+            "columns": 3,
+            "normal": "wizard_battle_page_1_n",
+            "rows": 2
+          },
+          {
+            "color": "wizard_battle_page_2",
+            "columns": 3,
+            "normal": "wizard_battle_page_2_n",
+            "rows": 2
+          },
+          {
+            "color": "wizard_battle_page_3",
+            "columns": 3,
+            "normal": "wizard_battle_page_3_n",
+            "rows": 2
+          },
+          {
+            "color": "wizard_battle_page_4",
+            "columns": 3,
+            "normal": "wizard_battle_page_4_n",
+            "rows": 2
+          },
+          {
+            "color": "wizard_battle_page_5",
+            "columns": 3,
+            "normal": "wizard_battle_page_5_n",
+            "rows": 2
+          }
+        ],
+        "scale": 4
+      },
+      "cell": [
+        64,
+        64
+      ],
+      "clips": {
+        "battle": {
+          "fps": 6,
+          "frames": 8,
+          "normal": "wizard_battle_battle_n",
+          "sheet": "wizard_battle_battle"
+        }
+      },
+      "facings": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "foot": [
+        32,
+        61
+      ],
+      "lightInfluence": 0.3,
+      "brightness": 0.6,
+      "scale": 2,
+      "shadowStuds": 2,
+      "studsPerPixel": 0.1,
+      "atlas": {
+        "color": "wizard_battle_atlas",
+        "normal": "wizard_battle_atlas_n",
+        "layout": "8x5",
+        "pack": 138445783748295
+      }
+    }
+  },
+  "images": {
+    "blob": {
+      "id": 140533525703085
+    },
+    "farmer_idle": {
+      "id": 73891110787475,
+      "hash": "8194bf6df5147c3f",
+      "uploadedAt": 1794006206
+    },
+    "farmer_walk": {
+      "id": 104063993995181,
+      "hash": "594cbf3f5d38ecc0",
+      "uploadedAt": 1794006231
+    },
+    "archer_battle_battle": {
+      "id": 97153280599445,
+      "hash": "ad19967d6d7602c8",
+      "uploadedAt": 1794006089
+    },
+    "cleric_battle_battle": {
+      "id": 126618972006488,
+      "hash": "073d1476af12374d",
+      "uploadedAt": 1794006183
+    },
+    "archer_idle": {
+      "hash": "5417b7caee84d1a6",
+      "id": 122509885737703,
+      "uploadedAt": 1794006043
+    },
+    "archer_run": {
+      "hash": "ea0d85b9fa5056e1",
+      "id": 125077000311775,
+      "uploadedAt": 1794006066
+    },
+    "archer_walk": {
+      "hash": "bd25d96c386911dc",
+      "id": 130342447576355,
+      "uploadedAt": 1794006066
+    },
+    "baker_mara_idle": {
+      "hash": "db93a883ad962528",
+      "id": 70547411169661,
+      "uploadedAt": 1794006111
+    },
+    "baker_mara_walk": {
+      "hash": "4b38b347fbc43c87",
+      "id": 120155973437350,
+      "uploadedAt": 1794006133
+    },
+    "cleric_idle": {
+      "hash": "88f56dff8609b584",
+      "id": 105458302746838,
+      "uploadedAt": 1794006133
+    },
+    "cleric_run": {
+      "hash": "ca554046afc2d713",
+      "id": 90254947401705,
+      "uploadedAt": 1794006183
+    },
+    "cleric_walk": {
+      "hash": "85373ca97545f601",
+      "id": 78415901261243,
+      "uploadedAt": 1794006158
+    },
+    "goblin_bow_battle_battle": {
+      "hash": "b69002d21b828135",
+      "id": 72132224073590,
+      "uploadedAt": 1794006273
+    },
+    "goblin_bow_idle": {
+      "hash": "365c24b2a0f8de4c",
+      "id": 89640973748713,
+      "uploadedAt": 1794006252
+    },
+    "goblin_bow_walk": {
+      "hash": "c66bc78ac1598c36",
+      "id": 135845787376419,
+      "uploadedAt": 1794006252
+    },
+    "goblin_club_battle_battle": {
+      "hash": "91f134cdc9760960",
+      "id": 85520435991015,
+      "uploadedAt": 1794006294
+    },
+    "goblin_club_idle": {
+      "hash": "0cd3a522a3288b34",
+      "id": 112360697000424,
+      "uploadedAt": 1794006294
+    },
+    "goblin_club_walk": {
+      "hash": "a9d59d6c4493e5ac",
+      "id": 102259120750341,
+      "uploadedAt": 1794006294
+    },
+    "goblin_mage_battle_battle": {
+      "hash": "b8ffcb0b27418885",
+      "id": 113013699233238,
+      "uploadedAt": 1794006336
+    },
+    "goblin_mage_idle": {
+      "hash": "6849297b36088842",
+      "id": 115351673724757,
+      "uploadedAt": 1794006315
+    },
+    "goblin_mage_walk": {
+      "hash": "fae3f9cb5de9fee6",
+      "id": 92267727488985,
+      "uploadedAt": 1794006336
+    },
+    "guild_adventurer_idle": {
+      "hash": "52de7e41ed0a7d2f",
+      "id": 98294401395995,
+      "uploadedAt": 1794006358
+    },
+    "guild_adventurer_walk": {
+      "hash": "3d9e982e5deb3803",
+      "id": 111866473252636,
+      "uploadedAt": 1794006381
+    },
+    "innkeeper_idle": {
+      "hash": "59199b3a4a3abf41",
+      "id": 78573286457088,
+      "uploadedAt": 1794006405
+    },
+    "innkeeper_walk": {
+      "hash": "6717347fabd8dbbb",
+      "id": 134084459910270,
+      "uploadedAt": 1794006405
+    },
+    "scholar_rowan_idle": {
+      "hash": "1caaeb9c1898cff8",
+      "id": 95071190394865,
+      "uploadedAt": 1794006427
+    },
+    "scholar_rowan_walk": {
+      "hash": "55237af6ab88cafe",
+      "id": 100898148691892,
+      "uploadedAt": 1794006449
+    },
+    "smith_garrick_idle": {
+      "hash": "7991d93d9bda04aa",
+      "id": 98199323147295,
+      "uploadedAt": 1794006449
+    },
+    "smith_garrick_walk": {
+      "hash": "48c69ee5a45ed951",
+      "id": 122635786614599,
+      "uploadedAt": 1794006471
+    },
+    "steward_idle": {
+      "hash": "d4183a0d5a408504",
+      "id": 108102836979548,
+      "uploadedAt": 1794006494
+    },
+    "steward_walk": {
+      "hash": "ba5ba5fc6cef4051",
+      "id": 138792993943587,
+      "uploadedAt": 1794006494
+    },
+    "warrior_battle_battle": {
+      "hash": "a5bc38a03a72b818",
+      "id": 88881113065840,
+      "uploadedAt": 1793996503
+    },
+    "warrior_idle": {
+      "hash": "156da886a77e9351",
+      "id": 137485656050965,
+      "uploadedAt": 1793996499
+    },
+    "warrior_run": {
+      "hash": "d0b1422e69250c5e",
+      "id": 105379386531667,
+      "uploadedAt": 1793996499
+    },
+    "warrior_walk": {
+      "hash": "a81ac4b978989c21",
+      "id": 128736892445159,
+      "uploadedAt": 1793996499
+    },
+    "wizard_battle_battle": {
+      "hash": "b13973eb25e0bc41",
+      "id": 123809839755878,
+      "uploadedAt": 1794006581
+    },
+    "wizard_idle": {
+      "hash": "2d2a36a457fbd40b",
+      "id": 121246407252649,
+      "uploadedAt": 1794006559
+    },
+    "wizard_run": {
+      "hash": "9fce04828c223407",
+      "id": 83209189020289,
+      "uploadedAt": 1794006581
+    },
+    "wizard_walk": {
+      "hash": "e6e019a47240b476",
+      "id": 131091360052179,
+      "uploadedAt": 1794006581
+    },
+    "archer_atlas": {
+      "id": 127730474787792,
+      "hash": "98e7788ceb9e1ecd",
+      "uploadedAt": 1794255546
+    },
+    "archer_atlas_n": {
+      "id": 108804368959679,
+      "hash": "2f403f4d1537e967",
+      "uploadedAt": 1794255546
+    },
+    "archer_battle_atlas": {
+      "id": 125236423454370,
+      "hash": "8b48b815234c5089",
+      "uploadedAt": 1794255554
+    },
+    "archer_battle_atlas_n": {
+      "id": 98538248846095,
+      "hash": "0255604b5ea54fbc",
+      "uploadedAt": 1794255554
+    },
+    "baker_mara_atlas": {
+      "id": 81433242248138,
+      "hash": "7ded18ea2cb4898e",
+      "uploadedAt": 1794255568
+    },
+    "baker_mara_atlas_n": {
+      "id": 88690758299422,
+      "hash": "d25bdd502d675c5a",
+      "uploadedAt": 1794255568
+    },
+    "cleric_atlas": {
+      "id": 90568356159035,
+      "hash": "62b1786a3db26af2",
+      "uploadedAt": 1794255582
+    },
+    "cleric_atlas_n": {
+      "id": 94016880604976,
+      "hash": "a46655e0941a22d1",
+      "uploadedAt": 1794255582
+    },
+    "cleric_battle_atlas": {
+      "id": 115216273002797,
+      "hash": "155c40f5319b7c05",
+      "uploadedAt": 1794255589
+    },
+    "cleric_battle_atlas_n": {
+      "id": 130369928009275,
+      "hash": "7447b0254d442275",
+      "uploadedAt": 1794255589
+    },
+    "farmer_atlas": {
+      "id": 137960782072709,
+      "hash": "9d4b4e43cacb71b9",
+      "uploadedAt": 1794255596
+    },
+    "farmer_atlas_n": {
+      "id": 111262991655260,
+      "hash": "0b236568e99a7185",
+      "uploadedAt": 1794255596
+    },
+    "goblin_bow_atlas": {
+      "id": 114210669134891,
+      "hash": "0f139bca8f791cd3",
+      "uploadedAt": 1794255602
+    },
+    "goblin_bow_atlas_n": {
+      "id": 74408231722374,
+      "hash": "55305d90e889fd55",
+      "uploadedAt": 1794255602
+    },
+    "goblin_bow_battle_atlas": {
+      "id": 95900346023716,
+      "hash": "41fe0d66daf7bd52",
+      "uploadedAt": 1794255606
+    },
+    "goblin_bow_battle_atlas_n": {
+      "id": 124341612137633,
+      "hash": "0e53508b6b39575b",
+      "uploadedAt": 1794255606
+    },
+    "goblin_club_atlas": {
+      "id": 106157048145975,
+      "hash": "0ffd4bc4e3933226",
+      "uploadedAt": 1794255613
+    },
+    "goblin_club_atlas_n": {
+      "id": 91979914633836,
+      "hash": "82ad241cd765756a",
+      "uploadedAt": 1794255613
+    },
+    "goblin_club_battle_atlas": {
+      "id": 84906766670265,
+      "hash": "5be056e8ada08370",
+      "uploadedAt": 1794255617
+    },
+    "goblin_club_battle_atlas_n": {
+      "id": 73324582491764,
+      "hash": "c1f7d037b8811b24",
+      "uploadedAt": 1794255617
+    },
+    "goblin_mage_atlas": {
+      "id": 121317954274672,
+      "hash": "d4df922b8e218f98",
+      "uploadedAt": 1794255625
+    },
+    "goblin_mage_atlas_n": {
+      "id": 104161982285478,
+      "hash": "b407751426201c6f",
+      "uploadedAt": 1794255625
+    },
+    "goblin_mage_battle_atlas": {
+      "id": 75891629132767,
+      "hash": "7155bdc518c9b815",
+      "uploadedAt": 1794255630
+    },
+    "goblin_mage_battle_atlas_n": {
+      "id": 79392548314047,
+      "hash": "d83927713e5ce11f",
+      "uploadedAt": 1794255630
+    },
+    "guild_adventurer_atlas": {
+      "id": 140630969672281,
+      "hash": "7d70da1c7dd5cf8e",
+      "uploadedAt": 1794255637
+    },
+    "guild_adventurer_atlas_n": {
+      "id": 118476702893027,
+      "hash": "da3da7edda33480b",
+      "uploadedAt": 1794255637
+    },
+    "innkeeper_atlas": {
+      "id": 85015824442628,
+      "hash": "c4397d166c58d1f6",
+      "uploadedAt": 1794255657
+    },
+    "innkeeper_atlas_n": {
+      "id": 74446886870916,
+      "hash": "ca358fd2dee6c09f",
+      "uploadedAt": 1794255657
+    },
+    "scholar_rowan_atlas": {
+      "id": 113462106501118,
+      "hash": "74d736b1d3de07f7",
+      "uploadedAt": 1794255664
+    },
+    "scholar_rowan_atlas_n": {
+      "id": 134102193374777,
+      "hash": "95a501f6a3c2d912",
+      "uploadedAt": 1794255664
+    },
+    "smith_garrick_atlas": {
+      "id": 138810038645126,
+      "hash": "dc3b7ffa63478146",
+      "uploadedAt": 1794255670
+    },
+    "smith_garrick_atlas_n": {
+      "id": 81023543028852,
+      "hash": "77c0da21e1d0692c",
+      "uploadedAt": 1794255670
+    },
+    "steward_atlas": {
+      "id": 112608180954973,
+      "hash": "e4096387368080aa",
+      "uploadedAt": 1794255676
+    },
+    "steward_atlas_n": {
+      "id": 87435838614088,
+      "hash": "521be2b6160ab2b3",
+      "uploadedAt": 1794255676
+    },
+    "warrior_atlas": {
+      "id": 76522164989790,
+      "hash": "236cfb2d5c492c0a",
+      "uploadedAt": 1794255684
+    },
+    "warrior_atlas_n": {
+      "id": 111525557016012,
+      "hash": "d2257e66cf3c7e9f",
+      "uploadedAt": 1794255684
+    },
+    "warrior_battle_atlas": {
+      "id": 84336539241267,
+      "hash": "766c04fd5dcaf05d",
+      "uploadedAt": 1794255691
+    },
+    "warrior_battle_atlas_n": {
+      "id": 102885961662187,
+      "hash": "9dd4566d66d4ad6d",
+      "uploadedAt": 1794255691
+    },
+    "wizard_atlas": {
+      "id": 90482562426335,
+      "hash": "f33928c92c92972f",
+      "uploadedAt": 1794255699
+    },
+    "wizard_atlas_n": {
+      "id": 112503948681415,
+      "hash": "a9cabbe156f06a8a",
+      "uploadedAt": 1794255699
+    },
+    "wizard_battle_atlas": {
+      "id": 115758856449449,
+      "hash": "c4960d3fcd96ebca",
+      "uploadedAt": 1794255706
+    },
+    "wizard_battle_atlas_n": {
+      "id": 128830397967755,
+      "hash": "2f0bba0df6815dad",
+      "uploadedAt": 1794255706
+    }
+  },
+  "animated": {
+    "about": "The whole cast as one AnimatedImage (Early Access): imported from art/sprites/animated/cast.aseprite (tools/sprites/make_animated.py --cast). Tracks: <character>.<clip>_<facing> (RS baked as LS mirrored) and, for battle characters, <character>.cell_<row>_<column>; src/client/AnimatedSprites plays them.",
+    "id": 96246161738091,
+    "characters": [
+      "archer",
+      "archer_battle",
+      "baker_mara",
+      "cleric",
+      "cleric_battle",
+      "farmer",
+      "goblin_bow",
+      "goblin_bow_battle",
+      "goblin_club",
+      "goblin_club_battle",
+      "goblin_mage",
+      "goblin_mage_battle",
+      "guild_adventurer",
+      "innkeeper",
+      "scholar_rowan",
+      "smith_garrick",
+      "steward",
+      "warrior",
+      "warrior_battle",
+      "wizard",
+      "wizard_battle"
+    ]
+  },
+  "baked": {
+    "about": "The party lit by a fire, baked from each frame's normal map (tools/sprites/bake_light.py) into two files of two characters each (art/sprites/baked/party_baked_1.ase and _2.ase; one file of all four imported with no clips), each imported in Studio as one AnimatedImage. Tracks <character>.<clip>_<facing>_<light>, light dark, fire_front, fire_back, fire_left or fire_right; version 2 is that set. src/client/BakedLight plays them in an area with a BakedFire attribute; a file's id is 0 until imported.",
+    "version": 2,
+    "files": {
+      "party_baked_1": {
+        "id": 94855096427941,
+        "characters": [
+          "warrior",
+          "cleric"
+        ]
+      },
+      "party_baked_2": {
+        "id": 98373142105004,
+        "characters": [
+          "wizard",
+          "archer"
+        ]
+      }
+    }
+  }
+}

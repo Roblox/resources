@@ -1,0 +1,138 @@
+{
+  "name": "Rpg25d",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "SceneLoading": {
+        "$path": "src/first"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "GameShared": {
+        "$path": "src/shared"
+      },
+      "StyleAssets": {
+        "$className": "Folder",
+        "storybook": {
+          "$className": "Folder",
+          "Materials": {
+            "$path": "src/styles/storybook/materials"
+          }
+        }
+      },
+      "SpriteQuads": {
+        "$path": "place/snapshot/ReplicatedStorage/SpriteQuads.rbxm"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "GameServer": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "GameClient": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "MaterialService": {
+      "$className": "MaterialService",
+      "KitMaterials": {
+        "$path": "src/materials"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Areas": {
+        "$className": "Folder",
+        "StarterTown": {
+          "$path": "areas/StarterTown.rbxm"
+        },
+        "GreenHills": {
+          "$path": "areas/GreenHills.rbxm"
+        },
+        "BlacksmithTown": {
+          "$path": "areas/BlacksmithTown.rbxm"
+        },
+        "Arena": {
+          "$path": "areas/Arena.rbxm"
+        },
+        "PaintedStrip": {
+          "$path": "areas/PaintedStrip.rbxm"
+        },
+        "BakedLightCave": {
+          "$path": "areas/BakedLightCave.rbxm"
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            4,
+            1,
+            4
+          ],
+          "CFrame": {
+            "CFrame": {
+              "position": [
+                290,
+                0.1,
+                2
+              ],
+              "orientation": [
+                [
+                  0,
+                  0,
+                  -1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            }
+          },
+          "Transparency": 1,
+          "CanCollide": false,
+          "Neutral": true,
+          "Duration": 0
+        }
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "LightingStyle": "Realistic",
+        "PrioritizeLightingQuality": true
+      },
+      "LookSunRays": {
+        "$path": "place/snapshot/Lighting/LookSunRays.rbxm"
+      },
+      "LookDepthOfField": {
+        "$path": "place/snapshot/Lighting/LookDepthOfField.rbxm"
+      },
+      "LookColorCorrection": {
+        "$path": "place/snapshot/Lighting/LookColorCorrection.rbxm"
+      },
+      "LookBloom": {
+        "$path": "place/snapshot/Lighting/LookBloom.rbxm"
+      },
+      "ColorGrading": {
+        "$path": "place/snapshot/Lighting/ColorGrading.rbxm"
+      }
+    }
+  }
+}

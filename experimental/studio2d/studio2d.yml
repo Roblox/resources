@@ -1,0 +1,23 @@
+---
+# Corrections layered over selene's Roblox standard library (see selene.toml).
+globals:
+  # Roblox and Lune both accept require-by-string ("./Harness", "@lune/fs");
+  # the generated Roblox std still only allows ModuleScript instances.
+  require:
+    args:
+      - type: any
+  # Luau's assert message is optional. Shipped code supplies one; harness
+  # checks rely on the traceback instead.
+  assert:
+    args:
+      - type: any
+      - required: false
+        type: any
+  # The Content type wraps an asset URI or an object such as an EditableImage.
+  # The generated Roblox std predates it.
+  Content.fromUri:
+    args:
+      - type: string
+  Content.fromObject:
+    args:
+      - type: any

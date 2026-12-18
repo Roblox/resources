@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "SmoothPlastic",
+    "StudsPerTile": 12.8,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://105652395400400",
+    "NormalMap": "rbxassetid://120407334234294",
+    "RoughnessMap": "rbxassetid://113018125064464"
+  }
+}

@@ -1,0 +1,2287 @@
+{
+ "boulder": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   2.4,
+   1.8
+  ],
+  "texels": [
+   24,
+   18
+  ]
+ },
+ "boulder_half": {
+  "base_offset": 0.15,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.5,
+  "source": "boulder.png",
+  "studs": [
+   2.7,
+   2.1
+  ],
+  "texels": [
+   27,
+   21
+  ]
+ },
+ "boulder_soft": {
+  "base_offset": 0.5,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.6,
+  "source": "boulder.png",
+  "studs": [
+   3.4,
+   2.8
+  ],
+  "texels": [
+   34,
+   28
+  ]
+ },
+ "bush": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   2.7,
+   2.6
+  ],
+  "texels": [
+   27,
+   26
+  ]
+ },
+ "bush_half": {
+  "base_offset": 0.15,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.5,
+  "source": "bush.png",
+  "studs": [
+   3.0,
+   2.9
+  ],
+  "texels": [
+   30,
+   29
+  ]
+ },
+ "bush_soft": {
+  "base_offset": 0.3,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.0,
+  "source": "bush.png",
+  "studs": [
+   3.3,
+   3.2
+  ],
+  "texels": [
+   33,
+   32
+  ]
+ },
+ "cypress": {
+  "opaque": false,
+  "scale": 2,
+  "source": "card_props_gen1.jpg",
+  "studs": [
+   5.6,
+   18.0
+  ],
+  "texels": [
+   56,
+   180
+  ]
+ },
+ "cypress_half": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.8,
+  "source": "cypress.png",
+  "studs": [
+   6.1,
+   18.5
+  ],
+  "texels": [
+   61,
+   185
+  ]
+ },
+ "cypress_soft": {
+  "base_offset": 0.5,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.6,
+  "source": "cypress.png",
+  "studs": [
+   6.6,
+   19.0
+  ],
+  "texels": [
+   66,
+   190
+  ]
+ },
+ "easel": {
+  "opaque": false,
+  "scale": 2,
+  "source": "card_props_gen1.jpg",
+  "studs": [
+   3.0,
+   6.0
+  ],
+  "texels": [
+   30,
+   60
+  ]
+ },
+ "facade": {
+  "opaque": true,
+  "scale": 1,
+  "source": "card_facade_gen1.jpg",
+  "studs": [
+   106.852,
+   60.0
+  ],
+  "texels": [
+   1024,
+   575
+  ]
+ },
+ "farmhouse": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_backdrop_gen1.jpg",
+  "studs": [
+   22.2,
+   14.0
+  ],
+  "texels": [
+   222,
+   140
+  ]
+ },
+ "fence": {
+  "opaque": false,
+  "scale": 2,
+  "source": "card_fence_gen1.jpg",
+  "studs": [
+   23.0,
+   9.0
+  ],
+  "texels": [
+   230,
+   90
+  ]
+ },
+ "fence_rail": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   2.4,
+   1.6
+  ],
+  "texels": [
+   24,
+   16
+  ]
+ },
+ "fg_bushmass_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   9.625,
+   6.375
+  ],
+  "texels": [
+   154,
+   102
+  ]
+ },
+ "fg_bushmass_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_bushmass_a.png",
+  "studs": [
+   9.875,
+   6.625
+  ],
+  "texels": [
+   158,
+   106
+  ]
+ },
+ "fg_bushmass_a_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_bushmass_a.png",
+  "studs": [
+   10.375,
+   7.125
+  ],
+  "texels": [
+   166,
+   114
+  ]
+ },
+ "fg_bushmass_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   9.625,
+   6.375
+  ],
+  "texels": [
+   154,
+   102
+  ]
+ },
+ "fg_bushmass_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_bushmass_b.png",
+  "studs": [
+   9.875,
+   6.625
+  ],
+  "texels": [
+   158,
+   106
+  ]
+ },
+ "fg_bushmass_b_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_bushmass_b.png",
+  "studs": [
+   10.375,
+   7.125
+  ],
+  "texels": [
+   166,
+   114
+  ]
+ },
+ "fg_bushmass_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   9.625,
+   6.375
+  ],
+  "texels": [
+   154,
+   102
+  ]
+ },
+ "fg_bushmass_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_bushmass_c.png",
+  "studs": [
+   9.875,
+   6.625
+  ],
+  "texels": [
+   158,
+   106
+  ]
+ },
+ "fg_bushmass_c_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_bushmass_c.png",
+  "studs": [
+   10.375,
+   7.125
+  ],
+  "texels": [
+   166,
+   114
+  ]
+ },
+ "fg_buttercups": {
+  "density": 16.0,
+  "key_distance": 30.0,
+  "no_despill": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_flowers_gen1.jpg",
+  "studs": [
+   2.779,
+   2.4
+  ],
+  "texels": [
+   44,
+   38
+  ]
+ },
+ "fg_buttercups_half": {
+  "base_offset": 0.126,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_buttercups.png",
+  "studs": [
+   3.032,
+   2.653
+  ],
+  "texels": [
+   48,
+   42
+  ]
+ },
+ "fg_buttercups_soft": {
+  "base_offset": 0.253,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_buttercups.png",
+  "studs": [
+   3.284,
+   2.905
+  ],
+  "texels": [
+   52,
+   46
+  ]
+ },
+ "fg_clover": {
+  "density": 16.0,
+  "key_distance": 30.0,
+  "no_despill": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_flowers_gen1.jpg",
+  "studs": [
+   2.577,
+   2.2
+  ],
+  "texels": [
+   41,
+   35
+  ]
+ },
+ "fg_clover_half": {
+  "base_offset": 0.126,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_clover.png",
+  "studs": [
+   2.828,
+   2.451
+  ],
+  "texels": [
+   45,
+   39
+  ]
+ },
+ "fg_clover_soft": {
+  "base_offset": 0.251,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_clover.png",
+  "studs": [
+   3.08,
+   2.703
+  ],
+  "texels": [
+   49,
+   43
+  ]
+ },
+ "fg_daisies": {
+  "density": 16.0,
+  "key_distance": 30.0,
+  "no_despill": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_flowers_gen1.jpg",
+  "studs": [
+   2.779,
+   2.4
+  ],
+  "texels": [
+   44,
+   38
+  ]
+ },
+ "fg_daisies_half": {
+  "base_offset": 0.126,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_daisies.png",
+  "studs": [
+   3.032,
+   2.653
+  ],
+  "texels": [
+   48,
+   42
+  ]
+ },
+ "fg_daisies_soft": {
+  "base_offset": 0.253,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_daisies.png",
+  "studs": [
+   3.284,
+   2.905
+  ],
+  "texels": [
+   52,
+   46
+  ]
+ },
+ "fg_debris_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   1.0
+  ],
+  "texels": [
+   51,
+   16
+  ]
+ },
+ "fg_debris_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_debris_a.png",
+  "studs": [
+   3.438,
+   1.25
+  ],
+  "texels": [
+   55,
+   20
+  ]
+ },
+ "fg_debris_a_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_debris_a.png",
+  "studs": [
+   3.688,
+   1.5
+  ],
+  "texels": [
+   59,
+   24
+  ]
+ },
+ "fg_debris_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   1.0
+  ],
+  "texels": [
+   51,
+   16
+  ]
+ },
+ "fg_debris_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_debris_b.png",
+  "studs": [
+   3.438,
+   1.25
+  ],
+  "texels": [
+   55,
+   20
+  ]
+ },
+ "fg_debris_b_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_debris_b.png",
+  "studs": [
+   3.688,
+   1.5
+  ],
+  "texels": [
+   59,
+   24
+  ]
+ },
+ "fg_debris_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   1.0
+  ],
+  "texels": [
+   51,
+   16
+  ]
+ },
+ "fg_debris_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_debris_c.png",
+  "studs": [
+   3.438,
+   1.25
+  ],
+  "texels": [
+   55,
+   20
+  ]
+ },
+ "fg_debris_c_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_debris_c.png",
+  "studs": [
+   3.688,
+   1.5
+  ],
+  "texels": [
+   59,
+   24
+  ]
+ },
+ "fg_fern": {
+  "density": 16.0,
+  "key_distance": 40.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_foliage_gen1.jpg",
+  "studs": [
+   3.032,
+   2.4
+  ],
+  "texels": [
+   48,
+   38
+  ]
+ },
+ "fg_fern_half": {
+  "base_offset": 0.126,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_fern.png",
+  "studs": [
+   3.285,
+   2.653
+  ],
+  "texels": [
+   52,
+   42
+  ]
+ },
+ "fg_fern_soft": {
+  "base_offset": 0.253,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_fern.png",
+  "studs": [
+   3.537,
+   2.905
+  ],
+  "texels": [
+   56,
+   46
+  ]
+ },
+ "fg_fernbank_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.1875
+  ],
+  "texels": [
+   128,
+   51
+  ]
+ },
+ "fg_fernbank_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_fernbank_a.png",
+  "studs": [
+   8.25,
+   3.438
+  ],
+  "texels": [
+   132,
+   55
+  ]
+ },
+ "fg_fernbank_a_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_fernbank_a.png",
+  "studs": [
+   8.5,
+   3.688
+  ],
+  "texels": [
+   136,
+   59
+  ]
+ },
+ "fg_fernbank_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.1875
+  ],
+  "texels": [
+   128,
+   51
+  ]
+ },
+ "fg_fernbank_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_fernbank_b.png",
+  "studs": [
+   8.25,
+   3.438
+  ],
+  "texels": [
+   132,
+   55
+  ]
+ },
+ "fg_fernbank_b_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_fernbank_b.png",
+  "studs": [
+   8.5,
+   3.688
+  ],
+  "texels": [
+   136,
+   59
+  ]
+ },
+ "fg_fernbank_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.1875
+  ],
+  "texels": [
+   128,
+   51
+  ]
+ },
+ "fg_fernbank_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_fernbank_c.png",
+  "studs": [
+   8.25,
+   3.438
+  ],
+  "texels": [
+   132,
+   55
+  ]
+ },
+ "fg_fernbank_c_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_fernbank_c.png",
+  "studs": [
+   8.5,
+   3.688
+  ],
+  "texels": [
+   136,
+   59
+  ]
+ },
+ "fg_grass": {
+  "density": 16.0,
+  "key_distance": 40.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_foliage_gen1.jpg",
+  "studs": [
+   3.095,
+   2.6
+  ],
+  "texels": [
+   50,
+   42
+  ]
+ },
+ "fg_grass_half": {
+  "base_offset": 0.124,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_grass.png",
+  "studs": [
+   3.343,
+   2.848
+  ],
+  "texels": [
+   54,
+   46
+  ]
+ },
+ "fg_grass_soft": {
+  "base_offset": 0.248,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_grass.png",
+  "studs": [
+   3.59,
+   3.095
+  ],
+  "texels": [
+   58,
+   50
+  ]
+ },
+ "fg_ivy_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.0
+  ],
+  "texels": [
+   51,
+   32
+  ]
+ },
+ "fg_ivy_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_ivy_a.png",
+  "studs": [
+   3.438,
+   2.25
+  ],
+  "texels": [
+   55,
+   36
+  ]
+ },
+ "fg_ivy_a_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_ivy_a.png",
+  "studs": [
+   3.688,
+   2.5
+  ],
+  "texels": [
+   59,
+   40
+  ]
+ },
+ "fg_ivy_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.0
+  ],
+  "texels": [
+   51,
+   32
+  ]
+ },
+ "fg_ivy_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_ivy_b.png",
+  "studs": [
+   3.438,
+   2.25
+  ],
+  "texels": [
+   55,
+   36
+  ]
+ },
+ "fg_ivy_b_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_ivy_b.png",
+  "studs": [
+   3.688,
+   2.5
+  ],
+  "texels": [
+   59,
+   40
+  ]
+ },
+ "fg_ivy_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.0
+  ],
+  "texels": [
+   51,
+   32
+  ]
+ },
+ "fg_ivy_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_ivy_c.png",
+  "studs": [
+   3.438,
+   2.25
+  ],
+  "texels": [
+   55,
+   36
+  ]
+ },
+ "fg_ivy_c_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_ivy_c.png",
+  "studs": [
+   3.688,
+   2.5
+  ],
+  "texels": [
+   59,
+   40
+  ]
+ },
+ "fg_meadow": {
+  "density": 16.0,
+  "key_distance": 40.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_foliage_gen1.jpg",
+  "studs": [
+   3.341,
+   2.9
+  ],
+  "texels": [
+   53,
+   46
+  ]
+ },
+ "fg_meadow_half": {
+  "base_offset": 0.126,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_meadow.png",
+  "studs": [
+   3.593,
+   3.152
+  ],
+  "texels": [
+   57,
+   50
+  ]
+ },
+ "fg_meadow_layer_soft": {
+  "base_offset": 0.1875,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1,
+  "source": "ImageGen (the withdrawn painted foreground layers)",
+  "studs": [
+   31.875,
+   16.125
+  ],
+  "texels": [
+   510,
+   258
+  ]
+ },
+ "fg_meadow_soft": {
+  "base_offset": 0.252,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_meadow.png",
+  "studs": [
+   3.845,
+   3.404
+  ],
+  "texels": [
+   61,
+   54
+  ]
+ },
+ "fg_reeds_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   1.625,
+   2.375
+  ],
+  "texels": [
+   26,
+   38
+  ]
+ },
+ "fg_reeds_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_reeds_a.png",
+  "studs": [
+   1.875,
+   2.625
+  ],
+  "texels": [
+   30,
+   42
+  ]
+ },
+ "fg_reeds_a_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_reeds_a.png",
+  "studs": [
+   2.125,
+   2.875
+  ],
+  "texels": [
+   34,
+   46
+  ]
+ },
+ "fg_reeds_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   1.625,
+   2.375
+  ],
+  "texels": [
+   26,
+   38
+  ]
+ },
+ "fg_reeds_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_reeds_b.png",
+  "studs": [
+   1.875,
+   2.625
+  ],
+  "texels": [
+   30,
+   42
+  ]
+ },
+ "fg_reeds_b_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_reeds_b.png",
+  "studs": [
+   2.125,
+   2.875
+  ],
+  "texels": [
+   34,
+   46
+  ]
+ },
+ "fg_reeds_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   1.625,
+   2.375
+  ],
+  "texels": [
+   26,
+   38
+  ]
+ },
+ "fg_reeds_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_reeds_c.png",
+  "studs": [
+   1.875,
+   2.625
+  ],
+  "texels": [
+   30,
+   42
+  ]
+ },
+ "fg_reeds_c_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_reeds_c.png",
+  "studs": [
+   2.125,
+   2.875
+  ],
+  "texels": [
+   34,
+   46
+  ]
+ },
+ "fg_rockmass_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.625
+  ],
+  "texels": [
+   128,
+   58
+  ]
+ },
+ "fg_rockmass_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_rockmass_a.png",
+  "studs": [
+   8.25,
+   3.875
+  ],
+  "texels": [
+   132,
+   62
+  ]
+ },
+ "fg_rockmass_a_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_rockmass_a.png",
+  "studs": [
+   8.75,
+   4.375
+  ],
+  "texels": [
+   140,
+   70
+  ]
+ },
+ "fg_rockmass_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.625
+  ],
+  "texels": [
+   128,
+   58
+  ]
+ },
+ "fg_rockmass_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_rockmass_b.png",
+  "studs": [
+   8.25,
+   3.875
+  ],
+  "texels": [
+   132,
+   62
+  ]
+ },
+ "fg_rockmass_b_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_rockmass_b.png",
+  "studs": [
+   8.75,
+   4.375
+  ],
+  "texels": [
+   140,
+   70
+  ]
+ },
+ "fg_rockmass_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   8.0,
+   3.625
+  ],
+  "texels": [
+   128,
+   58
+  ]
+ },
+ "fg_rockmass_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_rockmass_c.png",
+  "studs": [
+   8.25,
+   3.875
+  ],
+  "texels": [
+   132,
+   62
+  ]
+ },
+ "fg_rockmass_c_soft": {
+  "base_offset": 0.375,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 2.0,
+  "source": "fg_rockmass_c.png",
+  "studs": [
+   8.75,
+   4.375
+  ],
+  "texels": [
+   140,
+   70
+  ]
+ },
+ "fg_shrub": {
+  "density": 16.0,
+  "key_distance": 40.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "fg_foliage_gen1.jpg",
+  "studs": [
+   2.848,
+   2.6
+  ],
+  "texels": [
+   46,
+   42
+  ]
+ },
+ "fg_shrub_half": {
+  "base_offset": 0.124,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_shrub.png",
+  "studs": [
+   3.096,
+   2.848
+  ],
+  "texels": [
+   50,
+   46
+  ]
+ },
+ "fg_shrub_soft": {
+  "base_offset": 0.248,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_shrub.png",
+  "studs": [
+   3.343,
+   3.095
+  ],
+  "texels": [
+   54,
+   50
+  ]
+ },
+ "fg_stump_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.0,
+   1.625
+  ],
+  "texels": [
+   64,
+   26
+  ]
+ },
+ "fg_stump_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_stump_a.png",
+  "studs": [
+   4.25,
+   1.875
+  ],
+  "texels": [
+   68,
+   30
+  ]
+ },
+ "fg_stump_a_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_stump_a.png",
+  "studs": [
+   4.5,
+   2.125
+  ],
+  "texels": [
+   72,
+   34
+  ]
+ },
+ "fg_stump_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.0,
+   1.625
+  ],
+  "texels": [
+   64,
+   26
+  ]
+ },
+ "fg_stump_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_stump_b.png",
+  "studs": [
+   4.25,
+   1.875
+  ],
+  "texels": [
+   68,
+   30
+  ]
+ },
+ "fg_stump_b_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_stump_b.png",
+  "studs": [
+   4.5,
+   2.125
+  ],
+  "texels": [
+   72,
+   34
+  ]
+ },
+ "fg_stump_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.0,
+   1.625
+  ],
+  "texels": [
+   64,
+   26
+  ]
+ },
+ "fg_stump_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "fg_stump_c.png",
+  "studs": [
+   4.25,
+   1.875
+  ],
+  "texels": [
+   68,
+   30
+  ]
+ },
+ "fg_stump_c_soft": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.2,
+  "source": "fg_stump_c.png",
+  "studs": [
+   4.5,
+   2.125
+  ],
+  "texels": [
+   72,
+   34
+  ]
+ },
+ "fg_town_layer_soft": {
+  "base_offset": 0.1875,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1,
+  "source": "ImageGen (the withdrawn painted foreground layers)",
+  "studs": [
+   31.875,
+   16.125
+  ],
+  "texels": [
+   510,
+   258
+  ]
+ },
+ "flowers": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   1.7,
+   1.2
+  ],
+  "texels": [
+   17,
+   12
+  ]
+ },
+ "flowers_half": {
+  "base_offset": 0.15,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.5,
+  "source": "flowers.png",
+  "studs": [
+   2.0,
+   1.5
+  ],
+  "texels": [
+   20,
+   15
+  ]
+ },
+ "grass_tuft": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   1.3,
+   1.2
+  ],
+  "texels": [
+   13,
+   12
+  ]
+ },
+ "grass_tuft_half": {
+  "base_offset": 0.15,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.5,
+  "source": "grass_tuft.png",
+  "studs": [
+   1.6,
+   1.5
+  ],
+  "texels": [
+   16,
+   15
+  ]
+ },
+ "grass_tuft_soft": {
+  "base_offset": 0.3,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.0,
+  "source": "grass_tuft.png",
+  "studs": [
+   1.9,
+   1.8
+  ],
+  "texels": [
+   19,
+   18
+  ]
+ },
+ "haystack": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   2.7,
+   2.4
+  ],
+  "texels": [
+   27,
+   24
+  ]
+ },
+ "haystack_half": {
+  "base_offset": 0.15,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.5,
+  "source": "haystack.png",
+  "studs": [
+   3.0,
+   2.7
+  ],
+  "texels": [
+   30,
+   27
+  ]
+ },
+ "mountains": {
+  "crop": "720,260,1280,500",
+  "feather": 0.12,
+  "fill_holes": true,
+  "key_distance": 22.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_backdrop_gen1.jpg",
+  "studs": [
+   162.54,
+   60.0
+  ],
+  "texels": [
+   512,
+   189
+  ]
+ },
+ "near_barrels_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.375
+  ],
+  "texels": [
+   51,
+   38
+  ]
+ },
+ "near_barrels_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_barrels_a.png",
+  "studs": [
+   3.438,
+   2.625
+  ],
+  "texels": [
+   55,
+   42
+  ]
+ },
+ "near_barrels_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.375
+  ],
+  "texels": [
+   51,
+   38
+  ]
+ },
+ "near_barrels_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_barrels_b.png",
+  "studs": [
+   3.438,
+   2.625
+  ],
+  "texels": [
+   55,
+   42
+  ]
+ },
+ "near_barrels_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.1875,
+   2.375
+  ],
+  "texels": [
+   51,
+   38
+  ]
+ },
+ "near_barrels_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_barrels_c.png",
+  "studs": [
+   3.438,
+   2.625
+  ],
+  "texels": [
+   55,
+   42
+  ]
+ },
+ "near_cart_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   5.625,
+   2.8125
+  ],
+  "texels": [
+   90,
+   45
+  ]
+ },
+ "near_cart_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_cart_a.png",
+  "studs": [
+   5.875,
+   3.062
+  ],
+  "texels": [
+   94,
+   49
+  ]
+ },
+ "near_cart_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   5.625,
+   2.8125
+  ],
+  "texels": [
+   90,
+   45
+  ]
+ },
+ "near_cart_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_cart_b.png",
+  "studs": [
+   5.875,
+   3.062
+  ],
+  "texels": [
+   94,
+   49
+  ]
+ },
+ "near_cart_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   5.625,
+   2.8125
+  ],
+  "texels": [
+   90,
+   45
+  ]
+ },
+ "near_cart_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_cart_c.png",
+  "studs": [
+   5.875,
+   3.062
+  ],
+  "texels": [
+   94,
+   49
+  ]
+ },
+ "near_fence_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.8125,
+   1.8125
+  ],
+  "texels": [
+   77,
+   29
+  ]
+ },
+ "near_fence_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_fence_a.png",
+  "studs": [
+   5.062,
+   2.062
+  ],
+  "texels": [
+   81,
+   33
+  ]
+ },
+ "near_fence_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.8125,
+   1.8125
+  ],
+  "texels": [
+   77,
+   29
+  ]
+ },
+ "near_fence_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_fence_b.png",
+  "studs": [
+   5.062,
+   2.062
+  ],
+  "texels": [
+   81,
+   33
+  ]
+ },
+ "near_fence_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   4.8125,
+   1.8125
+  ],
+  "texels": [
+   77,
+   29
+  ]
+ },
+ "near_fence_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_fence_c.png",
+  "studs": [
+   5.062,
+   2.062
+  ],
+  "texels": [
+   81,
+   33
+  ]
+ },
+ "near_ore_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.625
+  ],
+  "texels": [
+   58,
+   26
+  ]
+ },
+ "near_ore_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_ore_a.png",
+  "studs": [
+   3.875,
+   1.875
+  ],
+  "texels": [
+   62,
+   30
+  ]
+ },
+ "near_ore_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.625
+  ],
+  "texels": [
+   58,
+   26
+  ]
+ },
+ "near_ore_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_ore_b.png",
+  "studs": [
+   3.875,
+   1.875
+  ],
+  "texels": [
+   62,
+   30
+  ]
+ },
+ "near_ore_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.625
+  ],
+  "texels": [
+   58,
+   26
+  ]
+ },
+ "near_ore_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_ore_c.png",
+  "studs": [
+   3.875,
+   1.875
+  ],
+  "texels": [
+   62,
+   30
+  ]
+ },
+ "near_sacks_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   2.8125,
+   1.375
+  ],
+  "texels": [
+   45,
+   22
+  ]
+ },
+ "near_sacks_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_sacks_a.png",
+  "studs": [
+   3.062,
+   1.625
+  ],
+  "texels": [
+   49,
+   26
+  ]
+ },
+ "near_sacks_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   2.8125,
+   1.375
+  ],
+  "texels": [
+   45,
+   22
+  ]
+ },
+ "near_sacks_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_sacks_b.png",
+  "studs": [
+   3.062,
+   1.625
+  ],
+  "texels": [
+   49,
+   26
+  ]
+ },
+ "near_sacks_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   2.8125,
+   1.375
+  ],
+  "texels": [
+   45,
+   22
+  ]
+ },
+ "near_sacks_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_sacks_c.png",
+  "studs": [
+   3.062,
+   1.625
+  ],
+  "texels": [
+   49,
+   26
+  ]
+ },
+ "near_woodpile_a": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.8125
+  ],
+  "texels": [
+   58,
+   29
+  ]
+ },
+ "near_woodpile_a_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_woodpile_a.png",
+  "studs": [
+   3.875,
+   2.062
+  ],
+  "texels": [
+   62,
+   33
+  ]
+ },
+ "near_woodpile_b": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.8125
+  ],
+  "texels": [
+   58,
+   29
+  ]
+ },
+ "near_woodpile_b_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_woodpile_b.png",
+  "studs": [
+   3.875,
+   2.062
+  ],
+  "texels": [
+   62,
+   33
+  ]
+ },
+ "near_woodpile_c": {
+  "density": 16.0,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_near.py",
+  "studs": [
+   3.625,
+   1.8125
+  ],
+  "texels": [
+   58,
+   29
+  ]
+ },
+ "near_woodpile_c_half": {
+  "base_offset": 0.125,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.6,
+  "source": "near_woodpile_c.png",
+  "studs": [
+   3.875,
+   2.062
+  ],
+  "texels": [
+   62,
+   33
+  ]
+ },
+ "oak": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   8.1,
+   9.0
+  ],
+  "texels": [
+   81,
+   90
+  ]
+ },
+ "oak_half": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.8,
+  "source": "oak.png",
+  "studs": [
+   8.6,
+   9.5
+  ],
+  "texels": [
+   86,
+   95
+  ]
+ },
+ "oak_soft": {
+  "base_offset": 0.5,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.6,
+  "source": "oak.png",
+  "studs": [
+   9.1,
+   10.0
+  ],
+  "texels": [
+   91,
+   100
+  ]
+ },
+ "pine": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   5.1,
+   10.0
+  ],
+  "texels": [
+   51,
+   100
+  ]
+ },
+ "pine_half": {
+  "base_offset": 0.25,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 0.8,
+  "source": "pine.png",
+  "studs": [
+   5.6,
+   10.5
+  ],
+  "texels": [
+   56,
+   105
+  ]
+ },
+ "pine_soft": {
+  "base_offset": 0.5,
+  "opaque": false,
+  "scale": 2,
+  "soft_sigma": 1.6,
+  "source": "pine.png",
+  "studs": [
+   6.1,
+   11.0
+  ],
+  "texels": [
+   61,
+   110
+  ]
+ },
+ "signpost": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_props_gen1.jpg",
+  "studs": [
+   2.0,
+   3.0
+  ],
+  "texels": [
+   20,
+   30
+  ]
+ },
+ "statue": {
+  "opaque": false,
+  "scale": 2,
+  "source": "card_props_gen1.jpg",
+  "studs": [
+   3.0,
+   6.5
+  ],
+  "texels": [
+   30,
+   65
+  ]
+ },
+ "sun_patch": {
+  "flat": true,
+  "opaque": false,
+  "scale": 1,
+  "source": "painted in code (soft lit patch)",
+  "studs": [
+   10.0,
+   10.0
+  ],
+  "texels": [
+   256,
+   256
+  ]
+ },
+ "water_flow": {
+  "flat": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "painted in code (flowing ripples)",
+  "studs": [
+   8.0,
+   8.0
+  ],
+  "texels": [
+   128,
+   128
+  ]
+ },
+ "water_ripple": {
+  "flat": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "tools/kit/paint_water.py (caustic ripples)",
+  "studs": [
+   6.0,
+   6.0
+  ],
+  "texels": [
+   128,
+   128
+  ]
+ },
+ "water_streaks": {
+  "flat": true,
+  "opaque": false,
+  "scale": 2,
+  "source": "painted in code (falling water streaks)",
+  "studs": [
+   4.0,
+   8.0
+  ],
+  "texels": [
+   64,
+   128
+  ]
+ },
+ "windmill": {
+  "opaque": false,
+  "scale": 2,
+  "source": "green_hills_backdrop_gen1.jpg",
+  "studs": [
+   14.0,
+   18.0
+  ],
+  "texels": [
+   140,
+   180
+  ]
+ }
+}

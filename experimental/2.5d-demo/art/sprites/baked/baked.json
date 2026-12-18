@@ -1,0 +1,24 @@
+{
+ "files": {
+  "party_baked_1": {
+   "characters": [
+    "warrior",
+    "cleric"
+   ],
+   "tracks": 120,
+   "frames": 520,
+   "sha256": "d0e35cd25f0f6dfc",
+   "id": 94855096427941
+  },
+  "party_baked_2": {
+   "characters": [
+    "wizard",
+    "archer"
+   ],
+   "tracks": 120,
+   "frames": 520,
+   "sha256": "c1e729a83ecc1e82",
+   "id": 98373142105004
+  }
+ }
+}

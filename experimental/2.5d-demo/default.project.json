@@ -1,0 +1,43 @@
+{
+  "name": "2.5d-demo",
+  "servePort": 34875,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "SceneLoading": { "$path": "src/first" }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "GameShared": { "$path": "src/shared" },
+      "StyleAssets": {
+        "$className": "Folder",
+        "storybook": {
+          "$className": "Folder",
+          "Materials": { "$path": "src/styles/storybook/materials" }
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "GameServer": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "GameClient": { "$path": "src/client" }
+      }
+    },
+    "MaterialService": {
+      "$className": "MaterialService",
+      "$ignoreUnknownInstances": true,
+      "KitMaterials": { "$path": "src/materials" }
+    }
+  }
+}

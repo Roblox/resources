@@ -1,0 +1,7 @@
+{
+  "about": "The pixel numbers of the effect books. The bake (tools/fx/three) and the packer (tools/fx/flipbooks.py) read this file. studsPerPixel is the width of one art pixel in studs, about the value of a character sprite. supersample is the number of rendered pixels along each side of one art pixel; the packer averages them into one art pixel. upscale is the largest number of sheet pixels along each side of one art pixel; the packer scales by nearest-neighbour and uses a smaller whole number when a sheet is wider or taller than 1024 pixels; 1, as the game draws pixel books with ResampleMode Pixelated. softScale is the sheet pixels along each side of one art pixel of a soft book (a glow), averaged down; 0.5 keeps a blur's look at a quarter of the texture memory. After a change, bake and pack all books again.",
+  "studsPerPixel": 0.1,
+  "supersample": 16,
+  "upscale": 1,
+  "softScale": 0.5
+}

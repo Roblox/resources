@@ -1,0 +1,141 @@
+{
+  "about": "The demo story's copy, read by Adventure/Quest.luau. Each speaker is an Interactable's Npc attribute: the townsfolk, and the story's things (the goblins' cache, the forge after a craft, the arena's lectern). name is the dialogue box's title. lines[step] are the pages said at that step and at every later step until the next step with lines; advance[step] are the pages said when the story moves on from that step; missing is said when it would move on but the players lack the key item it needs; confirm is the question asked before the lectern moves it on. goals[step] is the quest tracker's one line while the story is at that step, and items names the key items in the bag. Never name another game or its makers here.",
+  "goals": {
+    "start": "Find Elder Rowan at his house in the town.",
+    "asked": "Take back Rowan's tome from the goblins' cache at the far end of Green Hills.",
+    "has_tome": "Bring the tome back to Elder Rowan.",
+    "has_letter": "Take Rowan's letter to Garrick at the forge past Green Hills.",
+    "delivered": "Make a piece of gear at Garrick's forge.",
+    "crafted": "Read the last page at the lectern in the arena.",
+    "revealed": "The last page is read. Walk the painted world."
+  },
+  "items": {
+    "tome": "Rowan's Tome",
+    "letter": "Rowan's Letter",
+    "last_page": "The Last Page"
+  },
+  "speakers": {
+    "rowan": {
+      "name": "Elder Rowan",
+      "advance": {
+        "start": [
+          "Ah, a new face. Mind the dust; I am Rowan, and these shelves are my life's work.",
+          "Last night goblins broke in and took the oldest book I keep, a tome whose last page no one has ever read.",
+          "The goblins took my book into Green Hills. Follow the road east, past the farmhouse and windmill. Their supplies are near the far end of the field. Will you bring it back?"
+        ],
+        "has_tome": [
+          "My tome! The binding is scuffed, but every page is here.",
+          "Look at the last page: it is sealed, and the seal is my brother Garrick's. We found this book together as boys, and he swore no one would read its end before its time.",
+          "Take him this letter, at the forge in the town past Green Hills. I have sealed the last page inside it."
+        ]
+      },
+      "missing": [
+        "The goblins still have my tome. Their supplies are near the far end of Green Hills, past the windmill."
+      ],
+      "lines": {
+        "start": ["These shelves hold every story this town remembers, and one it never finished."],
+        "asked": [
+          "The goblins took my book into Green Hills. Follow the road east, past the farmhouse and windmill. Their supplies are near the far end of the field."
+        ],
+        "has_letter": ["Garrick keeps the forge in the town past Green Hills. Give him my letter; the last page is inside."],
+        "delivered": ["Garrick will want to see your work before he gives up that page. He was always like that."],
+        "crafted": ["Garrick gave you the page? Then read it at the lectern in the arena, where the old stories are read aloud."],
+        "revealed": ["So that is what the last page held. The world looks gentler for it, does it not?"]
+      }
+    },
+    "garrick": {
+      "name": "Garrick the Smith",
+      "advance": {
+        "has_letter": [
+          "A letter from Rowan? My brother writes the way he talks: at length.",
+          "So you brought his tome back from the goblins. And here is the page I sealed, the year we found that book.",
+          "I will keep the page a little longer. Show me you can work a forge first: two goblin crests, two iron ore, one herb and thirty gold for the coal, and we will make you something worth carrying."
+        ]
+      },
+      "missing": ["Rowan sent you? Then he will have written. Come back with his letter."],
+      "lines": {
+        "start": [
+          "Rowan is my brother. Bring his letter and we will put those field materials to good use. A sound blade starts with sound iron."
+        ],
+        "delivered": [
+          "Two goblin crests, two iron ore, one herb and thirty gold, then work the anvil. A sound blade starts with sound iron."
+        ],
+        "crafted": ["Read that page at the lectern in the arena, up the stair from the plaza. Rowan would want you to."],
+        "revealed": ["I have not seen the town look like this since we were boys."]
+      }
+    },
+    "forge": {
+      "name": "Garrick the Smith",
+      "advance": {
+        "delivered": [
+          "Good, honest work. It will hold.",
+          "A promise is a promise: here is Rowan's last page. Read it at the lectern in the arena, up the stair from the plaza."
+        ]
+      },
+      "lines": {}
+    },
+    "tome_cache": {
+      "name": "Goblin Cache",
+      "advance": {
+        "asked": ["Under a torn sack lies a heavy old tome, its last page sealed with wax. This must be Rowan's."]
+      },
+      "lines": {
+        "start": ["A goblins' cache: sacks, bones and a smell. Nothing here you need."],
+        "has_tome": ["The goblins' cache, picked clean."]
+      }
+    },
+    "lectern": {
+      "name": "Lectern",
+      "confirm": "Turn the last page? Everyone will see it.",
+      "advance": {
+        "crafted": [
+          "You break Garrick's seal and turn the last page.",
+          "The ink runs like water, and its colours spill out of the page into the world."
+        ]
+      },
+      "missing": ["The stand is empty. Garrick still has the last page."],
+      "lines": {
+        "start": ["An old lectern with an empty stand. Something is meant to be read here."],
+        "crafted": ["The last page fits the lectern's stand as if it were cut for it."],
+        "revealed": ["The last page lies open on the stand. The world is painted now."]
+      }
+    },
+    "adventurer": {
+      "name": "Town Adventurer",
+      "lines": {
+        "start": [
+          "Four paths begin here: Warrior, Cleric, Wizard, and Archer. Rowan is waiting beside his house.",
+          "Change your path at this board as you like. Once you carry Rowan's tome, the path is yours."
+        ],
+        "has_tome": ["Your path is chosen now. Walk it well; the goblins in Green Hills travel in bands."],
+        "revealed": ["Everything looks like a picture in a book. Was that you?"]
+      }
+    },
+    "mara": {
+      "name": "Mara the Baker",
+      "lines": {
+        "start": [
+          "The road east leads through Green Hills to Rowan's brother at the forge. The bridge and windmill will keep you on course."
+        ],
+        "revealed": ["My bread has never looked so golden. Is it the light?"]
+      }
+    },
+    "innkeeper": {
+      "name": "Innkeeper",
+      "lines": {
+        "start": [
+          "Rest here after the fields. The arena lies up the stair past the plaza; there are no bouts today, so the road is safe."
+        ],
+        "revealed": ["Look at the sky! I will have to repaint the sign to match."]
+      }
+    },
+    "steward": {
+      "name": "Arena Steward",
+      "lines": {
+        "start": [
+          "No bouts today. Walk the sand all you like; the old lectern by the wall is the only thing here older than me."
+        ]
+      }
+    }
+  }
+}

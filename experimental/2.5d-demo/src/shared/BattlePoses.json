@@ -1,0 +1,121 @@
+{
+  "about": "Where each battle pose (the hero's clips and the enemies' key poses) stands on a battle character's sheet in Sprites.json: row (1 is the top) and frames (columns from 0), played at fps, looped if loop. impactAt is when the pose's blow lands, in seconds from its start: a counter starts there, and a swing that waits for its hit (a clip cue with `hit` in BattleData) holds the frame before it and plays from it. points names points on the sprite, for effects that belong to a part of it (a cue's `point` in BattleData): for each name, one [x, y] for each entry of frames, in the cell's art pixels from its top left corner, as foot is in Sprites.json. mirror flips the whole sheet: the hero's generated sheet faces right, and the party stands on the right facing left. The battle client also moves a sprite in code (a lunge, a recoil, a breath), moving its enemies as the reference does.",
+  "characters": {
+    "archer_battle": {
+      "mirror": false,
+      "poses": {
+        "idle": { "row": 1, "frames": [0, 1, 2, 3, 2, 1], "fps": 6, "loop": true },
+        "attack1": { "row": 1, "frames": [5, 6, 6, 7, 7, 5], "fps": 10, "impactAt": 0.3 },
+        "attack2": { "row": 2, "frames": [0, 1, 1, 2, 2, 0], "fps": 10, "impactAt": 0.3 },
+        "attack3": { "row": 2, "frames": [3, 4, 4, 5, 5, 3], "fps": 20, "impactAt": 0.15 },
+        "heavy": { "row": 2, "frames": [6, 7, 7, 7, 7, 7, 7, 7, 7], "fps": 10 },
+        "cast": { "row": 3, "frames": [0, 1, 0, 2], "fps": 5 },
+        "cast_big": { "row": 4, "frames": [4, 5, 5, 6, 6], "fps": 10, "impactAt": 0.3 },
+        "pray": { "row": 4, "frames": [2, 3, 2], "fps": 4, "loop": true },
+        "hurt": { "row": 3, "frames": [5], "fps": 1 },
+        "dodge": { "row": 3, "frames": [6], "fps": 1 },
+        "parry": { "row": 3, "frames": [7], "fps": 1 },
+        "victory": { "row": 4, "frames": [0], "fps": 1 },
+        "ko": { "row": 4, "frames": [1], "fps": 1 },
+        "counter_shot": { "fps": 20, "frames": [3, 3, 4], "impactAt": 0, "row": 5 },
+        "step": { "fps": 1, "frames": [4], "row": 1 },
+        "throw": { "fps": 10, "frames": [3, 3, 3, 4, 4], "impactAt": 0.3, "row": 3 },
+        "volley": { "fps": 20, "frames": [0, 1, 1, 1, 1, 2, 2], "impactAt": 0.25, "row": 5 }
+      }
+    },
+    "cleric_battle": {
+      "mirror": false,
+      "poses": {
+        "idle": { "row": 1, "frames": [0, 1, 2, 3, 2, 1], "fps": 6, "loop": true },
+        "attack1": { "row": 1, "frames": [5, 5, 5, 5, 5, 6, 6, 7, 7], "fps": 10, "impactAt": 0.5 },
+        "attack2": { "row": 2, "frames": [0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2], "fps": 20, "impactAt": 0.35 },
+        "attack3": { "row": 2, "frames": [3, 3, 3, 4, 4, 5], "fps": 20, "impactAt": 0.15 },
+        "heavy": { "row": 3, "frames": [0, 0, 0, 0, 0, 0, 1, 1, 2, 2], "fps": 10, "impactAt": 0.6 },
+        "cast": { "row": 4, "frames": [0, 1, 2, 2], "fps": 8 },
+        "cast_big": { "row": 4, "frames": [3, 3, 3, 4, 4, 4, 5, 5], "fps": 20, "impactAt": 0.3 },
+        "pray": { "row": 3, "frames": [3, 4, 5, 4], "fps": 4, "loop": true },
+        "hurt": { "row": 5, "frames": [0], "fps": 1 },
+        "dodge": { "row": 5, "frames": [1], "fps": 1 },
+        "parry": { "row": 5, "frames": [2], "fps": 1 },
+        "victory": { "row": 5, "frames": [3], "fps": 1 },
+        "ko": { "row": 5, "frames": [4], "fps": 1 },
+        "step": { "fps": 1, "frames": [4], "row": 1 },
+        "throw": { "fps": 10, "frames": [6, 6, 6, 7, 7], "impactAt": 0.3, "row": 4 }
+      }
+    },
+    "goblin_bow_battle": {
+      "mirror": true,
+      "poses": {
+        "cast": { "fps": 1, "frames": [4], "row": 1 },
+        "dash": { "fps": 1, "frames": [5], "row": 1 },
+        "hurt": { "fps": 1, "frames": [6], "row": 1 },
+        "idle": { "fps": 2, "frames": [0, 1], "loop": true, "row": 1 },
+        "ko": { "fps": 1, "frames": [7], "row": 1 },
+        "strike": { "fps": 1, "frames": [3], "row": 1 },
+        "windup": { "fps": 1, "frames": [2], "row": 1 }
+      }
+    },
+    "goblin_club_battle": {
+      "mirror": true,
+      "poses": {
+        "cast": { "fps": 1, "frames": [4], "row": 1 },
+        "dash": { "fps": 1, "frames": [5], "row": 1 },
+        "hurt": { "fps": 1, "frames": [6], "row": 1 },
+        "idle": { "fps": 2, "frames": [0, 1], "loop": true, "row": 1 },
+        "ko": { "fps": 1, "frames": [7], "row": 1 },
+        "strike": { "fps": 1, "frames": [3], "row": 1 },
+        "windup": { "fps": 1, "frames": [2], "row": 1 }
+      }
+    },
+    "goblin_mage_battle": {
+      "mirror": true,
+      "poses": {
+        "cast": { "fps": 1, "frames": [3], "points": { "staff": [[9, 37]] }, "row": 1 },
+        "channel": { "fps": 1, "frames": [5], "row": 1 },
+        "hurt": { "fps": 1, "frames": [6], "row": 1 },
+        "idle": { "fps": 2, "frames": [0, 1], "loop": true, "row": 1 },
+        "ko": { "fps": 1, "frames": [7], "row": 1 },
+        "strike": { "fps": 1, "frames": [4], "points": { "staff": [[7, 44]] }, "row": 1 },
+        "windup": { "fps": 1, "frames": [2], "row": 1 }
+      }
+    },
+    "warrior_battle": {
+      "mirror": false,
+      "poses": {
+        "attack1": { "fps": 18, "frames": [0, 0, 1, 2, 3, 4, 5, 6], "impactAt": 0.167, "row": 2 },
+        "attack2": { "fps": 18, "frames": [0, 0, 0, 1, 2], "impactAt": 0.167, "row": 3 },
+        "attack3": { "fps": 20, "frames": [3, 3, 3, 4, 4, 5], "impactAt": 0.15, "row": 3 },
+        "cast": { "fps": 1, "frames": [4], "row": 4 },
+        "dodge": { "fps": 1, "frames": [0], "row": 5 },
+        "heavy": { "fps": 10, "frames": [0, 0, 0, 1, 1, 1, 2, 3], "impactAt": 0.6, "row": 4 },
+        "hurt": { "fps": 1, "frames": [7], "row": 4 },
+        "idle": { "fps": 6, "frames": [0, 1, 2, 3, 4], "loop": true, "row": 1 },
+        "ko": { "fps": 1, "frames": [3], "row": 5 },
+        "parry": { "fps": 1, "frames": [1], "row": 5 },
+        "step": { "fps": 1, "frames": [5], "row": 1 },
+        "throw": { "fps": 10, "frames": [5, 5, 5, 6], "row": 4 },
+        "victory": { "fps": 1, "frames": [2], "row": 5 }
+      }
+    },
+    "wizard_battle": {
+      "mirror": false,
+      "poses": {
+        "attack1": { "fps": 14, "frames": [5, 5, 6], "impactAt": 0, "row": 1 },
+        "attack2": { "fps": 14, "frames": [0, 0, 1], "impactAt": 0, "row": 2 },
+        "attack3": { "fps": 14, "frames": [2, 2, 3], "impactAt": 0, "row": 2 },
+        "cast": { "fps": 6, "frames": [0, 1, 2, 1], "loop": true, "row": 3 },
+        "cast_big": { "fps": 5, "frames": [3, 4, 5, 5], "row": 3 },
+        "dodge": { "fps": 1, "frames": [1], "row": 4 },
+        "heavy": { "fps": 10, "frames": [4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6], "impactAt": 0.9, "row": 2 },
+        "hurt": { "fps": 1, "frames": [0], "row": 4 },
+        "idle": { "fps": 6, "frames": [0, 1, 2, 3, 2, 1], "loop": true, "row": 1 },
+        "ko": { "fps": 1, "frames": [4], "row": 4 },
+        "parry": { "fps": 1, "frames": [2], "row": 4 },
+        "pray": { "fps": 4, "frames": [5, 5, 6, 5], "loop": true, "row": 4 },
+        "step": { "fps": 1, "frames": [4], "row": 1 },
+        "throw": { "fps": 10, "frames": [6, 6, 6, 7, 7], "impactAt": 0.3, "row": 3 },
+        "victory": { "fps": 1, "frames": [3], "row": 4 }
+      }
+    }
+  }
+}

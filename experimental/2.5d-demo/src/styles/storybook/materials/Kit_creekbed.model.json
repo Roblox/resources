@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Pebble",
+    "StudsPerTile": 12.8,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://96708924185705",
+    "NormalMap": "rbxassetid://133716079679843",
+    "RoughnessMap": "rbxassetid://113018125064464"
+  }
+}

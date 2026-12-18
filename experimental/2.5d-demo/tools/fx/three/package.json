@@ -1,0 +1,14 @@
+{
+  "name": "rpg25d-fx-three",
+  "private": true,
+  "description": "The game's effects made in three.js: the live demo (index.html) and the headless capture and bake (shoot.mjs).",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 8766 --bind 127.0.0.1 --directory ../../..",
+    "shoot": "node shoot.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "25.14.0",
+    "three": "0.186.1"
+  }
+}

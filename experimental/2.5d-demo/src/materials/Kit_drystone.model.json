@@ -1,0 +1,11 @@
+{
+  "className": "MaterialVariant",
+  "properties": {
+    "BaseMaterial": "Cobblestone",
+    "StudsPerTile": 12.8,
+    "MaterialPattern": "Regular",
+    "ColorMap": "rbxassetid://140290125884394",
+    "NormalMap": "rbxassetid://94224912272087",
+    "RoughnessMap": "rbxassetid://110441250965176"
+  }
+}

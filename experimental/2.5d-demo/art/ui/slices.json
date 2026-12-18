@@ -1,0 +1,26 @@
+{
+ "band_select": {
+  "centre": [
+   15,
+   0,
+   81,
+   42
+  ]
+ },
+ "frame_panel": {
+  "centre": [
+   42,
+   42,
+   102,
+   102
+  ]
+ },
+ "plate_banner": {
+  "centre": [
+   33,
+   0,
+   111,
+   54
+  ]
+ }
+}

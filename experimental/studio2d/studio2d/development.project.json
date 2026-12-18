@@ -1,0 +1,26 @@
+{
+  "name": "Studio2DCodeDevelopment",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "Studio2DRojoDevelopment": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "PluginCandidate": {
+          "$path": "plugin.project.json",
+          "Plugin": {
+            "Main": {
+              "$properties": {
+                "Disabled": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Studio2D",
+  "tree": {
+    "$className": "Model",
+    "TileMap": { "$path": "src/TileMap.luau" },
+    "World": { "$path": "src/World.luau" },
+    "Shared": {
+      "$path": "src/Shared"
+    },
+    "Runtime": {
+      "$path": "src/Runtime"
+    },
+    "Plugin": {
+      "$path": "src/Plugin"
+    },
+    "Boot": {
+      "$className": "Folder",
+      "Studio2DSession": {
+        "$path": "src/Boot/Studio2DSession.server.luau",
+        "$properties": {
+          "Disabled": true
+        }
+      },
+      "Studio2DClient": {
+        "$path": "src/Boot/Studio2DClient.client.luau",
+        "$properties": {
+          "Disabled": true
+        }
+      }
+    }
+  }
+}

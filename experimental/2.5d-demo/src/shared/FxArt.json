@@ -1,0 +1,10953 @@
+{
+ "about": "Written by tools/fx/flipbooks.py; do not edit it by hand. src/client/FxLibrary reads it. Each book: id is the sheet's image (art/fx/<name>.png uploaded), 0 until it is uploaded; the game does not show a book with id 0, and the packer keeps each id as it is. frames and fps: the frames and their rate. durations: when present, each frame's own time in seconds (frames held unevenly, from an edit in Aseprite); fps is then the frames over their total, and src/shared/FxFrames.luau plays them. columns and rows: the sheet's grid. cell: one frame in art pixels, width and height. pad: the clear art pixels around each frame in its cell. scale: the sheet pixels along each side of one art pixel: for a pixel book a whole number (nearest-neighbour), for a soft book 1 or a fraction such as 0.5 (averaged down, so a frame may start between sheet pixels). Frame k is in column k % columns and row floor(k / columns), and its top left sheet pixel is ((column * (cell width + 2 * pad)) + pad) * scale across and the same with rows and cell height down. size: the frame in studs, the BillboardGui's size. offset: the frame's middle from the effect's origin, in studs to the screen's right and up (BillboardGui.StudsOffset); the frame's edges lie whole art pixels from the origin, so the book's pixels draw on the pixels of the sprite it plays on. brightness: the BillboardGui's Brightness. mode: loop or oneshot. look: pixel (pixel art, drawn with ResampleMode Pixelated) or soft (smooth alpha, drawn with filtering). glow: the soft book that plays behind this one on the same clock. palette: a pixel book's colours, sRGB 0 to 255. screen: true for a book drawn on a ScreenGui over the view, not on a BillboardGui: 16:9 for the whole view, or square for one that the game centres on a point and scales; its size is only its art. floor: true for a book that lies on the ground or on water, drawn straight down, for a SurfaceGui flat there: its frame's top points away from the camera and its right is the screen's right; its size and offset are studs on the ground. light: the PointLight the book casts (books.js LIGHTS; src/client/FxLibrary plays at most two at once, without shadows): colour (sRGB 0 to 255), brightness, range (studs, scaled with the book), up and right (studs from the origin, right toward the screen's right and mirrored with the book), and its envelope on the book's clock in seconds: a one-shot book's light rises over rise to its peak at peak, then falls to dark in fall; a loop's rises over rise, holds while it plays and fades in fall when it stops; flicker shakes it by that share at rate a second. A light is a record, not art: each run of the packer copies every book's light from its latest bake, packed or not.",
+ "books": {
+  "arcane_bolt": {
+   "id": 75023406782738,
+   "frames": 6,
+   "fps": 20,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    52,
+    18
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.2,
+    1.8
+   ],
+   "offset": [
+    1.2,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "arcane_bolt_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "arcane_bolt_glow": {
+   "id": 80330162382777,
+   "frames": 6,
+   "fps": 20,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    64,
+    30
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.4,
+    3
+   ],
+   "offset": [
+    1.2,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "arcane_burst_hit": {
+   "id": 127664790336820,
+   "frames": 17,
+   "fps": 28.716216,
+   "columns": 4,
+   "rows": 5,
+   "cell": [
+    86,
+    72
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.6,
+    7.2
+   ],
+   "offset": [
+    -0.2,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arcane_burst_hit_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ],
+   "light": {
+    "colour": [
+     190,
+     120,
+     255
+    ],
+    "brightness": 1.4,
+    "range": 11,
+    "peak": 0,
+    "fall": 0.42
+   }
+  },
+  "arcane_burst_hit_glow": {
+   "id": 78916897074552,
+   "frames": 17,
+   "fps": 28.716216,
+   "columns": 4,
+   "rows": 5,
+   "cell": [
+    98,
+    84
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    9.8,
+    8.4
+   ],
+   "offset": [
+    -0.2,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "arcane_burst_orb": {
+   "id": 78459065851696,
+   "frames": 6,
+   "fps": 20,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    66,
+    22
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.6,
+    2.2
+   ],
+   "offset": [
+    1.1,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "arcane_burst_orb_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "arcane_burst_orb_glow": {
+   "id": 127416149642725,
+   "frames": 6,
+   "fps": 20,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    78,
+    34
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.8,
+    3.4
+   ],
+   "offset": [
+    1.1,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "arcane_circle_floor": {
+   "id": 123152345999888,
+   "frames": 24,
+   "fps": 20,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    63,
+    63
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.3,
+    6.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "arcane_circle_floor_glow",
+   "palette": [
+    [
+     24,
+     18,
+     70
+    ],
+    [
+     62,
+     44,
+     156
+    ],
+    [
+     118,
+     84,
+     230
+    ],
+    [
+     92,
+     150,
+     255
+    ],
+    [
+     150,
+     188,
+     250
+    ],
+    [
+     188,
+     208,
+     250
+    ],
+    [
+     206,
+     216,
+     246
+    ]
+   ],
+   "floor": true
+  },
+  "arcane_circle_floor_glow": {
+   "id": 133939834597388,
+   "frames": 24,
+   "fps": 20,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    75,
+    75
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.5,
+    7.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "arcane_circle_floor_in": {
+   "id": 87382128103179,
+   "frames": 5,
+   "fps": 32.894737,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    63,
+    63
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.3,
+    6.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arcane_circle_floor_in_glow",
+   "palette": [
+    [
+     24,
+     18,
+     70
+    ],
+    [
+     62,
+     44,
+     156
+    ],
+    [
+     118,
+     84,
+     230
+    ],
+    [
+     92,
+     150,
+     255
+    ],
+    [
+     150,
+     188,
+     250
+    ],
+    [
+     188,
+     208,
+     250
+    ],
+    [
+     206,
+     216,
+     246
+    ]
+   ],
+   "floor": true
+  },
+  "arcane_circle_floor_in_glow": {
+   "id": 102016281018901,
+   "frames": 5,
+   "fps": 32.894737,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    75,
+    75
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.5,
+    7.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "arcane_circle_floor_out": {
+   "id": 133709158605739,
+   "frames": 6,
+   "fps": 36.585366,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    65,
+    65
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.5,
+    6.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arcane_circle_floor_out_glow",
+   "palette": [
+    [
+     24,
+     18,
+     70
+    ],
+    [
+     62,
+     44,
+     156
+    ],
+    [
+     118,
+     84,
+     230
+    ],
+    [
+     92,
+     150,
+     255
+    ],
+    [
+     150,
+     188,
+     250
+    ],
+    [
+     188,
+     208,
+     250
+    ],
+    [
+     206,
+     216,
+     246
+    ]
+   ],
+   "floor": true
+  },
+  "arcane_circle_floor_out_glow": {
+   "id": 130767965945979,
+   "frames": 6,
+   "fps": 36.585366,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    77,
+    77
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.7,
+    7.7
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "arcane_hit": {
+   "id": 91061499834965,
+   "frames": 15,
+   "fps": 30.487805,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    64,
+    58
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.4,
+    5.8
+   ],
+   "offset": [
+    -0.4,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arcane_hit_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ],
+   "light": {
+    "colour": [
+     190,
+     120,
+     255
+    ],
+    "brightness": 0.9,
+    "range": 8,
+    "peak": 0,
+    "fall": 0.3
+   }
+  },
+  "arcane_hit_glow": {
+   "id": 75744039483956,
+   "frames": 15,
+   "fps": 30.487805,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    76,
+    70
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.6,
+    7
+   ],
+   "offset": [
+    -0.4,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "arrow_hit": {
+   "id": 117216142643993,
+   "frames": 9,
+   "fps": 38.643195,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    78,
+    42
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.8,
+    4.2
+   ],
+   "offset": [
+    -1.6,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arrow_hit_glow",
+   "palette": [
+    [
+     206,
+     122,
+     40
+    ],
+    [
+     232,
+     168,
+     52
+    ],
+    [
+     216,
+     196,
+     82
+    ],
+    [
+     232,
+     210,
+     112
+    ],
+    [
+     244,
+     228,
+     156
+    ],
+    [
+     254,
+     252,
+     236
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     132,
+     78
+    ]
+   ]
+  },
+  "arrow_hit_glow": {
+   "id": 90902531130082,
+   "frames": 9,
+   "fps": 38.643195,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    90,
+    54
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    9,
+    5.4
+   ],
+   "offset": [
+    -1.6,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "arrow_rain": {
+   "id": 117360083039671,
+   "frames": 18,
+   "fps": 32.608696,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    66,
+    68
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.6,
+    6.8
+   ],
+   "offset": [
+    0.5,
+    1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "arrow_rain_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "arrow_rain_glow": {
+   "id": 77199483329377,
+   "frames": 18,
+   "fps": 32.608696,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    78,
+    80
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.8,
+    8
+   ],
+   "offset": [
+    0.5,
+    1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "arrow_shot": {
+   "id": 84506699593320,
+   "frames": 6,
+   "fps": 30,
+   "columns": 1,
+   "rows": 6,
+   "cell": [
+    51,
+    9
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.1,
+    0.9
+   ],
+   "offset": [
+    1.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "arrow_shot_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "arrow_shot_glow": {
+   "id": 100292864463544,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    63,
+    21
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.3,
+    2.1
+   ],
+   "offset": [
+    1.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "battle_intro": {
+   "id": 116775152360010,
+   "frames": 14,
+   "fps": 30.837004,
+   "columns": 3,
+   "rows": 5,
+   "cell": [
+    336,
+    189
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    33.6,
+    18.9
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     10,
+     12,
+     30
+    ],
+    [
+     26,
+     32,
+     72
+    ],
+    [
+     48,
+     64,
+     128
+    ],
+    [
+     92,
+     122,
+     196
+    ],
+    [
+     176,
+     204,
+     248
+    ],
+    [
+     244,
+     248,
+     255
+    ],
+    [
+     136,
+     176,
+     240
+    ]
+   ],
+   "screen": true
+  },
+  "birds": {
+   "id": 133874254173626,
+   "frames": 48,
+   "fps": 8,
+   "columns": 3,
+   "rows": 16,
+   "cell": [
+    300,
+    50
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    30,
+    5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     44,
+     40,
+     50
+    ],
+    [
+     78,
+     74,
+     86
+    ]
+   ]
+  },
+  "blessing_aura": {
+   "id": 88587690602508,
+   "frames": 26,
+   "fps": 29.816514,
+   "columns": 6,
+   "rows": 5,
+   "cell": [
+    41,
+    55
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    5.5
+   ],
+   "offset": [
+    -0.25,
+    0.35
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "blessing_aura_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ]
+  },
+  "blessing_aura_back": {
+   "id": 134982214116471,
+   "frames": 16,
+   "fps": 30.58104,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    41,
+    55
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    5.5
+   ],
+   "offset": [
+    -0.25,
+    0.35
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ]
+  },
+  "blessing_aura_glow": {
+   "id": 104695361250095,
+   "frames": 26,
+   "fps": 29.816514,
+   "columns": 6,
+   "rows": 5,
+   "cell": [
+    53,
+    67
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.3,
+    6.7
+   ],
+   "offset": [
+    -0.25,
+    0.35
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "bow_charge": {
+   "id": 78339686366179,
+   "frames": 12,
+   "fps": 24,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    33,
+    33
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.3,
+    3.3
+   ],
+   "offset": [
+    -0.95,
+    -0.15
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "bow_charge_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "bow_charge_glow": {
+   "id": 122823988355515,
+   "frames": 12,
+   "fps": 24,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    45,
+    45
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.5,
+    4.5
+   ],
+   "offset": [
+    -0.95,
+    -0.15
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "break_burst": {
+   "id": 101742668148747,
+   "frames": 16,
+   "fps": 26.01626,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    91,
+    91
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9.1,
+    9.1
+   ],
+   "offset": [
+    0.05,
+    -0.25
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "break_burst_glow",
+   "palette": [
+    [
+     150,
+     44,
+     18
+    ],
+    [
+     226,
+     102,
+     30
+    ],
+    [
+     246,
+     154,
+     40
+    ],
+    [
+     255,
+     198,
+     70
+    ],
+    [
+     255,
+     224,
+     120
+    ],
+    [
+     255,
+     240,
+     170
+    ],
+    [
+     255,
+     250,
+     222
+    ]
+   ],
+   "light": {
+    "colour": [
+     176,
+     212,
+     255
+    ],
+    "brightness": 1.5,
+    "range": 11,
+    "peak": 0.08,
+    "rise": 0.06,
+    "fall": 0.45
+   }
+  },
+  "break_burst_glow": {
+   "id": 104931993519555,
+   "frames": 16,
+   "fps": 26.01626,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    103,
+    103
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    10.3,
+    10.3
+   ],
+   "offset": [
+    0.05,
+    -0.25
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "break_shatter": {
+   "id": 98238554848055,
+   "frames": 13,
+   "fps": 26.262626,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    53,
+    53
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.3,
+    5.3
+   ],
+   "offset": [
+    0.05,
+    -0.25
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "break_shatter_glow",
+   "palette": [
+    [
+     26,
+     30,
+     78
+    ],
+    [
+     52,
+     82,
+     172
+    ],
+    [
+     96,
+     148,
+     236
+    ],
+    [
+     176,
+     214,
+     255
+    ],
+    [
+     246,
+     252,
+     255
+    ],
+    [
+     255,
+     210,
+     92
+    ],
+    [
+     190,
+     122,
+     38
+    ],
+    [
+     128,
+     196,
+     255
+    ]
+   ]
+  },
+  "break_shatter_glow": {
+   "id": 138006652156291,
+   "frames": 13,
+   "fps": 26.262626,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    65,
+    65
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.5,
+    6.5
+   ],
+   "offset": [
+    0.05,
+    -0.25
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "buff_up": {
+   "id": 83588193130661,
+   "frames": 14,
+   "fps": 24.475524,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    26,
+    42
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.6,
+    4.2
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "buff_up_glow",
+   "palette": [
+    [
+     72,
+     34,
+     12
+    ],
+    [
+     152,
+     82,
+     22
+    ],
+    [
+     216,
+     140,
+     34
+    ],
+    [
+     250,
+     192,
+     66
+    ],
+    [
+     252,
+     220,
+     128
+    ],
+    [
+     252,
+     222,
+     160
+    ]
+   ]
+  },
+  "buff_up_glow": {
+   "id": 80361895236289,
+   "frames": 14,
+   "fps": 24.475524,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    38,
+    54
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.8,
+    5.4
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "buff_up_res": {
+   "id": 82360222881024,
+   "frames": 14,
+   "fps": 24.475524,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    26,
+    42
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.6,
+    4.2
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "buff_up_res_glow",
+   "palette": [
+    [
+     16,
+     30,
+     82
+    ],
+    [
+     36,
+     78,
+     172
+    ],
+    [
+     70,
+     134,
+     228
+    ],
+    [
+     130,
+     188,
+     250
+    ],
+    [
+     198,
+     228,
+     255
+    ],
+    [
+     208,
+     226,
+     250
+    ]
+   ]
+  },
+  "buff_up_res_glow": {
+   "id": 100418629243287,
+   "frames": 14,
+   "fps": 24.475524,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    38,
+    54
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.8,
+    5.4
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "butterflies": {
+   "id": 72778926614053,
+   "frames": 36,
+   "fps": 12,
+   "columns": 5,
+   "rows": 8,
+   "cell": [
+    42,
+    28
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.2,
+    2.8
+   ],
+   "offset": [
+    0,
+    1.3
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     52,
+     40,
+     34
+    ],
+    [
+     92,
+     68,
+     48
+    ],
+    [
+     242,
+     222,
+     124
+    ],
+    [
+     214,
+     174,
+     72
+    ],
+    [
+     156,
+     98,
+     40
+    ],
+    [
+     236,
+     232,
+     214
+    ],
+    [
+     194,
+     194,
+     186
+    ],
+    [
+     104,
+     102,
+     110
+    ]
+   ]
+  },
+  "campfire": {
+   "id": 113689149865366,
+   "frames": 12,
+   "fps": 12,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    18,
+    25
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    1.8,
+    2.5
+   ],
+   "offset": [
+    0,
+    1.15
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "campfire_glow",
+   "palette": [
+    [
+     104,
+     26,
+     24
+    ],
+    [
+     172,
+     42,
+     28
+    ],
+    [
+     218,
+     82,
+     32
+    ],
+    [
+     250,
+     146,
+     44
+    ],
+    [
+     255,
+     200,
+     92
+    ],
+    [
+     255,
+     226,
+     150
+    ],
+    [
+     40,
+     26,
+     24
+    ],
+    [
+     86,
+     54,
+     40
+    ]
+   ]
+  },
+  "campfire_glow": {
+   "id": 115822318172505,
+   "frames": 12,
+   "fps": 12,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    34,
+    28
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.4,
+    2.8
+   ],
+   "offset": [
+    0,
+    1.2
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "campfire_smoke": {
+   "id": 107483415703779,
+   "frames": 24,
+   "fps": 12,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    32,
+    50
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.2,
+    5
+   ],
+   "offset": [
+    0.7,
+    3.4
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "chimney_smoke": {
+   "id": 104294436536704,
+   "frames": 24,
+   "fps": 8,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    50,
+    72
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5,
+    7.2
+   ],
+   "offset": [
+    1.4,
+    3.4
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "cleave": {
+   "id": 120634066561708,
+   "frames": 14,
+   "fps": 30.107527,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    90,
+    100
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9,
+    10
+   ],
+   "offset": [
+    0.1,
+    1.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "cleave_glow",
+   "palette": [
+    [
+     78,
+     60,
+     52
+    ],
+    [
+     110,
+     84,
+     60
+    ],
+    [
+     150,
+     118,
+     82
+    ],
+    [
+     196,
+     168,
+     128
+    ],
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     176,
+     70
+    ],
+    [
+     255,
+     218,
+     140
+    ],
+    [
+     255,
+     244,
+     214
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     214,
+     150
+    ],
+    "brightness": 1.3,
+    "range": 10,
+    "peak": 0.08,
+    "rise": 0.05,
+    "fall": 0.36
+   }
+  },
+  "cleave_floor": {
+   "id": 115353208448564,
+   "frames": 11,
+   "fps": 31.25,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    84,
+    84
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.4,
+    8.4
+   ],
+   "offset": [
+    -0.25,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     78,
+     60,
+     52
+    ],
+    [
+     110,
+     84,
+     60
+    ],
+    [
+     150,
+     118,
+     82
+    ],
+    [
+     196,
+     168,
+     128
+    ],
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     176,
+     70
+    ],
+    [
+     255,
+     218,
+     140
+    ],
+    [
+     255,
+     244,
+     214
+    ]
+   ],
+   "floor": true
+  },
+  "cleave_glow": {
+   "id": 132351858424819,
+   "frames": 14,
+   "fps": 30.107527,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    102,
+    112
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    10.2,
+    11.2
+   ],
+   "offset": [
+    0.1,
+    1.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "counter_big": {
+   "id": 80456926437705,
+   "frames": 13,
+   "fps": 36.111111,
+   "columns": 3,
+   "rows": 5,
+   "cell": [
+    136,
+    104
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    13.6,
+    10.4
+   ],
+   "offset": [
+    -0.3,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "counter_big_glow",
+   "palette": [
+    [
+     196,
+     96,
+     22
+    ],
+    [
+     234,
+     146,
+     34
+    ],
+    [
+     252,
+     192,
+     58
+    ],
+    [
+     255,
+     222,
+     106
+    ],
+    [
+     255,
+     228,
+     138
+    ],
+    [
+     255,
+     248,
+     222
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     228,
+     172
+    ],
+    "brightness": 0.9,
+    "range": 10,
+    "peak": 0,
+    "fall": 0.34
+   }
+  },
+  "counter_big_glow": {
+   "id": 125443661901576,
+   "frames": 13,
+   "fps": 36.111111,
+   "columns": 3,
+   "rows": 5,
+   "cell": [
+    148,
+    116
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.8,
+    11.6
+   ],
+   "offset": [
+    -0.3,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "counter_slash": {
+   "id": 125111154389449,
+   "frames": 11,
+   "fps": 45.833333,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    100,
+    96
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10,
+    9.6
+   ],
+   "offset": [
+    -0.4,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "counter_slash_glow",
+   "palette": [
+    [
+     196,
+     96,
+     22
+    ],
+    [
+     234,
+     146,
+     34
+    ],
+    [
+     252,
+     192,
+     58
+    ],
+    [
+     255,
+     222,
+     106
+    ],
+    [
+     255,
+     228,
+     138
+    ],
+    [
+     255,
+     248,
+     222
+    ]
+   ]
+  },
+  "counter_slash_glow": {
+   "id": 77882619961478,
+   "frames": 11,
+   "fps": 45.833333,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    120,
+    116
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    12,
+    11.6
+   ],
+   "offset": [
+    -0.4,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "creek_sparkle": {
+   "id": 139021806901491,
+   "frames": 20,
+   "fps": 10,
+   "columns": 3,
+   "rows": 7,
+   "cell": [
+    81,
+    41
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.1,
+    4.1
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     150,
+     206,
+     220
+    ],
+    [
+     240,
+     214,
+     140
+    ],
+    [
+     248,
+     236,
+     196
+    ],
+    [
+     246,
+     240,
+     212
+    ]
+   ],
+   "floor": true
+  },
+  "dash_streak": {
+   "id": 99083854896939,
+   "frames": 9,
+   "fps": 34.615385,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    66,
+    26
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.6,
+    2.6
+   ],
+   "offset": [
+    3,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "dash_streak_glow",
+   "palette": [
+    [
+     70,
+     120,
+     200
+    ],
+    [
+     120,
+     170,
+     236
+    ],
+    [
+     190,
+     220,
+     255
+    ],
+    [
+     236,
+     244,
+     255
+    ]
+   ]
+  },
+  "dash_streak_glow": {
+   "id": 74764240051571,
+   "frames": 9,
+   "fps": 34.615385,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    78,
+    38
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.8,
+    3.8
+   ],
+   "offset": [
+    3,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "dash_x": {
+   "id": 104398913766958,
+   "frames": 13,
+   "fps": 40.880503,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    94,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9.4,
+    9
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "dash_x_glow",
+   "palette": [
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     172,
+     62
+    ],
+    [
+     255,
+     212,
+     112
+    ],
+    [
+     70,
+     136,
+     200
+    ],
+    [
+     118,
+     188,
+     234
+    ],
+    [
+     178,
+     222,
+     246
+    ],
+    [
+     226,
+     242,
+     252
+    ],
+    [
+     255,
+     250,
+     236
+    ]
+   ]
+  },
+  "dash_x_glow": {
+   "id": 134189989393355,
+   "frames": 13,
+   "fps": 40.880503,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    114,
+    110
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    11.4,
+    11
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "dodge_dust": {
+   "id": 107762263171056,
+   "frames": 10,
+   "fps": 33.467202,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    76,
+    54
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.6,
+    5.4
+   ],
+   "offset": [
+    0,
+    0.7
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "dodge_dust_glow",
+   "palette": [
+    [
+     86,
+     66,
+     52
+    ],
+    [
+     128,
+     104,
+     82
+    ],
+    [
+     172,
+     150,
+     120
+    ],
+    [
+     212,
+     196,
+     164
+    ],
+    [
+     238,
+     228,
+     204
+    ],
+    [
+     206,
+     236,
+     255
+    ],
+    [
+     112,
+     180,
+     250
+    ],
+    [
+     52,
+     110,
+     216
+    ]
+   ]
+  },
+  "dodge_dust_feet": {
+   "id": 123230745772362,
+   "frames": 11,
+   "fps": 33.13253,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    50,
+    24
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5,
+    2.4
+   ],
+   "offset": [
+    -0.8,
+    0.8
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     86,
+     66,
+     52
+    ],
+    [
+     128,
+     104,
+     82
+    ],
+    [
+     172,
+     150,
+     120
+    ],
+    [
+     212,
+     196,
+     164
+    ],
+    [
+     238,
+     228,
+     204
+    ],
+    [
+     206,
+     236,
+     255
+    ],
+    [
+     112,
+     180,
+     250
+    ],
+    [
+     52,
+     110,
+     216
+    ]
+   ]
+  },
+  "dodge_dust_glow": {
+   "id": 130946817620479,
+   "frames": 10,
+   "fps": 33.467202,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    88,
+    66
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.8,
+    6.6
+   ],
+   "offset": [
+    0,
+    0.7
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "dust_motes": {
+   "id": 77625747001247,
+   "frames": 30,
+   "fps": 6,
+   "columns": 5,
+   "rows": 6,
+   "cell": [
+    100,
+    80
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10,
+    8
+   ],
+   "offset": [
+    -1.2,
+    4
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "dust_motes_glow",
+   "palette": [
+    [
+     196,
+     160,
+     92
+    ],
+    [
+     226,
+     194,
+     124
+    ],
+    [
+     240,
+     216,
+     160
+    ]
+   ]
+  },
+  "dust_motes_glow": {
+   "id": 81806909527967,
+   "frames": 30,
+   "fps": 6,
+   "columns": 5,
+   "rows": 6,
+   "cell": [
+    112,
+    92
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    11.2,
+    9.2
+   ],
+   "offset": [
+    -1.2,
+    4
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "ember_slash": {
+   "id": 121539698614275,
+   "frames": 12,
+   "fps": 28.037383,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    90,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9,
+    9
+   ],
+   "offset": [
+    -0.4,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "ember_slash_glow",
+   "palette": [
+    [
+     196,
+     52,
+     28
+    ],
+    [
+     232,
+     92,
+     32
+    ],
+    [
+     250,
+     140,
+     42
+    ],
+    [
+     255,
+     184,
+     66
+    ],
+    [
+     255,
+     214,
+     112
+    ],
+    [
+     255,
+     240,
+     190
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     150,
+     64
+    ],
+    "brightness": 1,
+    "range": 8,
+    "peak": 0.04,
+    "rise": 0.04,
+    "fall": 0.3,
+    "flicker": 0.2,
+    "rate": 12
+   }
+  },
+  "ember_slash_glow": {
+   "id": 129348950683387,
+   "frames": 12,
+   "fps": 28.037383,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    102,
+    102
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    10.2,
+    10.2
+   ],
+   "offset": [
+    -0.4,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "embers": {
+   "id": 122642649498006,
+   "frames": 24,
+   "fps": 12,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    20,
+    36
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2,
+    3.6
+   ],
+   "offset": [
+    0.3,
+    1.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "embers_glow",
+   "palette": [
+    [
+     104,
+     26,
+     24
+    ],
+    [
+     172,
+     42,
+     28
+    ],
+    [
+     218,
+     82,
+     32
+    ],
+    [
+     250,
+     146,
+     44
+    ],
+    [
+     255,
+     200,
+     92
+    ],
+    [
+     255,
+     226,
+     150
+    ],
+    [
+     40,
+     26,
+     24
+    ],
+    [
+     86,
+     54,
+     40
+    ]
+   ]
+  },
+  "embers_glow": {
+   "id": 82953514015954,
+   "frames": 24,
+   "fps": 12,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    26,
+    42
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    2.6,
+    4.2
+   ],
+   "offset": [
+    0.3,
+    1.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "fire_burst": {
+   "id": 132974537587563,
+   "frames": 20,
+   "fps": 28.818444,
+   "columns": 4,
+   "rows": 5,
+   "cell": [
+    62,
+    48
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.2,
+    4.8
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "fire_burst_glow",
+   "palette": [
+    [
+     52,
+     28,
+     26
+    ],
+    [
+     148,
+     40,
+     28
+    ],
+    [
+     224,
+     88,
+     34
+    ],
+    [
+     250,
+     158,
+     54
+    ],
+    [
+     254,
+     220,
+     140
+    ],
+    [
+     86,
+     74,
+     72
+    ],
+    [
+     128,
+     114,
+     108
+    ],
+    [
+     170,
+     156,
+     146
+    ]
+   ]
+  },
+  "fire_burst_big": {
+   "id": 76265978513823,
+   "frames": 22,
+   "fps": 29.177719,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    82,
+    62
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.2,
+    6.2
+   ],
+   "offset": [
+    0,
+    2.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "fire_burst_big_glow",
+   "palette": [
+    [
+     52,
+     28,
+     26
+    ],
+    [
+     148,
+     40,
+     28
+    ],
+    [
+     224,
+     88,
+     34
+    ],
+    [
+     250,
+     158,
+     54
+    ],
+    [
+     254,
+     220,
+     140
+    ],
+    [
+     86,
+     74,
+     72
+    ],
+    [
+     128,
+     114,
+     108
+    ],
+    [
+     170,
+     156,
+     146
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     128,
+     44
+    ],
+    "brightness": 1.8,
+    "range": 12,
+    "up": 1.6,
+    "peak": 0,
+    "fall": 0.5,
+    "flicker": 0.25,
+    "rate": 12
+   }
+  },
+  "fire_burst_big_glow": {
+   "id": 74362292242574,
+   "frames": 22,
+   "fps": 29.177719,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    94,
+    74
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    9.4,
+    7.4
+   ],
+   "offset": [
+    0,
+    2.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "fire_burst_glow": {
+   "id": 98971336687047,
+   "frames": 20,
+   "fps": 28.818444,
+   "columns": 4,
+   "rows": 5,
+   "cell": [
+    74,
+    60
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.4,
+    6
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "fire_pool": {
+   "id": 130568128995047,
+   "frames": 12,
+   "fps": 12,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    54,
+    54
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.4,
+    5.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "fireball": {
+   "id": 126637676685259,
+   "frames": 10,
+   "fps": 25,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    25,
+    15
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.5,
+    1.5
+   ],
+   "offset": [
+    0.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "fireball_glow",
+   "palette": [
+    [
+     82,
+     16,
+     22
+    ],
+    [
+     164,
+     32,
+     26
+    ],
+    [
+     222,
+     78,
+     30
+    ],
+    [
+     252,
+     144,
+     42
+    ],
+    [
+     255,
+     208,
+     86
+    ],
+    [
+     255,
+     248,
+     204
+    ],
+    [
+     92,
+     78,
+     84
+    ],
+    [
+     156,
+     140,
+     136
+    ]
+   ]
+  },
+  "fireball_big": {
+   "id": 105822997452151,
+   "frames": 10,
+   "fps": 25,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    58,
+    27
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.8,
+    2.7
+   ],
+   "offset": [
+    1.9,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "fireball_big_glow",
+   "palette": [
+    [
+     82,
+     16,
+     22
+    ],
+    [
+     164,
+     32,
+     26
+    ],
+    [
+     222,
+     78,
+     30
+    ],
+    [
+     252,
+     144,
+     42
+    ],
+    [
+     255,
+     208,
+     86
+    ],
+    [
+     255,
+     248,
+     204
+    ],
+    [
+     92,
+     78,
+     84
+    ],
+    [
+     156,
+     140,
+     136
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     128,
+     44
+    ],
+    "brightness": 1.1,
+    "range": 9,
+    "rise": 0.06,
+    "fall": 0.08,
+    "flicker": 0.25,
+    "rate": 14
+   }
+  },
+  "fireball_big_glow": {
+   "id": 97293500698330,
+   "frames": 10,
+   "fps": 25,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    70,
+    39
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7,
+    3.9
+   ],
+   "offset": [
+    1.9,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "fireball_glow": {
+   "id": 122630399752013,
+   "frames": 10,
+   "fps": 25,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    37,
+    27
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.7,
+    2.7
+   ],
+   "offset": [
+    0.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "focus_lines": {
+   "id": 110936972088090,
+   "frames": 4,
+   "fps": 22.222222,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    360,
+    360
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    36,
+    36
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "screen": true
+  },
+  "frost_burst": {
+   "id": 113618908238696,
+   "frames": 16,
+   "fps": 26.936027,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    56,
+    56
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.6,
+    5.6
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "frost_burst_glow",
+   "palette": [
+    [
+     12,
+     40,
+     74
+    ],
+    [
+     24,
+     90,
+     146
+    ],
+    [
+     46,
+     150,
+     206
+    ],
+    [
+     122,
+     208,
+     240
+    ],
+    [
+     180,
+     228,
+     246
+    ],
+    [
+     196,
+     230,
+     246
+    ],
+    [
+     52,
+     104,
+     136
+    ],
+    [
+     150,
+     198,
+     218
+    ]
+   ],
+   "light": {
+    "colour": [
+     140,
+     212,
+     255
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.4
+   }
+  },
+  "frost_burst_glow": {
+   "id": 102977956040428,
+   "frames": 16,
+   "fps": 26.936027,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    68,
+    68
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.8,
+    6.8
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "frost_lance": {
+   "id": 71869316220046,
+   "frames": 6,
+   "fps": 20,
+   "columns": 1,
+   "rows": 6,
+   "cell": [
+    56,
+    15
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.6,
+    1.5
+   ],
+   "offset": [
+    1.2,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "frost_lance_glow",
+   "palette": [
+    [
+     12,
+     40,
+     74
+    ],
+    [
+     24,
+     90,
+     146
+    ],
+    [
+     46,
+     150,
+     206
+    ],
+    [
+     122,
+     208,
+     240
+    ],
+    [
+     180,
+     228,
+     246
+    ],
+    [
+     196,
+     230,
+     246
+    ],
+    [
+     52,
+     104,
+     136
+    ],
+    [
+     150,
+     198,
+     218
+    ]
+   ]
+  },
+  "frost_lance_glow": {
+   "id": 109494115098067,
+   "frames": 6,
+   "fps": 20,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    68,
+    27
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.8,
+    2.7
+   ],
+   "offset": [
+    1.2,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "glint": {
+   "id": 78733802346594,
+   "frames": 12,
+   "fps": 37.85489,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    32,
+    30
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.2,
+    3
+   ],
+   "offset": [
+    0.8,
+    1.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "glint_glow",
+   "palette": [
+    [
+     214,
+     146,
+     50
+    ],
+    [
+     248,
+     196,
+     90
+    ],
+    [
+     255,
+     226,
+     150
+    ],
+    [
+     255,
+     240,
+     204
+    ],
+    [
+     255,
+     252,
+     242
+    ]
+   ]
+  },
+  "glint_glow": {
+   "id": 92560163882223,
+   "frames": 12,
+   "fps": 37.85489,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    44,
+    42
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.4,
+    4.2
+   ],
+   "offset": [
+    0.8,
+    1.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "goblin_alert": {
+   "id": 122821833863137,
+   "frames": 12,
+   "fps": 20.27027,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    19,
+    23
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    1.9,
+    2.3
+   ],
+   "offset": [
+    0.05,
+    1.15
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     30,
+     24,
+     32
+    ],
+    [
+     204,
+     208,
+     222
+    ],
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     224,
+     50,
+     42
+    ],
+    [
+     150,
+     26,
+     30
+    ],
+    [
+     255,
+     222,
+     88
+    ]
+   ]
+  },
+  "goblin_dust": {
+   "id": 111012506838397,
+   "frames": 9,
+   "fps": 38.793103,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    50,
+    24
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5,
+    2.4
+   ],
+   "offset": [
+    0.9,
+    -1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     110,
+     84,
+     60
+    ],
+    [
+     150,
+     118,
+     82
+    ],
+    [
+     196,
+     168,
+     128
+    ],
+    [
+     78,
+     60,
+     46
+    ]
+   ]
+  },
+  "goblin_slash": {
+   "id": 110223032949932,
+   "frames": 11,
+   "fps": 33.536585,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    90,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9,
+    9
+   ],
+   "offset": [
+    -0.6,
+    -0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "goblin_slash_glow",
+   "palette": [
+    [
+     64,
+     14,
+     20
+    ],
+    [
+     100,
+     16,
+     26
+    ],
+    [
+     170,
+     30,
+     34
+    ],
+    [
+     220,
+     70,
+     40
+    ],
+    [
+     255,
+     170,
+     70
+    ],
+    [
+     255,
+     224,
+     150
+    ]
+   ]
+  },
+  "goblin_slash_glow": {
+   "id": 130526698255925,
+   "frames": 11,
+   "fps": 33.536585,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    102,
+    102
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    10.2,
+    10.2
+   ],
+   "offset": [
+    -0.6,
+    -0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "god_rays": {
+   "id": 76369556597882,
+   "frames": 6,
+   "fps": 1.25,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    360,
+    280
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    36,
+    28
+   ],
+   "offset": [
+    -4.6,
+    13.8
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "glow": "god_rays_glow"
+  },
+  "god_rays_glow": {
+   "id": 138929183170294,
+   "frames": 6,
+   "fps": 1.25,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    372,
+    292
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    37.2,
+    29.2
+   ],
+   "offset": [
+    -4.6,
+    13.8
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "grass_ripple": {
+   "id": 98124625866090,
+   "frames": 30,
+   "fps": 12,
+   "columns": 3,
+   "rows": 10,
+   "cell": [
+    300,
+    60
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    30,
+    6
+   ],
+   "offset": [
+    0,
+    3
+   ],
+   "brightness": 1.3,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "hawk_eye_aura": {
+   "id": 119975570326018,
+   "frames": 24,
+   "fps": 35.555556,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    37,
+    61
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.7,
+    6.1
+   ],
+   "offset": [
+    0.05,
+    0.75
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hawk_eye_aura_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "hawk_eye_aura_back": {
+   "id": 79280249253191,
+   "frames": 18,
+   "fps": 35.601266,
+   "columns": 6,
+   "rows": 3,
+   "cell": [
+    37,
+    61
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.7,
+    6.1
+   ],
+   "offset": [
+    0.05,
+    0.75
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "hawk_eye_aura_glow": {
+   "id": 138475299165282,
+   "frames": 24,
+   "fps": 35.555556,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    49,
+    73
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.9,
+    7.3
+   ],
+   "offset": [
+    0.05,
+    0.75
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "heal": {
+   "id": 139433864551780,
+   "frames": 18,
+   "fps": 21.126761,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    34,
+    46
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.4,
+    4.6
+   ],
+   "offset": [
+    0,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "heal_glow",
+   "palette": [
+    [
+     16,
+     54,
+     40
+    ],
+    [
+     36,
+     116,
+     64
+    ],
+    [
+     80,
+     176,
+     84
+    ],
+    [
+     146,
+     220,
+     112
+    ],
+    [
+     196,
+     232,
+     150
+    ],
+    [
+     228,
+     222,
+     178
+    ]
+   ]
+  },
+  "heal_glow": {
+   "id": 133531670361293,
+   "frames": 18,
+   "fps": 21.126761,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    46,
+    58
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.6,
+    5.8
+   ],
+   "offset": [
+    0,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "heal_light": {
+   "id": 76671283011358,
+   "frames": 24,
+   "fps": 33.802817,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    41,
+    65
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    6.5
+   ],
+   "offset": [
+    0.05,
+    0.85
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "heal_light_glow",
+   "palette": [
+    [
+     24,
+     64,
+     38
+    ],
+    [
+     40,
+     112,
+     60
+    ],
+    [
+     104,
+     190,
+     96
+    ],
+    [
+     172,
+     224,
+     140
+    ],
+    [
+     246,
+     196,
+     100
+    ],
+    [
+     250,
+     208,
+     136
+    ],
+    [
+     210,
+     226,
+     160
+    ],
+    [
+     255,
+     244,
+     214
+    ]
+   ]
+  },
+  "heal_light_back": {
+   "id": 119817352267003,
+   "frames": 18,
+   "fps": 33.802817,
+   "columns": 6,
+   "rows": 3,
+   "cell": [
+    41,
+    65
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    6.5
+   ],
+   "offset": [
+    0.05,
+    0.85
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     24,
+     64,
+     38
+    ],
+    [
+     40,
+     112,
+     60
+    ],
+    [
+     104,
+     190,
+     96
+    ],
+    [
+     172,
+     224,
+     140
+    ],
+    [
+     246,
+     196,
+     100
+    ],
+    [
+     250,
+     208,
+     136
+    ],
+    [
+     210,
+     226,
+     160
+    ],
+    [
+     255,
+     244,
+     214
+    ]
+   ]
+  },
+  "heal_light_glow": {
+   "id": 76422889565266,
+   "frames": 24,
+   "fps": 33.802817,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    53,
+    77
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.3,
+    7.7
+   ],
+   "offset": [
+    0.05,
+    0.85
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_crit": {
+   "id": 77091582967567,
+   "frames": 11,
+   "fps": 43.650794,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_crit_glow",
+   "palette": [
+    [
+     184,
+     66,
+     26
+    ],
+    [
+     234,
+     116,
+     36
+    ],
+    [
+     252,
+     162,
+     54
+    ],
+    [
+     255,
+     204,
+     100
+    ],
+    [
+     255,
+     226,
+     150
+    ],
+    [
+     255,
+     246,
+     218
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_crit_glow": {
+   "id": 131336633354590,
+   "frames": 11,
+   "fps": 43.650794,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_foe": {
+   "id": 73584210199318,
+   "frames": 11,
+   "fps": 41.984733,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    110,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11,
+    9
+   ],
+   "offset": [
+    -1.4,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_foe_glow",
+   "palette": [
+    [
+     150,
+     34,
+     20
+    ],
+    [
+     190,
+     48,
+     22
+    ],
+    [
+     222,
+     80,
+     28
+    ],
+    [
+     240,
+     112,
+     32
+    ],
+    [
+     255,
+     166,
+     66
+    ],
+    [
+     255,
+     220,
+     120
+    ],
+    [
+     255,
+     242,
+     206
+    ]
+   ]
+  },
+  "hit_foe_glow": {
+   "id": 117328668916627,
+   "frames": 11,
+   "fps": 41.984733,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14,
+    12
+   ],
+   "offset": [
+    -1.4,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_heavy": {
+   "id": 76170815903737,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_heavy_glow",
+   "palette": [
+    [
+     38,
+     70,
+     156
+    ],
+    [
+     58,
+     116,
+     210
+    ],
+    [
+     96,
+     168,
+     240
+    ],
+    [
+     150,
+     210,
+     252
+    ],
+    [
+     200,
+     232,
+     250
+    ],
+    [
+     244,
+     250,
+     255
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ],
+   "light": {
+    "colour": [
+     228,
+     236,
+     255
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.28
+   }
+  },
+  "hit_heavy_arcane": {
+   "id": 115687751609893,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_heavy_arcane_glow",
+   "palette": [
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     212,
+     140,
+     250
+    ],
+    [
+     236,
+     196,
+     255
+    ],
+    [
+     250,
+     238,
+     255
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ],
+   "light": {
+    "colour": [
+     190,
+     120,
+     255
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.28
+   }
+  },
+  "hit_heavy_arcane_glow": {
+   "id": 114843582531492,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_heavy_arrow": {
+   "id": 123233917585652,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_heavy_arrow_glow",
+   "palette": [
+    [
+     96,
+     78,
+     22
+    ],
+    [
+     160,
+     150,
+     44
+    ],
+    [
+     216,
+     196,
+     82
+    ],
+    [
+     232,
+     210,
+     112
+    ],
+    [
+     244,
+     228,
+     156
+    ],
+    [
+     254,
+     252,
+     236
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ],
+   "light": {
+    "colour": [
+     250,
+     236,
+     170
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.28
+   }
+  },
+  "hit_heavy_arrow_glow": {
+   "id": 125233580410761,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_heavy_fire": {
+   "id": 86667410716838,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_heavy_fire_glow",
+   "palette": [
+    [
+     140,
+     30,
+     20
+    ],
+    [
+     204,
+     56,
+     24
+    ],
+    [
+     240,
+     104,
+     32
+    ],
+    [
+     252,
+     156,
+     52
+    ],
+    [
+     255,
+     208,
+     108
+    ],
+    [
+     255,
+     240,
+     196
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     128,
+     44
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.28,
+    "flicker": 0.2,
+    "rate": 12
+   }
+  },
+  "hit_heavy_fire_glow": {
+   "id": 138787608257265,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_heavy_glow": {
+   "id": 97862086899783,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_heavy_holy": {
+   "id": 135841350369235,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    140,
+    110
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    14,
+    11
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_heavy_holy_glow",
+   "palette": [
+    [
+     150,
+     92,
+     30
+    ],
+    [
+     206,
+     128,
+     44
+    ],
+    [
+     240,
+     182,
+     80
+    ],
+    [
+     250,
+     206,
+     118
+    ],
+    [
+     254,
+     226,
+     166
+    ],
+    [
+     255,
+     250,
+     236
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     222,
+     150
+    ],
+    "brightness": 1.2,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.28
+   }
+  },
+  "hit_heavy_holy_glow": {
+   "id": 127943325459492,
+   "frames": 12,
+   "fps": 38.461538,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    170,
+    140
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    17,
+    14
+   ],
+   "offset": [
+    -2.2,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_spark": {
+   "id": 88981061347742,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    116,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_spark_glow",
+   "palette": [
+    [
+     38,
+     70,
+     156
+    ],
+    [
+     58,
+     116,
+     210
+    ],
+    [
+     96,
+     168,
+     240
+    ],
+    [
+     150,
+     210,
+     252
+    ],
+    [
+     200,
+     232,
+     250
+    ],
+    [
+     244,
+     250,
+     255
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_spark_arcane": {
+   "id": 79780197459596,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    116,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_spark_arcane_glow",
+   "palette": [
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     212,
+     140,
+     250
+    ],
+    [
+     236,
+     196,
+     255
+    ],
+    [
+     250,
+     238,
+     255
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_spark_arcane_glow": {
+   "id": 107072798226433,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    146,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.6,
+    12
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_spark_arrow": {
+   "id": 130267461343068,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    116,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_spark_arrow_glow",
+   "palette": [
+    [
+     96,
+     78,
+     22
+    ],
+    [
+     160,
+     150,
+     44
+    ],
+    [
+     216,
+     196,
+     82
+    ],
+    [
+     232,
+     210,
+     112
+    ],
+    [
+     244,
+     228,
+     156
+    ],
+    [
+     254,
+     252,
+     236
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_spark_arrow_glow": {
+   "id": 96313308361895,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    146,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.6,
+    12
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_spark_fire": {
+   "id": 74847307462815,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    116,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_spark_fire_glow",
+   "palette": [
+    [
+     140,
+     30,
+     20
+    ],
+    [
+     204,
+     56,
+     24
+    ],
+    [
+     240,
+     104,
+     32
+    ],
+    [
+     252,
+     156,
+     52
+    ],
+    [
+     255,
+     208,
+     108
+    ],
+    [
+     255,
+     240,
+     196
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_spark_fire_glow": {
+   "id": 127034840157390,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    146,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.6,
+    12
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_spark_glow": {
+   "id": 114594488874805,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    146,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.6,
+    12
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "hit_spark_holy": {
+   "id": 116457849521138,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    116,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "hit_spark_holy_glow",
+   "palette": [
+    [
+     150,
+     92,
+     30
+    ],
+    [
+     206,
+     128,
+     44
+    ],
+    [
+     240,
+     182,
+     80
+    ],
+    [
+     250,
+     206,
+     118
+    ],
+    [
+     254,
+     226,
+     166
+    ],
+    [
+     255,
+     250,
+     236
+    ],
+    [
+     92,
+     70,
+     52
+    ],
+    [
+     146,
+     116,
+     82
+    ]
+   ]
+  },
+  "hit_spark_holy_glow": {
+   "id": 110654683327122,
+   "frames": 11,
+   "fps": 45.454545,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    146,
+    120
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    14.6,
+    12
+   ],
+   "offset": [
+    -1.6,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "holy_burst": {
+   "id": 95549523801502,
+   "frames": 14,
+   "fps": 33.816425,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    104,
+    96
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10.4,
+    9.6
+   ],
+   "offset": [
+    -0.3,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "holy_burst_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     232,
+     176
+    ],
+    "brightness": 1.6,
+    "range": 11,
+    "peak": 0,
+    "fall": 0.38
+   }
+  },
+  "holy_burst_glow": {
+   "id": 119891208956431,
+   "frames": 14,
+   "fps": 33.816425,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    116,
+    108
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    11.6,
+    10.8
+   ],
+   "offset": [
+    -0.3,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "holy_pillar": {
+   "id": 135453794700258,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    82,
+    84
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.2,
+    8.4
+   ],
+   "offset": [
+    0,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "holy_pillar_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     222,
+     150
+    ],
+    "brightness": 0.7,
+    "range": 9,
+    "peak": 0.29,
+    "rise": 0.29,
+    "fall": 0.28
+   }
+  },
+  "holy_pillar_glow": {
+   "id": 105471014792862,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    94,
+    96
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    9.4,
+    9.6
+   ],
+   "offset": [
+    0,
+    0.4
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "impact_star": {
+   "id": 111010851508843,
+   "frames": 3,
+   "fps": 33.333333,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    320,
+    320
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    32,
+    32
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "screen": true
+  },
+  "judge_edge": {
+   "id": 79955272624742,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    192,
+    108
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    19.2,
+    10.8
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "screen": true
+  },
+  "knife": {
+   "id": 99325533954648,
+   "frames": 8,
+   "fps": 33.333333,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    21,
+    21
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.1,
+    2.1
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     24,
+     28,
+     44
+    ],
+    [
+     86,
+     96,
+     122
+    ],
+    [
+     160,
+     172,
+     194
+    ],
+    [
+     232,
+     238,
+     248
+    ],
+    [
+     112,
+     66,
+     36
+    ],
+    [
+     214,
+     164,
+     64
+    ]
+   ]
+  },
+  "knife_hit": {
+   "id": 99850248020516,
+   "frames": 8,
+   "fps": 43.010753,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    19,
+    19
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    1.9,
+    1.9
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     176,
+     70,
+     24
+    ],
+    [
+     232,
+     118,
+     34
+    ],
+    [
+     255,
+     178,
+     58
+    ],
+    [
+     255,
+     226,
+     112
+    ],
+    [
+     255,
+     248,
+     206
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ]
+  },
+  "ko_poof": {
+   "id": 105780850032664,
+   "frames": 14,
+   "fps": 25.270758,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    38,
+    44
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.8,
+    4.4
+   ],
+   "offset": [
+    0,
+    1.6
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     64,
+     50,
+     96
+    ],
+    [
+     112,
+     96,
+     156
+    ],
+    [
+     168,
+     156,
+     206
+    ],
+    [
+     222,
+     216,
+     242
+    ],
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     255,
+     214,
+     110
+    ],
+    [
+     255,
+     246,
+     200
+    ]
+   ]
+  },
+  "lamp_flame": {
+   "id": 116350856682354,
+   "frames": 12,
+   "fps": 10,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    9,
+    10
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    0.9,
+    1
+   ],
+   "offset": [
+    0.05,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "lamp_glow",
+   "palette": [
+    [
+     150,
+     36,
+     30
+    ],
+    [
+     214,
+     76,
+     30
+    ],
+    [
+     250,
+     146,
+     44
+    ],
+    [
+     255,
+     214,
+     102
+    ],
+    [
+     255,
+     247,
+     206
+    ]
+   ]
+  },
+  "lamp_glow": {
+   "id": 136416223769184,
+   "frames": 12,
+   "fps": 10,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    34,
+    34
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.4,
+    3.4
+   ],
+   "offset": [
+    0,
+    0.3
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "lamp_pool": {
+   "id": 80014081338088,
+   "frames": 12,
+   "fps": 10,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    64,
+    64
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.4,
+    6.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "leaf_gust": {
+   "id": 127206123503307,
+   "frames": 32,
+   "fps": 20.75227,
+   "columns": 3,
+   "rows": 11,
+   "cell": [
+    241,
+    81
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    24.1,
+    8.1
+   ],
+   "offset": [
+    0.05,
+    3.95
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     50,
+     56,
+     20
+    ],
+    [
+     116,
+     146,
+     44
+    ],
+    [
+     178,
+     198,
+     74
+    ],
+    [
+     214,
+     164,
+     48
+    ],
+    [
+     252,
+     214,
+     100
+    ],
+    [
+     230,
+     128,
+     160
+    ],
+    [
+     255,
+     204,
+     218
+    ]
+   ]
+  },
+  "leaves_fall": {
+   "id": 117717100675693,
+   "frames": 32,
+   "fps": 8,
+   "columns": 7,
+   "rows": 5,
+   "cell": [
+    44,
+    65
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.4,
+    6.5
+   ],
+   "offset": [
+    0,
+    3.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     48,
+     52,
+     18
+    ],
+    [
+     128,
+     140,
+     46
+    ],
+    [
+     172,
+     186,
+     68
+    ],
+    [
+     214,
+     214,
+     106
+    ],
+    [
+     204,
+     116,
+     40
+    ],
+    [
+     236,
+     164,
+     70
+    ],
+    [
+     120,
+     62,
+     28
+    ]
+   ]
+  },
+  "level_up": {
+   "id": 95122694693254,
+   "frames": 14,
+   "fps": 18.134715,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    38,
+    79
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.8,
+    7.9
+   ],
+   "offset": [
+    0,
+    1.65
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "level_up_glow",
+   "palette": [
+    [
+     72,
+     34,
+     12
+    ],
+    [
+     152,
+     82,
+     22
+    ],
+    [
+     216,
+     140,
+     34
+    ],
+    [
+     250,
+     192,
+     66
+    ],
+    [
+     252,
+     220,
+     128
+    ],
+    [
+     252,
+     222,
+     160
+    ]
+   ]
+  },
+  "level_up_glow": {
+   "id": 131014127591759,
+   "frames": 14,
+   "fps": 18.134715,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    50,
+    91
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5,
+    9.1
+   ],
+   "offset": [
+    0,
+    1.65
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mace_hit": {
+   "id": 119649845772109,
+   "frames": 11,
+   "fps": 37.671233,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    60,
+    58
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6,
+    5.8
+   ],
+   "offset": [
+    -0.3,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mace_hit_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ],
+    [
+     176,
+     150,
+     116
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     222,
+     150
+    ],
+    "brightness": 1.1,
+    "range": 9,
+    "peak": 0,
+    "fall": 0.26
+   }
+  },
+  "mace_hit_glow": {
+   "id": 132637875605480,
+   "frames": 11,
+   "fps": 37.671233,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    72,
+    70
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.2,
+    7
+   ],
+   "offset": [
+    -0.3,
+    -0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_cast_glow": {
+   "id": 102383447820979,
+   "frames": 12,
+   "fps": 20,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    22,
+    22
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.2,
+    2.2
+   ],
+   "offset": [
+    -0.3,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "mage_cast_glow_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_big": {
+   "id": 78117990451946,
+   "frames": 12,
+   "fps": 20,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    42,
+    56
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.2,
+    5.6
+   ],
+   "offset": [
+    -0.8,
+    0.6
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "mage_cast_glow_big_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_big_glow": {
+   "id": 79303318558335,
+   "frames": 12,
+   "fps": 20,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    54,
+    68
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.4,
+    6.8
+   ],
+   "offset": [
+    -0.8,
+    0.6
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "mage_cast_glow_big_in": {
+   "id": 123105128786584,
+   "frames": 7,
+   "fps": 23.333333,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    36,
+    36
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.6,
+    3.6
+   ],
+   "offset": [
+    -1.4,
+    2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mage_cast_glow_big_in_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_big_in_glow": {
+   "id": 86822979155138,
+   "frames": 7,
+   "fps": 23.333333,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    48,
+    48
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.8,
+    4.8
+   ],
+   "offset": [
+    -1.4,
+    2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_cast_glow_big_out": {
+   "id": 132060540940750,
+   "frames": 4,
+   "fps": 26.666667,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    40,
+    28
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4,
+    2.8
+   ],
+   "offset": [
+    -2,
+    2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mage_cast_glow_big_out_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_big_out_glow": {
+   "id": 129464445428346,
+   "frames": 4,
+   "fps": 26.666667,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    52,
+    40
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.2,
+    4
+   ],
+   "offset": [
+    -2,
+    2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_cast_glow_glow": {
+   "id": 109792633197003,
+   "frames": 12,
+   "fps": 20,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    34,
+    34
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.4,
+    3.4
+   ],
+   "offset": [
+    -0.3,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "mage_cast_glow_in": {
+   "id": 72566325474655,
+   "frames": 7,
+   "fps": 23.333333,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    28,
+    28
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.8,
+    2.8
+   ],
+   "offset": [
+    -0.3,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mage_cast_glow_in_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_in_glow": {
+   "id": 103883146921622,
+   "frames": 7,
+   "fps": 23.333333,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    40,
+    40
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4,
+    4
+   ],
+   "offset": [
+    -0.3,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_cast_glow_out": {
+   "id": 137845386494528,
+   "frames": 4,
+   "fps": 26.666667,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    32,
+    22
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.2,
+    2.2
+   ],
+   "offset": [
+    -0.8,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mage_cast_glow_out_glow",
+   "palette": [
+    [
+     28,
+     12,
+     66
+    ],
+    [
+     66,
+     30,
+     140
+    ],
+    [
+     116,
+     52,
+     206
+    ],
+    [
+     170,
+     88,
+     236
+    ],
+    [
+     222,
+     146,
+     250
+    ],
+    [
+     244,
+     212,
+     255
+    ],
+    [
+     236,
+     218,
+     244
+    ],
+    [
+     96,
+     210,
+     255
+    ]
+   ]
+  },
+  "mage_cast_glow_out_glow": {
+   "id": 71828551727097,
+   "frames": 4,
+   "fps": 26.666667,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    44,
+    34
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.4,
+    3.4
+   ],
+   "offset": [
+    -0.8,
+    2.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_charge": {
+   "id": 71504750641679,
+   "frames": 12,
+   "fps": 15,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    35,
+    25
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.5,
+    2.5
+   ],
+   "offset": [
+    0.05,
+    0.65
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "mage_charge_glow",
+   "palette": [
+    [
+     70,
+     14,
+     40
+    ],
+    [
+     146,
+     26,
+     54
+    ],
+    [
+     214,
+     58,
+     66
+    ],
+    [
+     250,
+     128,
+     64
+    ],
+    [
+     255,
+     200,
+     104
+    ],
+    [
+     255,
+     244,
+     208
+    ]
+   ]
+  },
+  "mage_charge_big": {
+   "id": 139804953840360,
+   "frames": 21,
+   "fps": 24.705882,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    27,
+    27
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.7,
+    2.7
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mage_charge_big_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     128,
+     44
+    ],
+    "brightness": 0.9,
+    "range": 7,
+    "peak": 0.8,
+    "rise": 0.8,
+    "fall": 0.05,
+    "flicker": 0.2,
+    "rate": 12
+   }
+  },
+  "mage_charge_big_glow": {
+   "id": 89063275235196,
+   "frames": 21,
+   "fps": 24.705882,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    37,
+    37
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.7,
+    3.7
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "mage_charge_glow": {
+   "id": 116235509879735,
+   "frames": 12,
+   "fps": 15,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    47,
+    37
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.7,
+    3.7
+   ],
+   "offset": [
+    0.05,
+    0.65
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "mana_ward_aura": {
+   "id": 127025276331544,
+   "frames": 16,
+   "fps": 16.129032,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    36,
+    52
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.6,
+    5.2
+   ],
+   "offset": [
+    0,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "mana_ward_aura_glow",
+   "palette": [
+    [
+     18,
+     30,
+     88
+    ],
+    [
+     40,
+     78,
+     182
+    ],
+    [
+     78,
+     142,
+     236
+    ],
+    [
+     150,
+     202,
+     255
+    ],
+    [
+     200,
+     226,
+     252
+    ],
+    [
+     255,
+     214,
+     110
+    ]
+   ]
+  },
+  "mana_ward_aura_glow": {
+   "id": 94126230184508,
+   "frames": 16,
+   "fps": 16.129032,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    48,
+    64
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.8,
+    6.4
+   ],
+   "offset": [
+    0,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "parry_burst": {
+   "id": 79651467358403,
+   "frames": 13,
+   "fps": 30.660377,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    108,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10.8,
+    9
+   ],
+   "offset": [
+    -0.5,
+    1.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "parry_burst_glow",
+   "palette": [
+    [
+     30,
+     64,
+     168
+    ],
+    [
+     44,
+     128,
+     226
+    ],
+    [
+     72,
+     186,
+     250
+    ],
+    [
+     150,
+     222,
+     255
+    ],
+    [
+     208,
+     242,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "light": {
+    "colour": [
+     196,
+     236,
+     255
+    ],
+    "brightness": 1.6,
+    "range": 11,
+    "right": -0.45,
+    "peak": 0,
+    "fall": 0.4
+   }
+  },
+  "parry_burst_glow": {
+   "id": 106348856525846,
+   "frames": 13,
+   "fps": 30.660377,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    120,
+    102
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    12,
+    10.2
+   ],
+   "offset": [
+    -0.5,
+    1.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "parry_flash": {
+   "id": 118987192472611,
+   "frames": 8,
+   "fps": 37.383178,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    52,
+    48
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.2,
+    4.8
+   ],
+   "offset": [
+    -0.5,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "parry_flash_glow",
+   "palette": [
+    [
+     30,
+     64,
+     168
+    ],
+    [
+     44,
+     128,
+     226
+    ],
+    [
+     72,
+     186,
+     250
+    ],
+    [
+     150,
+     222,
+     255
+    ],
+    [
+     208,
+     242,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ]
+  },
+  "parry_flash_glow": {
+   "id": 78351889542602,
+   "frames": 8,
+   "fps": 37.383178,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    64,
+    60
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.4,
+    6
+   ],
+   "offset": [
+    -0.5,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "parry_ring_floor": {
+   "id": 78701819638547,
+   "frames": 11,
+   "fps": 31.073446,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    86,
+    86
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.6,
+    8.6
+   ],
+   "offset": [
+    -0.55,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "parry_ring_floor_glow",
+   "palette": [
+    [
+     30,
+     64,
+     168
+    ],
+    [
+     44,
+     128,
+     226
+    ],
+    [
+     72,
+     186,
+     250
+    ],
+    [
+     150,
+     222,
+     255
+    ],
+    [
+     208,
+     242,
+     255
+    ]
+   ],
+   "floor": true
+  },
+  "parry_ring_floor_glow": {
+   "id": 133302380484721,
+   "frames": 11,
+   "fps": 31.073446,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    98,
+    98
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    9.8,
+    9.8
+   ],
+   "offset": [
+    -0.55,
+    0
+   ],
+   "brightness": 0.8,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "perfect_burst": {
+   "id": 128824399002190,
+   "frames": 16,
+   "fps": 28.880866,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    116,
+    94
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11.6,
+    9.4
+   ],
+   "offset": [
+    -0.6,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "perfect_burst_glow",
+   "palette": [
+    [
+     150,
+     44,
+     18
+    ],
+    [
+     226,
+     102,
+     30
+    ],
+    [
+     246,
+     154,
+     40
+    ],
+    [
+     255,
+     198,
+     70
+    ],
+    [
+     255,
+     224,
+     120
+    ],
+    [
+     255,
+     240,
+     170
+    ],
+    [
+     255,
+     250,
+     222
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     202,
+     104
+    ],
+    "brightness": 1.3,
+    "range": 10,
+    "peak": 0,
+    "fall": 0.4
+   }
+  },
+  "perfect_burst_glow": {
+   "id": 91292398420420,
+   "frames": 16,
+   "fps": 28.880866,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    128,
+    106
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    12.8,
+    10.6
+   ],
+   "offset": [
+    -0.6,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "perfect_glint": {
+   "id": 98986041328042,
+   "frames": 8,
+   "fps": 30.534351,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    15,
+    15
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    1.5,
+    1.5
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "perfect_glint_glow",
+   "palette": [
+    [
+     104,
+     46,
+     18
+    ],
+    [
+     178,
+     92,
+     22
+    ],
+    [
+     230,
+     148,
+     36
+    ],
+    [
+     255,
+     204,
+     74
+    ],
+    [
+     255,
+     238,
+     160
+    ],
+    [
+     255,
+     255,
+     236
+    ]
+   ]
+  },
+  "perfect_glint_glow": {
+   "id": 114415080326728,
+   "frames": 8,
+   "fps": 30.534351,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    23,
+    23
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    2.3,
+    2.3
+   ],
+   "offset": [
+    0.05,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "perfect_ring_floor": {
+   "id": 125108571130233,
+   "frames": 12,
+   "fps": 28.985507,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    101,
+    101
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10.1,
+    10.1
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "perfect_ring_floor_glow",
+   "palette": [
+    [
+     168,
+     66,
+     20
+    ],
+    [
+     230,
+     112,
+     32
+    ],
+    [
+     248,
+     160,
+     44
+    ],
+    [
+     255,
+     202,
+     76
+    ],
+    [
+     255,
+     230,
+     140
+    ]
+   ],
+   "floor": true
+  },
+  "perfect_ring_floor_glow": {
+   "id": 75856833704902,
+   "frames": 12,
+   "fps": 28.985507,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    113,
+    113
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    11.3,
+    11.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 0.8,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "petals": {
+   "id": 100877009321688,
+   "frames": 24,
+   "fps": 7.5,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    100,
+    60
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10,
+    6
+   ],
+   "offset": [
+    0,
+    3
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     150,
+     58,
+     92
+    ],
+    [
+     214,
+     104,
+     140
+    ],
+    [
+     244,
+     158,
+     184
+    ],
+    [
+     255,
+     210,
+     222
+    ],
+    [
+     255,
+     244,
+     240
+    ]
+   ]
+  },
+  "pierce_burst": {
+   "id": 70950521754034,
+   "frames": 10,
+   "fps": 37.878788,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    73,
+    41
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.3,
+    4.1
+   ],
+   "offset": [
+    -0.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "pierce_burst_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "pierce_burst_glow": {
+   "id": 90345425666957,
+   "frames": 10,
+   "fps": 37.878788,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    85,
+    53
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.5,
+    5.3
+   ],
+   "offset": [
+    -0.55,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "piercing_arrow": {
+   "id": 116350739344613,
+   "frames": 6,
+   "fps": 30,
+   "columns": 1,
+   "rows": 6,
+   "cell": [
+    65,
+    15
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.5,
+    1.5
+   ],
+   "offset": [
+    1.65,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "piercing_arrow_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "piercing_arrow_glow": {
+   "id": 117869012275509,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    77,
+    27
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.7,
+    2.7
+   ],
+   "offset": [
+    1.65,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "pollen": {
+   "id": 83205227865620,
+   "frames": 24,
+   "fps": 6,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    100,
+    60
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10,
+    6
+   ],
+   "offset": [
+    0,
+    3
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     168,
+     126,
+     50
+    ],
+    [
+     214,
+     168,
+     72
+    ],
+    [
+     236,
+     200,
+     104
+    ]
+   ]
+  },
+  "potion_pop": {
+   "id": 125745801103239,
+   "frames": 14,
+   "fps": 18.617021,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    24,
+    34
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.4,
+    3.4
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "potion_pop_glow",
+   "palette": [
+    [
+     18,
+     48,
+     82
+    ],
+    [
+     34,
+     102,
+     156
+    ],
+    [
+     66,
+     166,
+     206
+    ],
+    [
+     140,
+     218,
+     236
+    ],
+    [
+     184,
+     228,
+     240
+    ],
+    [
+     204,
+     228,
+     234
+    ]
+   ]
+  },
+  "potion_pop_glow": {
+   "id": 120463491476899,
+   "frames": 14,
+   "fps": 18.617021,
+   "columns": 5,
+   "rows": 3,
+   "cell": [
+    32,
+    42
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.2,
+    4.2
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "prayer_light": {
+   "id": 71401013748217,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 6,
+   "rows": 3,
+   "cell": [
+    29,
+    51
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.9,
+    5.1
+   ],
+   "offset": [
+    0.05,
+    0.55
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "prayer_light_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ]
+  },
+  "prayer_light_glow": {
+   "id": 78533456903872,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 6,
+   "rows": 3,
+   "cell": [
+    41,
+    63
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.1,
+    6.3
+   ],
+   "offset": [
+    0.05,
+    0.55
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "prayer_ring_floor": {
+   "id": 127333682227486,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    45,
+    45
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.5,
+    4.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "prayer_ring_floor_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "floor": true
+  },
+  "prayer_ring_floor_glow": {
+   "id": 83220297598691,
+   "frames": 18,
+   "fps": 31.358885,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    57,
+    57
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.7,
+    5.7
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "rainfire_drop": {
+   "id": 104874340813079,
+   "frames": 22,
+   "fps": 27.027027,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    58,
+    86
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.8,
+    8.6
+   ],
+   "offset": [
+    0.1,
+    3.6
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "rainfire_drop_glow",
+   "palette": [
+    [
+     52,
+     28,
+     26
+    ],
+    [
+     148,
+     40,
+     28
+    ],
+    [
+     224,
+     88,
+     34
+    ],
+    [
+     250,
+     158,
+     54
+    ],
+    [
+     254,
+     220,
+     140
+    ],
+    [
+     86,
+     74,
+     72
+    ],
+    [
+     128,
+     114,
+     108
+    ],
+    [
+     170,
+     156,
+     146
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     128,
+     44
+    ],
+    "brightness": 1.3,
+    "range": 10,
+    "up": 0.75,
+    "peak": 0.19,
+    "rise": 0.12,
+    "fall": 0.42,
+    "flicker": 0.25,
+    "rate": 14
+   }
+  },
+  "rainfire_drop_glow": {
+   "id": 99152769709117,
+   "frames": 22,
+   "fps": 27.027027,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    70,
+    98
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7,
+    9.8
+   ],
+   "offset": [
+    0.1,
+    3.6
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "revive_feathers": {
+   "id": 86369810737099,
+   "frames": 30,
+   "fps": 26.269702,
+   "columns": 6,
+   "rows": 5,
+   "cell": [
+    43,
+    67
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.3,
+    6.7
+   ],
+   "offset": [
+    0.05,
+    1.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "revive_feathers_glow",
+   "palette": [
+    [
+     66,
+     60,
+     96
+    ],
+    [
+     128,
+     138,
+     178
+    ],
+    [
+     184,
+     194,
+     220
+    ],
+    [
+     216,
+     216,
+     212
+    ],
+    [
+     234,
+     150,
+     52
+    ],
+    [
+     246,
+     196,
+     96
+    ],
+    [
+     250,
+     212,
+     150
+    ],
+    [
+     255,
+     240,
+     206
+    ]
+   ],
+   "light": {
+    "colour": [
+     255,
+     222,
+     150
+    ],
+    "brightness": 1,
+    "range": 9,
+    "peak": 0.29,
+    "rise": 0.24,
+    "fall": 0.6
+   }
+  },
+  "revive_feathers_glow": {
+   "id": 120635508584745,
+   "frames": 30,
+   "fps": 26.269702,
+   "columns": 6,
+   "rows": 5,
+   "cell": [
+    55,
+    79
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.5,
+    7.9
+   ],
+   "offset": [
+    0.05,
+    1.05
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "ripple_rings_floor": {
+   "id": 130041588799059,
+   "frames": 30,
+   "fps": 12,
+   "columns": 6,
+   "rows": 5,
+   "cell": [
+    61,
+    61
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.1,
+    6.1
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     132,
+     196,
+     210
+    ],
+    [
+     190,
+     232,
+     240
+    ],
+    [
+     232,
+     250,
+     252
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "floor": true
+  },
+  "rune_motes": {
+   "id": 126905810572873,
+   "frames": 40,
+   "fps": 20,
+   "columns": 7,
+   "rows": 6,
+   "cell": [
+    41,
+    51
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    5.1
+   ],
+   "offset": [
+    0.05,
+    2.45
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "rune_motes_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ]
+  },
+  "rune_motes_glow": {
+   "id": 90692015994226,
+   "frames": 40,
+   "fps": 20,
+   "columns": 7,
+   "rows": 6,
+   "cell": [
+    53,
+    63
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.3,
+    6.3
+   ],
+   "offset": [
+    0.05,
+    2.45
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "sanctuary_floor": {
+   "id": 99935816020928,
+   "frames": 24,
+   "fps": 20,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    63,
+    63
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.3,
+    6.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "sanctuary_floor_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "floor": true
+  },
+  "sanctuary_floor_glow": {
+   "id": 83378145013635,
+   "frames": 24,
+   "fps": 20,
+   "columns": 5,
+   "rows": 5,
+   "cell": [
+    75,
+    75
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.5,
+    7.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "sanctuary_floor_in": {
+   "id": 133409220527955,
+   "frames": 5,
+   "fps": 32.894737,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    63,
+    63
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.3,
+    6.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "sanctuary_floor_in_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "floor": true
+  },
+  "sanctuary_floor_in_glow": {
+   "id": 75962205648890,
+   "frames": 5,
+   "fps": 32.894737,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    75,
+    75
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.5,
+    7.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "sanctuary_floor_out": {
+   "id": 139048098924991,
+   "frames": 6,
+   "fps": 36.585366,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    65,
+    65
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.5,
+    6.5
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "sanctuary_floor_out_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ],
+   "floor": true
+  },
+  "sanctuary_floor_out_glow": {
+   "id": 137158238615728,
+   "frames": 6,
+   "fps": 36.585366,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    77,
+    77
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.7,
+    7.7
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "sanctuary_motes": {
+   "id": 99498512879888,
+   "frames": 24,
+   "fps": 20,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    31,
+    45
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.1,
+    4.5
+   ],
+   "offset": [
+    0.05,
+    0.15
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "sanctuary_motes_glow",
+   "palette": [
+    [
+     110,
+     62,
+     24
+    ],
+    [
+     214,
+     112,
+     38
+    ],
+    [
+     234,
+     152,
+     56
+    ],
+    [
+     242,
+     180,
+     76
+    ],
+    [
+     246,
+     196,
+     104
+    ],
+    [
+     250,
+     208,
+     132
+    ],
+    [
+     250,
+     214,
+     162
+    ],
+    [
+     255,
+     242,
+     208
+    ]
+   ]
+  },
+  "sanctuary_motes_glow": {
+   "id": 128326985622269,
+   "frames": 24,
+   "fps": 20,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    43,
+    57
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.3,
+    5.7
+   ],
+   "offset": [
+    0.05,
+    0.15
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "shield_chip": {
+   "id": 102363770126789,
+   "frames": 6,
+   "fps": 29.571217,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    28,
+    24
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.8,
+    2.4
+   ],
+   "offset": [
+    -0.3,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "shield_chip_glow",
+   "palette": [
+    [
+     26,
+     30,
+     78
+    ],
+    [
+     52,
+     82,
+     172
+    ],
+    [
+     96,
+     148,
+     236
+    ],
+    [
+     176,
+     214,
+     255
+    ],
+    [
+     246,
+     252,
+     255
+    ],
+    [
+     255,
+     210,
+     92
+    ],
+    [
+     190,
+     122,
+     38
+    ],
+    [
+     128,
+     196,
+     255
+    ]
+   ]
+  },
+  "shield_chip_glow": {
+   "id": 100346588580077,
+   "frames": 6,
+   "fps": 29.571217,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    36,
+    32
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.6,
+    3.2
+   ],
+   "offset": [
+    -0.3,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "slash_1": {
+   "id": 99426344595905,
+   "frames": 11,
+   "fps": 48.888889,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    100,
+    96
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    10,
+    9.6
+   ],
+   "offset": [
+    -0.6,
+    -0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "slash_1_glow",
+   "palette": [
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     172,
+     62
+    ],
+    [
+     255,
+     212,
+     112
+    ],
+    [
+     70,
+     136,
+     200
+    ],
+    [
+     118,
+     188,
+     234
+    ],
+    [
+     178,
+     222,
+     246
+    ],
+    [
+     226,
+     242,
+     252
+    ],
+    [
+     255,
+     250,
+     236
+    ]
+   ]
+  },
+  "slash_1_glow": {
+   "id": 92381232329470,
+   "frames": 11,
+   "fps": 48.888889,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    120,
+    116
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    12,
+    11.6
+   ],
+   "offset": [
+    -0.6,
+    -0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "slash_2": {
+   "id": 103193988843618,
+   "frames": 11,
+   "fps": 47.008547,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    110,
+    96
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    11,
+    9.6
+   ],
+   "offset": [
+    -0.6,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "slash_2_glow",
+   "palette": [
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     172,
+     62
+    ],
+    [
+     255,
+     212,
+     112
+    ],
+    [
+     70,
+     136,
+     200
+    ],
+    [
+     118,
+     188,
+     234
+    ],
+    [
+     178,
+     222,
+     246
+    ],
+    [
+     226,
+     242,
+     252
+    ],
+    [
+     255,
+     250,
+     236
+    ]
+   ]
+  },
+  "slash_2_glow": {
+   "id": 95163768259668,
+   "frames": 11,
+   "fps": 47.008547,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    130,
+    116
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    13,
+    11.6
+   ],
+   "offset": [
+    -0.6,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "slash_3": {
+   "id": 88199059344682,
+   "frames": 12,
+   "fps": 50.420168,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    134,
+    90
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    13.4,
+    9
+   ],
+   "offset": [
+    -0.3,
+    -0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "slash_3_glow",
+   "palette": [
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     172,
+     62
+    ],
+    [
+     255,
+     212,
+     112
+    ],
+    [
+     70,
+     136,
+     200
+    ],
+    [
+     118,
+     188,
+     234
+    ],
+    [
+     178,
+     222,
+     246
+    ],
+    [
+     226,
+     242,
+     252
+    ],
+    [
+     255,
+     250,
+     236
+    ]
+   ],
+   "light": {
+    "colour": [
+     228,
+     236,
+     255
+    ],
+    "brightness": 1,
+    "range": 9,
+    "peak": 0.04,
+    "rise": 0.03,
+    "fall": 0.3
+   }
+  },
+  "slash_3_floor": {
+   "id": 135402098931045,
+   "frames": 10,
+   "fps": 34.246575,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    76,
+    76
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.6,
+    7.6
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     228,
+     124,
+     40
+    ],
+    [
+     250,
+     172,
+     62
+    ],
+    [
+     255,
+     212,
+     112
+    ],
+    [
+     70,
+     136,
+     200
+    ],
+    [
+     118,
+     188,
+     234
+    ],
+    [
+     178,
+     222,
+     246
+    ],
+    [
+     226,
+     242,
+     252
+    ],
+    [
+     255,
+     250,
+     236
+    ]
+   ],
+   "floor": true
+  },
+  "slash_3_glow": {
+   "id": 124798339009412,
+   "frames": 12,
+   "fps": 50.420168,
+   "columns": 3,
+   "rows": 4,
+   "cell": [
+    154,
+    110
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    15.4,
+    11
+   ],
+   "offset": [
+    -0.3,
+    -0.3
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "sparkle_pool": {
+   "id": 90870360173463,
+   "frames": 12,
+   "fps": 5,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    13,
+    13
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    1.3,
+    1.3
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "sparkle_spot": {
+   "id": 115291256395281,
+   "frames": 48,
+   "fps": 20,
+   "columns": 7,
+   "rows": 7,
+   "cell": [
+    16,
+    16
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    1.6,
+    1.6
+   ],
+   "offset": [
+    0,
+    0.6
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "sparkle_spot_glow",
+   "palette": [
+    [
+     190,
+     140,
+     56
+    ],
+    [
+     228,
+     182,
+     84
+    ],
+    [
+     246,
+     222,
+     150
+    ],
+    [
+     250,
+     238,
+     196
+    ]
+   ]
+  },
+  "sparkle_spot_glow": {
+   "id": 100384373550340,
+   "frames": 48,
+   "fps": 20,
+   "columns": 7,
+   "rows": 7,
+   "cell": [
+    22,
+    22
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    2.2,
+    2.2
+   ],
+   "offset": [
+    0,
+    0.6
+   ],
+   "brightness": 0.9,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "sparkle_spot_near": {
+   "id": 127603356298287,
+   "frames": 48,
+   "fps": 20,
+   "columns": 7,
+   "rows": 7,
+   "cell": [
+    20,
+    20
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    2,
+    2
+   ],
+   "offset": [
+    0,
+    0.6
+   ],
+   "brightness": 0.9,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "speed_lines": {
+   "id": 131750454886289,
+   "frames": 10,
+   "fps": 25,
+   "columns": 2,
+   "rows": 5,
+   "cell": [
+    59,
+    33
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5.9,
+    3.3
+   ],
+   "offset": [
+    2.35,
+    1.45
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     206,
+     228,
+     255
+    ],
+    [
+     140,
+     182,
+     232
+    ],
+    [
+     120,
+     100,
+     82
+    ],
+    [
+     166,
+     146,
+     118
+    ],
+    [
+     206,
+     192,
+     162
+    ]
+   ]
+  },
+  "summon_circle_floor": {
+   "id": 114897380627974,
+   "frames": 20,
+   "fps": 10,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    77,
+    98
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.7,
+    9.8
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "summon_circle_floor_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ],
+   "floor": true
+  },
+  "summon_circle_floor_glow": {
+   "id": 106046142608985,
+   "frames": 20,
+   "fps": 10,
+   "columns": 5,
+   "rows": 4,
+   "cell": [
+    85,
+    106
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.5,
+    10.6
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "summon_circle_floor_in": {
+   "id": 128492975044532,
+   "frames": 6,
+   "fps": 25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    77,
+    98
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.7,
+    9.8
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "summon_circle_floor_in_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ],
+   "floor": true
+  },
+  "summon_circle_floor_in_glow": {
+   "id": 71258160234224,
+   "frames": 6,
+   "fps": 25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    85,
+    106
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.5,
+    10.6
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "summon_circle_floor_out": {
+   "id": 99671481434953,
+   "frames": 5,
+   "fps": 31.25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    77,
+    98
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    7.7,
+    9.8
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "summon_circle_floor_out_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ],
+   "floor": true
+  },
+  "summon_circle_floor_out_glow": {
+   "id": 116266408907560,
+   "frames": 5,
+   "fps": 31.25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    85,
+    106
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.5,
+    10.6
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft",
+   "floor": true
+  },
+  "summon_sigil": {
+   "id": 131443525348465,
+   "frames": 24,
+   "fps": 10,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    29,
+    40
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.9,
+    4
+   ],
+   "offset": [
+    -2.35,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "summon_sigil_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ]
+  },
+  "summon_sigil_glow": {
+   "id": 104497845047708,
+   "frames": 24,
+   "fps": 10,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    37,
+    48
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.7,
+    4.8
+   ],
+   "offset": [
+    -2.35,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "summon_sigil_in": {
+   "id": 108648665727210,
+   "frames": 5,
+   "fps": 31.25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    29,
+    40
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    2.9,
+    4
+   ],
+   "offset": [
+    -2.35,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "summon_sigil_in_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ]
+  },
+  "summon_sigil_in_glow": {
+   "id": 109646741523055,
+   "frames": 5,
+   "fps": 31.25,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    37,
+    48
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    3.7,
+    4.8
+   ],
+   "offset": [
+    -2.35,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "summon_sigil_out": {
+   "id": 73356749517989,
+   "frames": 6,
+   "fps": 30,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    34,
+    40
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    3.4,
+    4
+   ],
+   "offset": [
+    -2.7,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "summon_sigil_out_glow",
+   "palette": [
+    [
+     52,
+     16,
+     14
+    ],
+    [
+     132,
+     36,
+     22
+    ],
+    [
+     192,
+     62,
+     30
+    ],
+    [
+     234,
+     112,
+     40
+    ],
+    [
+     252,
+     164,
+     60
+    ],
+    [
+     255,
+     206,
+     104
+    ],
+    [
+     252,
+     220,
+     156
+    ],
+    [
+     96,
+     34,
+     24
+    ]
+   ]
+  },
+  "summon_sigil_out_glow": {
+   "id": 128065021632105,
+   "frames": 6,
+   "fps": 30,
+   "columns": 3,
+   "rows": 2,
+   "cell": [
+    42,
+    48
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    4.2,
+    4.8
+   ],
+   "offset": [
+    -2.7,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "sun_pool": {
+   "id": 129833784117593,
+   "frames": 8,
+   "fps": 1.333333,
+   "columns": 2,
+   "rows": 4,
+   "cell": [
+    116,
+    56
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    11.6,
+    5.6
+   ],
+   "offset": [
+    0.1,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "sunbeams": {
+   "id": 115903732518783,
+   "frames": 16,
+   "fps": 2.666667,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    240,
+    180
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    24,
+    18
+   ],
+   "offset": [
+    -3.2,
+    8.8
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "thunder_strike": {
+   "id": 99836468142718,
+   "frames": 15,
+   "fps": 30.364372,
+   "columns": 8,
+   "rows": 2,
+   "cell": [
+    46,
+    212
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.6,
+    21.2
+   ],
+   "offset": [
+    0,
+    8
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "thunder_strike_glow",
+   "palette": [
+    [
+     22,
+     30,
+     100
+    ],
+    [
+     46,
+     84,
+     220
+    ],
+    [
+     88,
+     150,
+     255
+    ],
+    [
+     166,
+     208,
+     255
+    ],
+    [
+     255,
+     246,
+     200
+    ],
+    [
+     255,
+     222,
+     110
+    ],
+    [
+     255,
+     255,
+     250
+    ],
+    [
+     38,
+     34,
+     66
+    ]
+   ],
+   "light": {
+    "colour": [
+     150,
+     190,
+     255
+    ],
+    "brightness": 2,
+    "range": 12,
+    "peak": 0.06,
+    "rise": 0.02,
+    "fall": 0.36,
+    "flicker": 0.45,
+    "rate": 25
+   }
+  },
+  "thunder_strike_glow": {
+   "id": 96701813853437,
+   "frames": 15,
+   "fps": 30.364372,
+   "columns": 8,
+   "rows": 2,
+   "cell": [
+    58,
+    224
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.8,
+    22.4
+   ],
+   "offset": [
+    0,
+    8
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "timing_burst": {
+   "id": 98210932922501,
+   "frames": 9,
+   "fps": 29.605263,
+   "columns": 3,
+   "rows": 3,
+   "cell": [
+    64,
+    64
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.4,
+    6.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     110,
+     64,
+     18
+    ],
+    [
+     206,
+     140,
+     36
+    ],
+    [
+     250,
+     200,
+     76
+    ],
+    [
+     255,
+     238,
+     160
+    ],
+    [
+     34,
+     62,
+     150
+    ],
+    [
+     84,
+     140,
+     236
+    ],
+    [
+     186,
+     216,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "screen": true
+  },
+  "timing_flash": {
+   "id": 133438283929176,
+   "frames": 4,
+   "fps": 26.666667,
+   "columns": 2,
+   "rows": 2,
+   "cell": [
+    64,
+    64
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.4,
+    6.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "palette": [
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "screen": true
+  },
+  "timing_ring": {
+   "id": 103865853263338,
+   "frames": 12,
+   "fps": 5,
+   "columns": 4,
+   "rows": 3,
+   "cell": [
+    64,
+    64
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.4,
+    6.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     110,
+     64,
+     18
+    ],
+    [
+     206,
+     140,
+     36
+    ],
+    [
+     250,
+     200,
+     76
+    ],
+    [
+     255,
+     238,
+     160
+    ],
+    [
+     34,
+     62,
+     150
+    ],
+    [
+     84,
+     140,
+     236
+    ],
+    [
+     186,
+     216,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "screen": true
+  },
+  "timing_sigil": {
+   "id": 109387190604620,
+   "frames": 15,
+   "fps": 5,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    64,
+    64
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.4,
+    6.4
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "palette": [
+    [
+     110,
+     64,
+     18
+    ],
+    [
+     206,
+     140,
+     36
+    ],
+    [
+     250,
+     200,
+     76
+    ],
+    [
+     255,
+     238,
+     160
+    ],
+    [
+     34,
+     62,
+     150
+    ],
+    [
+     84,
+     140,
+     236
+    ],
+    [
+     186,
+     216,
+     255
+    ],
+    [
+     255,
+     255,
+     255
+    ]
+   ],
+   "screen": true
+  },
+  "turn_ring": {
+   "id": 77136901067177,
+   "frames": 24,
+   "fps": 20,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    41,
+    57
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    4.1,
+    5.7
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "turn_ring_glow",
+   "palette": [
+    [
+     176,
+     108,
+     26
+    ],
+    [
+     232,
+     168,
+     52
+    ],
+    [
+     255,
+     208,
+     96
+    ],
+    [
+     255,
+     228,
+     150
+    ]
+   ],
+   "floor": true
+  },
+  "turn_ring_glow": {
+   "id": 105089497258930,
+   "frames": 24,
+   "fps": 20,
+   "columns": 6,
+   "rows": 4,
+   "cell": [
+    53,
+    69
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    5.3,
+    6.9
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 0.8,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "victory_stars": {
+   "id": 121943518497225,
+   "frames": 14,
+   "fps": 21.472393,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    50,
+    50
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5,
+    5
+   ],
+   "offset": [
+    0,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "victory_stars_glow",
+   "palette": [
+    [
+     72,
+     34,
+     12
+    ],
+    [
+     152,
+     82,
+     22
+    ],
+    [
+     216,
+     140,
+     34
+    ],
+    [
+     250,
+     192,
+     66
+    ],
+    [
+     252,
+     220,
+     128
+    ],
+    [
+     252,
+     222,
+     160
+    ]
+   ]
+  },
+  "victory_stars_glow": {
+   "id": 106376414728638,
+   "frames": 14,
+   "fps": 21.472393,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    62,
+    62
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.2,
+    6.2
+   ],
+   "offset": [
+    0,
+    0.2
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "volley_arrows": {
+   "id": 78212661054834,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    67,
+    37
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.7,
+    3.7
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "volley_arrows_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "volley_arrows_b": {
+   "id": 86412878036362,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    67,
+    37
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.7,
+    3.7
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "volley_arrows_b_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "volley_arrows_b_glow": {
+   "id": 102558109684467,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    79,
+    49
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.9,
+    4.9
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "volley_arrows_c": {
+   "id": 76286629116331,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    67,
+    37
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    6.7,
+    3.7
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "volley_arrows_c_glow",
+   "palette": [
+    [
+     30,
+     46,
+     24
+    ],
+    [
+     56,
+     132,
+     60
+    ],
+    [
+     150,
+     220,
+     110
+    ],
+    [
+     226,
+     180,
+     58
+    ],
+    [
+     250,
+     214,
+     132
+    ],
+    [
+     250,
+     222,
+     162
+    ],
+    [
+     124,
+     84,
+     48
+    ],
+    [
+     176,
+     184,
+     198
+    ]
+   ]
+  },
+  "volley_arrows_c_glow": {
+   "id": 126878304578431,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    79,
+    49
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.9,
+    4.9
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "volley_arrows_glow": {
+   "id": 103071748539391,
+   "frames": 6,
+   "fps": 30,
+   "columns": 2,
+   "rows": 3,
+   "cell": [
+    79,
+    49
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    7.9,
+    4.9
+   ],
+   "offset": [
+    2.15,
+    0.05
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "war_cry": {
+   "id": 72266032261512,
+   "frames": 14,
+   "fps": 25.362319,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    50,
+    52
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    5,
+    5.2
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "pixel",
+   "glow": "war_cry_glow",
+   "palette": [
+    [
+     92,
+     18,
+     22
+    ],
+    [
+     176,
+     36,
+     30
+    ],
+    [
+     230,
+     88,
+     38
+    ],
+    [
+     255,
+     160,
+     56
+    ],
+    [
+     255,
+     216,
+     104
+    ],
+    [
+     255,
+     248,
+     206
+    ]
+   ]
+  },
+  "war_cry_glow": {
+   "id": 89021666188842,
+   "frames": 14,
+   "fps": 25.362319,
+   "columns": 4,
+   "rows": 4,
+   "cell": [
+    62,
+    64
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    6.2,
+    6.4
+   ],
+   "offset": [
+    0,
+    0.1
+   ],
+   "brightness": 1,
+   "mode": "oneshot",
+   "look": "soft"
+  },
+  "water_glints": {
+   "id": 81712847651461,
+   "frames": 24,
+   "fps": 12,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    81,
+    41
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    8.1,
+    4.1
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "water_glints_glow",
+   "palette": [
+    [
+     176,
+     160,
+     112
+    ],
+    [
+     230,
+     214,
+     160
+    ],
+    [
+     244,
+     234,
+     200
+    ]
+   ],
+   "floor": true
+  },
+  "water_glints_glow": {
+   "id": 134503413224638,
+   "frames": 24,
+   "fps": 12,
+   "columns": 4,
+   "rows": 6,
+   "cell": [
+    89,
+    49
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    8.9,
+    4.9
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "brightness": 0.9,
+   "mode": "loop",
+   "look": "soft",
+   "floor": true
+  },
+  "waterfall_foam": {
+   "id": 115540082050935,
+   "frames": 12,
+   "fps": 12,
+   "columns": 2,
+   "rows": 6,
+   "cell": [
+    90,
+    30
+   ],
+   "pad": 1,
+   "scale": 1,
+   "size": [
+    9,
+    3
+   ],
+   "offset": [
+    0,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "pixel",
+   "glow": "waterfall_foam_glow",
+   "palette": [
+    [
+     42,
+     70,
+     72
+    ],
+    [
+     84,
+     118,
+     118
+    ],
+    [
+     138,
+     172,
+     168
+    ],
+    [
+     194,
+     218,
+     210
+    ],
+    [
+     220,
+     234,
+     228
+    ],
+    [
+     236,
+     244,
+     238
+    ]
+   ]
+  },
+  "waterfall_foam_glow": {
+   "id": 88470924096866,
+   "frames": 12,
+   "fps": 12,
+   "columns": 2,
+   "rows": 6,
+   "cell": [
+    102,
+    42
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    10.2,
+    4.2
+   ],
+   "offset": [
+    0,
+    0.9
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  },
+  "wind_streaks": {
+   "id": 113429462822638,
+   "frames": 24,
+   "fps": 8,
+   "columns": 3,
+   "rows": 8,
+   "cell": [
+    120,
+    30
+   ],
+   "pad": 1,
+   "scale": 0.5,
+   "size": [
+    12,
+    3
+   ],
+   "offset": [
+    0,
+    1.2
+   ],
+   "brightness": 1,
+   "mode": "loop",
+   "look": "soft"
+  }
+ }
+}

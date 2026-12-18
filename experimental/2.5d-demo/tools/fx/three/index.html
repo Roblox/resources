@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Rpg25d effects: gas-lamp flame</title>
+	<link rel="icon" href="data:,">
+	<script type="importmap">
+		{
+			"imports": {
+				"three": "./node_modules/three/build/three.module.js",
+				"three/addons/": "./node_modules/three/examples/jsm/"
+			}
+		}
+	</script>
+	<style>
+		html, body { margin: 0; height: 100%; background: #0a0f1c; overflow: hidden; }
+		canvas#view { display: block; width: 100vw; height: 100vh; }
+		#vignette {
+			position: fixed; inset: 0; pointer-events: none;
+			background: radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+		}
+		#panel {
+			position: fixed; top: 16px; left: 16px; color: #e9e2d0;
+			font: 13px/1.4 Georgia, serif; letter-spacing: 0.02em;
+			background: rgba(10, 14, 26, 0.75); border: 1px solid rgba(240, 200, 130, 0.25);
+			padding: 12px 14px; border-radius: 6px; max-width: 360px;
+		}
+		#panel h1 { font-size: 15px; margin: 0 0 8px; font-weight: normal; color: #f6c97c; letter-spacing: 0.08em; text-transform: uppercase; }
+		#panel button {
+			font: inherit; color: #e9e2d0; background: rgba(40, 46, 70, 0.7); border: 1px solid rgba(240, 200, 130, 0.3);
+			border-radius: 4px; padding: 4px 9px; margin: 0 4px 6px 0; cursor: pointer;
+		}
+		#panel button.on, #panel button:hover { background: rgba(150, 92, 34, 0.75); }
+		#panel button:disabled { opacity: 0.4; cursor: default; }
+		#panel p { margin: 4px 0 0; color: #b8b2a2; font-size: 12px; }
+		body.capture #panel, body.capture #vignette { display: none; }
+	</style>
+</head>
+<body>
+	<canvas id="view"></canvas>
+	<div id="vignette"></div>
+	<div id="panel">
+		<h1>Rpg25d effects</h1>
+		<button id="mode"></button><button id="framing"></button><button id="slow">Slow motion</button>
+		<p>Source effect draws the three.js effect. Baked sheets draws art/fx as the game plays it. The game camera reads src/shared/ViewConfig.json. Space pauses.</p>
+	</div>
+	<script type="module" src="./src/main.js"></script>
+</body>
+</html>

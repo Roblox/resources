@@ -1,0 +1,1278 @@
+{
+ "frames": 777,
+ "sha256": "730a3e9dbadd1a3e",
+ "size": [
+  64,
+  64
+ ],
+ "tracks": {
+  "archer.idle_BK": [
+   262,
+   262
+  ],
+  "archer.idle_FR": [
+   261,
+   261
+  ],
+  "archer.idle_LS": [
+   263,
+   263
+  ],
+  "archer.idle_RS": [
+   264,
+   264
+  ],
+  "archer.run_BK": [
+   271,
+   276
+  ],
+  "archer.run_FR": [
+   265,
+   270
+  ],
+  "archer.run_LS": [
+   277,
+   282
+  ],
+  "archer.run_RS": [
+   283,
+   288
+  ],
+  "archer.walk_BK": [
+   295,
+   300
+  ],
+  "archer.walk_FR": [
+   289,
+   294
+  ],
+  "archer.walk_LS": [
+   301,
+   306
+  ],
+  "archer.walk_RS": [
+   307,
+   312
+  ],
+  "archer_battle.cell_1_0": [
+   192,
+   192
+  ],
+  "archer_battle.cell_1_1": [
+   193,
+   193
+  ],
+  "archer_battle.cell_1_2": [
+   194,
+   194
+  ],
+  "archer_battle.cell_1_3": [
+   195,
+   195
+  ],
+  "archer_battle.cell_1_4": [
+   196,
+   196
+  ],
+  "archer_battle.cell_1_5": [
+   197,
+   197
+  ],
+  "archer_battle.cell_1_6": [
+   198,
+   198
+  ],
+  "archer_battle.cell_1_7": [
+   199,
+   199
+  ],
+  "archer_battle.cell_2_0": [
+   200,
+   200
+  ],
+  "archer_battle.cell_2_1": [
+   201,
+   201
+  ],
+  "archer_battle.cell_2_2": [
+   202,
+   202
+  ],
+  "archer_battle.cell_2_3": [
+   203,
+   203
+  ],
+  "archer_battle.cell_2_4": [
+   204,
+   204
+  ],
+  "archer_battle.cell_2_5": [
+   205,
+   205
+  ],
+  "archer_battle.cell_2_6": [
+   206,
+   206
+  ],
+  "archer_battle.cell_2_7": [
+   207,
+   207
+  ],
+  "archer_battle.cell_3_0": [
+   208,
+   208
+  ],
+  "archer_battle.cell_3_1": [
+   209,
+   209
+  ],
+  "archer_battle.cell_3_2": [
+   210,
+   210
+  ],
+  "archer_battle.cell_3_3": [
+   211,
+   211
+  ],
+  "archer_battle.cell_3_4": [
+   212,
+   212
+  ],
+  "archer_battle.cell_3_5": [
+   213,
+   213
+  ],
+  "archer_battle.cell_3_6": [
+   214,
+   214
+  ],
+  "archer_battle.cell_3_7": [
+   215,
+   215
+  ],
+  "archer_battle.cell_4_0": [
+   216,
+   216
+  ],
+  "archer_battle.cell_4_1": [
+   217,
+   217
+  ],
+  "archer_battle.cell_4_2": [
+   218,
+   218
+  ],
+  "archer_battle.cell_4_3": [
+   219,
+   219
+  ],
+  "archer_battle.cell_4_4": [
+   220,
+   220
+  ],
+  "archer_battle.cell_4_5": [
+   221,
+   221
+  ],
+  "archer_battle.cell_4_6": [
+   222,
+   222
+  ],
+  "archer_battle.cell_5_0": [
+   223,
+   223
+  ],
+  "archer_battle.cell_5_1": [
+   224,
+   224
+  ],
+  "archer_battle.cell_5_2": [
+   225,
+   225
+  ],
+  "archer_battle.cell_5_3": [
+   226,
+   226
+  ],
+  "archer_battle.cell_5_4": [
+   227,
+   227
+  ],
+  "baker.idle_BK": [
+   109,
+   109
+  ],
+  "baker.idle_FR": [
+   108,
+   108
+  ],
+  "baker.idle_LS": [
+   110,
+   110
+  ],
+  "baker.idle_RS": [
+   111,
+   111
+  ],
+  "baker.walk_BK": [
+   118,
+   123
+  ],
+  "baker.walk_FR": [
+   112,
+   117
+  ],
+  "baker.walk_LS": [
+   124,
+   129
+  ],
+  "baker.walk_RS": [
+   130,
+   135
+  ],
+  "baker_mara.idle_BK": [
+   314,
+   314
+  ],
+  "baker_mara.idle_FR": [
+   313,
+   313
+  ],
+  "baker_mara.idle_LS": [
+   315,
+   315
+  ],
+  "baker_mara.idle_RS": [
+   316,
+   316
+  ],
+  "baker_mara.walk_BK": [
+   323,
+   328
+  ],
+  "baker_mara.walk_FR": [
+   317,
+   322
+  ],
+  "baker_mara.walk_LS": [
+   329,
+   334
+  ],
+  "baker_mara.walk_RS": [
+   335,
+   340
+  ],
+  "chief.idle_BK": [
+   81,
+   81
+  ],
+  "chief.idle_FR": [
+   80,
+   80
+  ],
+  "chief.idle_LS": [
+   82,
+   82
+  ],
+  "chief.idle_RS": [
+   83,
+   83
+  ],
+  "chief.walk_BK": [
+   90,
+   95
+  ],
+  "chief.walk_FR": [
+   84,
+   89
+  ],
+  "chief.walk_LS": [
+   96,
+   101
+  ],
+  "chief.walk_RS": [
+   102,
+   107
+  ],
+  "cleric.idle_BK": [
+   342,
+   342
+  ],
+  "cleric.idle_FR": [
+   341,
+   341
+  ],
+  "cleric.idle_LS": [
+   343,
+   343
+  ],
+  "cleric.idle_RS": [
+   344,
+   344
+  ],
+  "cleric.run_BK": [
+   351,
+   356
+  ],
+  "cleric.run_FR": [
+   345,
+   350
+  ],
+  "cleric.run_LS": [
+   357,
+   362
+  ],
+  "cleric.run_RS": [
+   363,
+   368
+  ],
+  "cleric.walk_BK": [
+   375,
+   380
+  ],
+  "cleric.walk_FR": [
+   369,
+   374
+  ],
+  "cleric.walk_LS": [
+   381,
+   386
+  ],
+  "cleric.walk_RS": [
+   387,
+   392
+  ],
+  "cleric_battle.cell_1_0": [
+   228,
+   228
+  ],
+  "cleric_battle.cell_1_1": [
+   229,
+   229
+  ],
+  "cleric_battle.cell_1_2": [
+   230,
+   230
+  ],
+  "cleric_battle.cell_1_3": [
+   231,
+   231
+  ],
+  "cleric_battle.cell_1_4": [
+   232,
+   232
+  ],
+  "cleric_battle.cell_1_5": [
+   233,
+   233
+  ],
+  "cleric_battle.cell_1_6": [
+   234,
+   234
+  ],
+  "cleric_battle.cell_1_7": [
+   235,
+   235
+  ],
+  "cleric_battle.cell_2_0": [
+   236,
+   236
+  ],
+  "cleric_battle.cell_2_1": [
+   237,
+   237
+  ],
+  "cleric_battle.cell_2_2": [
+   238,
+   238
+  ],
+  "cleric_battle.cell_2_3": [
+   239,
+   239
+  ],
+  "cleric_battle.cell_2_4": [
+   240,
+   240
+  ],
+  "cleric_battle.cell_2_5": [
+   241,
+   241
+  ],
+  "cleric_battle.cell_3_0": [
+   242,
+   242
+  ],
+  "cleric_battle.cell_3_1": [
+   243,
+   243
+  ],
+  "cleric_battle.cell_3_2": [
+   244,
+   244
+  ],
+  "cleric_battle.cell_3_3": [
+   245,
+   245
+  ],
+  "cleric_battle.cell_3_4": [
+   246,
+   246
+  ],
+  "cleric_battle.cell_3_5": [
+   247,
+   247
+  ],
+  "cleric_battle.cell_4_0": [
+   248,
+   248
+  ],
+  "cleric_battle.cell_4_1": [
+   249,
+   249
+  ],
+  "cleric_battle.cell_4_2": [
+   250,
+   250
+  ],
+  "cleric_battle.cell_4_3": [
+   251,
+   251
+  ],
+  "cleric_battle.cell_4_4": [
+   252,
+   252
+  ],
+  "cleric_battle.cell_4_5": [
+   253,
+   253
+  ],
+  "cleric_battle.cell_4_6": [
+   254,
+   254
+  ],
+  "cleric_battle.cell_4_7": [
+   255,
+   255
+  ],
+  "cleric_battle.cell_5_0": [
+   256,
+   256
+  ],
+  "cleric_battle.cell_5_1": [
+   257,
+   257
+  ],
+  "cleric_battle.cell_5_2": [
+   258,
+   258
+  ],
+  "cleric_battle.cell_5_3": [
+   259,
+   259
+  ],
+  "cleric_battle.cell_5_4": [
+   260,
+   260
+  ],
+  "farmer.idle_BK": [
+   137,
+   137
+  ],
+  "farmer.idle_FR": [
+   136,
+   136
+  ],
+  "farmer.idle_LS": [
+   138,
+   138
+  ],
+  "farmer.idle_RS": [
+   139,
+   139
+  ],
+  "farmer.walk_BK": [
+   146,
+   151
+  ],
+  "farmer.walk_FR": [
+   140,
+   145
+  ],
+  "farmer.walk_LS": [
+   152,
+   157
+  ],
+  "farmer.walk_RS": [
+   158,
+   163
+  ],
+  "goblin_bow.idle_BK": [
+   394,
+   394
+  ],
+  "goblin_bow.idle_FR": [
+   393,
+   393
+  ],
+  "goblin_bow.idle_LS": [
+   395,
+   395
+  ],
+  "goblin_bow.idle_RS": [
+   396,
+   396
+  ],
+  "goblin_bow.walk_BK": [
+   403,
+   408
+  ],
+  "goblin_bow.walk_FR": [
+   397,
+   402
+  ],
+  "goblin_bow.walk_LS": [
+   409,
+   414
+  ],
+  "goblin_bow.walk_RS": [
+   415,
+   420
+  ],
+  "goblin_bow_battle.cell_1_0": [
+   421,
+   421
+  ],
+  "goblin_bow_battle.cell_1_1": [
+   422,
+   422
+  ],
+  "goblin_bow_battle.cell_1_2": [
+   423,
+   423
+  ],
+  "goblin_bow_battle.cell_1_3": [
+   424,
+   424
+  ],
+  "goblin_bow_battle.cell_1_4": [
+   425,
+   425
+  ],
+  "goblin_bow_battle.cell_1_5": [
+   426,
+   426
+  ],
+  "goblin_bow_battle.cell_1_6": [
+   427,
+   427
+  ],
+  "goblin_bow_battle.cell_1_7": [
+   428,
+   428
+  ],
+  "goblin_club.idle_BK": [
+   430,
+   430
+  ],
+  "goblin_club.idle_FR": [
+   429,
+   429
+  ],
+  "goblin_club.idle_LS": [
+   431,
+   431
+  ],
+  "goblin_club.idle_RS": [
+   432,
+   432
+  ],
+  "goblin_club.walk_BK": [
+   439,
+   444
+  ],
+  "goblin_club.walk_FR": [
+   433,
+   438
+  ],
+  "goblin_club.walk_LS": [
+   445,
+   450
+  ],
+  "goblin_club.walk_RS": [
+   451,
+   456
+  ],
+  "goblin_club_battle.cell_1_0": [
+   457,
+   457
+  ],
+  "goblin_club_battle.cell_1_1": [
+   458,
+   458
+  ],
+  "goblin_club_battle.cell_1_2": [
+   459,
+   459
+  ],
+  "goblin_club_battle.cell_1_3": [
+   460,
+   460
+  ],
+  "goblin_club_battle.cell_1_4": [
+   461,
+   461
+  ],
+  "goblin_club_battle.cell_1_5": [
+   462,
+   462
+  ],
+  "goblin_club_battle.cell_1_6": [
+   463,
+   463
+  ],
+  "goblin_club_battle.cell_1_7": [
+   464,
+   464
+  ],
+  "goblin_mage.idle_BK": [
+   165,
+   165
+  ],
+  "goblin_mage.idle_FR": [
+   164,
+   164
+  ],
+  "goblin_mage.idle_LS": [
+   166,
+   166
+  ],
+  "goblin_mage.idle_RS": [
+   167,
+   167
+  ],
+  "goblin_mage.walk_BK": [
+   174,
+   179
+  ],
+  "goblin_mage.walk_FR": [
+   168,
+   173
+  ],
+  "goblin_mage.walk_LS": [
+   180,
+   185
+  ],
+  "goblin_mage.walk_RS": [
+   186,
+   191
+  ],
+  "goblin_mage_battle.cell_1_0": [
+   465,
+   465
+  ],
+  "goblin_mage_battle.cell_1_1": [
+   466,
+   466
+  ],
+  "goblin_mage_battle.cell_1_2": [
+   467,
+   467
+  ],
+  "goblin_mage_battle.cell_1_3": [
+   468,
+   468
+  ],
+  "goblin_mage_battle.cell_1_4": [
+   469,
+   469
+  ],
+  "goblin_mage_battle.cell_1_5": [
+   470,
+   470
+  ],
+  "goblin_mage_battle.cell_1_6": [
+   471,
+   471
+  ],
+  "goblin_mage_battle.cell_1_7": [
+   472,
+   472
+  ],
+  "guild_adventurer.idle_BK": [
+   474,
+   474
+  ],
+  "guild_adventurer.idle_FR": [
+   473,
+   473
+  ],
+  "guild_adventurer.idle_LS": [
+   475,
+   475
+  ],
+  "guild_adventurer.idle_RS": [
+   476,
+   476
+  ],
+  "guild_adventurer.walk_BK": [
+   483,
+   488
+  ],
+  "guild_adventurer.walk_FR": [
+   477,
+   482
+  ],
+  "guild_adventurer.walk_LS": [
+   489,
+   494
+  ],
+  "guild_adventurer.walk_RS": [
+   495,
+   500
+  ],
+  "hero_f.idle_BK": [
+   53,
+   53
+  ],
+  "hero_f.idle_FR": [
+   52,
+   52
+  ],
+  "hero_f.idle_LS": [
+   54,
+   54
+  ],
+  "hero_f.idle_RS": [
+   55,
+   55
+  ],
+  "hero_f.walk_BK": [
+   62,
+   67
+  ],
+  "hero_f.walk_FR": [
+   56,
+   61
+  ],
+  "hero_f.walk_LS": [
+   68,
+   73
+  ],
+  "hero_f.walk_RS": [
+   74,
+   79
+  ],
+  "hero_m.idle_BK": [
+   1,
+   1
+  ],
+  "hero_m.idle_FR": [
+   0,
+   0
+  ],
+  "hero_m.idle_LS": [
+   2,
+   2
+  ],
+  "hero_m.idle_RS": [
+   3,
+   3
+  ],
+  "hero_m.run_BK": [
+   10,
+   15
+  ],
+  "hero_m.run_FR": [
+   4,
+   9
+  ],
+  "hero_m.run_LS": [
+   16,
+   21
+  ],
+  "hero_m.run_RS": [
+   22,
+   27
+  ],
+  "hero_m.walk_BK": [
+   34,
+   39
+  ],
+  "hero_m.walk_FR": [
+   28,
+   33
+  ],
+  "hero_m.walk_LS": [
+   40,
+   45
+  ],
+  "hero_m.walk_RS": [
+   46,
+   51
+  ],
+  "innkeeper.idle_BK": [
+   502,
+   502
+  ],
+  "innkeeper.idle_FR": [
+   501,
+   501
+  ],
+  "innkeeper.idle_LS": [
+   503,
+   503
+  ],
+  "innkeeper.idle_RS": [
+   504,
+   504
+  ],
+  "innkeeper.walk_BK": [
+   511,
+   516
+  ],
+  "innkeeper.walk_FR": [
+   505,
+   510
+  ],
+  "innkeeper.walk_LS": [
+   517,
+   522
+  ],
+  "innkeeper.walk_RS": [
+   523,
+   528
+  ],
+  "scholar_rowan.idle_BK": [
+   530,
+   530
+  ],
+  "scholar_rowan.idle_FR": [
+   529,
+   529
+  ],
+  "scholar_rowan.idle_LS": [
+   531,
+   531
+  ],
+  "scholar_rowan.idle_RS": [
+   532,
+   532
+  ],
+  "scholar_rowan.walk_BK": [
+   539,
+   544
+  ],
+  "scholar_rowan.walk_FR": [
+   533,
+   538
+  ],
+  "scholar_rowan.walk_LS": [
+   545,
+   550
+  ],
+  "scholar_rowan.walk_RS": [
+   551,
+   556
+  ],
+  "smith_garrick.idle_BK": [
+   558,
+   558
+  ],
+  "smith_garrick.idle_FR": [
+   557,
+   557
+  ],
+  "smith_garrick.idle_LS": [
+   559,
+   559
+  ],
+  "smith_garrick.idle_RS": [
+   560,
+   560
+  ],
+  "smith_garrick.walk_BK": [
+   567,
+   572
+  ],
+  "smith_garrick.walk_FR": [
+   561,
+   566
+  ],
+  "smith_garrick.walk_LS": [
+   573,
+   578
+  ],
+  "smith_garrick.walk_RS": [
+   579,
+   584
+  ],
+  "steward.idle_BK": [
+   586,
+   586
+  ],
+  "steward.idle_FR": [
+   585,
+   585
+  ],
+  "steward.idle_LS": [
+   587,
+   587
+  ],
+  "steward.idle_RS": [
+   588,
+   588
+  ],
+  "steward.walk_BK": [
+   595,
+   600
+  ],
+  "steward.walk_FR": [
+   589,
+   594
+  ],
+  "steward.walk_LS": [
+   601,
+   606
+  ],
+  "steward.walk_RS": [
+   607,
+   612
+  ],
+  "warrior.idle_BK": [
+   614,
+   614
+  ],
+  "warrior.idle_FR": [
+   613,
+   613
+  ],
+  "warrior.idle_LS": [
+   615,
+   615
+  ],
+  "warrior.idle_RS": [
+   616,
+   616
+  ],
+  "warrior.run_BK": [
+   623,
+   628
+  ],
+  "warrior.run_FR": [
+   617,
+   622
+  ],
+  "warrior.run_LS": [
+   629,
+   634
+  ],
+  "warrior.run_RS": [
+   635,
+   640
+  ],
+  "warrior.walk_BK": [
+   647,
+   652
+  ],
+  "warrior.walk_FR": [
+   641,
+   646
+  ],
+  "warrior.walk_LS": [
+   653,
+   658
+  ],
+  "warrior.walk_RS": [
+   659,
+   664
+  ],
+  "warrior_battle.cell_1_0": [
+   665,
+   665
+  ],
+  "warrior_battle.cell_1_1": [
+   666,
+   666
+  ],
+  "warrior_battle.cell_1_2": [
+   667,
+   667
+  ],
+  "warrior_battle.cell_1_3": [
+   668,
+   668
+  ],
+  "warrior_battle.cell_1_4": [
+   669,
+   669
+  ],
+  "warrior_battle.cell_1_5": [
+   670,
+   670
+  ],
+  "warrior_battle.cell_2_0": [
+   671,
+   671
+  ],
+  "warrior_battle.cell_2_1": [
+   672,
+   672
+  ],
+  "warrior_battle.cell_2_2": [
+   673,
+   673
+  ],
+  "warrior_battle.cell_2_3": [
+   674,
+   674
+  ],
+  "warrior_battle.cell_2_4": [
+   675,
+   675
+  ],
+  "warrior_battle.cell_2_5": [
+   676,
+   676
+  ],
+  "warrior_battle.cell_2_6": [
+   677,
+   677
+  ],
+  "warrior_battle.cell_3_0": [
+   678,
+   678
+  ],
+  "warrior_battle.cell_3_1": [
+   679,
+   679
+  ],
+  "warrior_battle.cell_3_2": [
+   680,
+   680
+  ],
+  "warrior_battle.cell_3_3": [
+   681,
+   681
+  ],
+  "warrior_battle.cell_3_4": [
+   682,
+   682
+  ],
+  "warrior_battle.cell_3_5": [
+   683,
+   683
+  ],
+  "warrior_battle.cell_4_0": [
+   684,
+   684
+  ],
+  "warrior_battle.cell_4_1": [
+   685,
+   685
+  ],
+  "warrior_battle.cell_4_2": [
+   686,
+   686
+  ],
+  "warrior_battle.cell_4_3": [
+   687,
+   687
+  ],
+  "warrior_battle.cell_4_4": [
+   688,
+   688
+  ],
+  "warrior_battle.cell_4_5": [
+   689,
+   689
+  ],
+  "warrior_battle.cell_4_6": [
+   690,
+   690
+  ],
+  "warrior_battle.cell_4_7": [
+   691,
+   691
+  ],
+  "warrior_battle.cell_5_0": [
+   692,
+   692
+  ],
+  "warrior_battle.cell_5_1": [
+   693,
+   693
+  ],
+  "warrior_battle.cell_5_2": [
+   694,
+   694
+  ],
+  "warrior_battle.cell_5_3": [
+   695,
+   695
+  ],
+  "wizard.idle_BK": [
+   697,
+   697
+  ],
+  "wizard.idle_FR": [
+   696,
+   696
+  ],
+  "wizard.idle_LS": [
+   698,
+   698
+  ],
+  "wizard.idle_RS": [
+   699,
+   699
+  ],
+  "wizard.run_BK": [
+   706,
+   711
+  ],
+  "wizard.run_FR": [
+   700,
+   705
+  ],
+  "wizard.run_LS": [
+   712,
+   717
+  ],
+  "wizard.run_RS": [
+   718,
+   723
+  ],
+  "wizard.walk_BK": [
+   730,
+   735
+  ],
+  "wizard.walk_FR": [
+   724,
+   729
+  ],
+  "wizard.walk_LS": [
+   736,
+   741
+  ],
+  "wizard.walk_RS": [
+   742,
+   747
+  ],
+  "wizard_battle.cell_1_0": [
+   748,
+   748
+  ],
+  "wizard_battle.cell_1_1": [
+   749,
+   749
+  ],
+  "wizard_battle.cell_1_2": [
+   750,
+   750
+  ],
+  "wizard_battle.cell_1_3": [
+   751,
+   751
+  ],
+  "wizard_battle.cell_1_4": [
+   752,
+   752
+  ],
+  "wizard_battle.cell_1_5": [
+   753,
+   753
+  ],
+  "wizard_battle.cell_1_6": [
+   754,
+   754
+  ],
+  "wizard_battle.cell_2_0": [
+   755,
+   755
+  ],
+  "wizard_battle.cell_2_1": [
+   756,
+   756
+  ],
+  "wizard_battle.cell_2_2": [
+   757,
+   757
+  ],
+  "wizard_battle.cell_2_3": [
+   758,
+   758
+  ],
+  "wizard_battle.cell_2_4": [
+   759,
+   759
+  ],
+  "wizard_battle.cell_2_5": [
+   760,
+   760
+  ],
+  "wizard_battle.cell_2_6": [
+   761,
+   761
+  ],
+  "wizard_battle.cell_3_0": [
+   762,
+   762
+  ],
+  "wizard_battle.cell_3_1": [
+   763,
+   763
+  ],
+  "wizard_battle.cell_3_2": [
+   764,
+   764
+  ],
+  "wizard_battle.cell_3_3": [
+   765,
+   765
+  ],
+  "wizard_battle.cell_3_4": [
+   766,
+   766
+  ],
+  "wizard_battle.cell_3_5": [
+   767,
+   767
+  ],
+  "wizard_battle.cell_3_6": [
+   768,
+   768
+  ],
+  "wizard_battle.cell_3_7": [
+   769,
+   769
+  ],
+  "wizard_battle.cell_4_0": [
+   770,
+   770
+  ],
+  "wizard_battle.cell_4_1": [
+   771,
+   771
+  ],
+  "wizard_battle.cell_4_2": [
+   772,
+   772
+  ],
+  "wizard_battle.cell_4_3": [
+   773,
+   773
+  ],
+  "wizard_battle.cell_4_4": [
+   774,
+   774
+  ],
+  "wizard_battle.cell_4_5": [
+   775,
+   775
+  ],
+  "wizard_battle.cell_4_6": [
+   776,
+   776
+  ]
+ }
+}

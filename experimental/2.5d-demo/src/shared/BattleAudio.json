@@ -1,0 +1,28 @@
+{
+  "about": "The battle's sounds (src/client/Battle/BattleSounds), by the names the cues and reactions use. Every id is a free asset from Roblox's licensed libraries in the Creator Store (Pro Sound Effects, APM, DistroKid); no ripped game audio. volume is the Sound's Volume.",
+  "sounds": {
+    "sword_combo": { "id": 9120710054, "name": "Whoosh Fast Swish By 1 (SFX)", "creator": "ProSoundEffects", "volume": 0.55 },
+    "sword_heavy": { "id": 9120703361, "name": "Whoosh Combo Of Impacts Bys 3 (SFX)", "creator": "ProSoundEffects", "volume": 0.6 },
+    "dash": { "id": 9119466852, "name": "Spirit Pass Bys Fast Overlapping Whooshes 2 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "ember": { "id": 9125646918, "name": "Magic Whooshes Pass Bys Metallic Shimmering 7 (SFX)", "creator": "ProSoundEffects", "volume": 0.55 },
+    "knife_throw": { "id": 9120713942, "name": "Whoosh Fast Swish By 5 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "war_cry": { "id": 9118910037, "name": "Sergeant Shouts 11 (SFX)", "creator": "ProSoundEffects", "volume": 0.6 },
+    "guard": { "id": 9119072674, "name": "Shield Clang As Hit Metal Sword Hubcap 2 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "flee": { "id": 9113471779, "name": "Body Fall Master 4 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "potion": { "id": 9113598888, "name": "Bubble Byes 1 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "counter": { "id": 9120715547, "name": "Whoosh Fast Swish By 2 (SFX)", "creator": "ProSoundEffects", "volume": 0.6 },
+    "goblin_swing": { "id": 9120710054, "name": "Whoosh Fast Swish By 1 (SFX)", "creator": "ProSoundEffects", "volume": 0.45 },
+    "goblin_dash": { "id": 9120703361, "name": "Whoosh Combo Of Impacts Bys 3 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "goblin_feint": { "id": 9119466852, "name": "Spirit Pass Bys Fast Overlapping Whooshes 2 (SFX)", "creator": "ProSoundEffects", "volume": 0.45 },
+    "fire_cast": { "id": 9118883081, "name": "Searing Bursts 15 (SFX)", "creator": "ProSoundEffects", "volume": 0.55 },
+    "rainfire": { "id": 9118886448, "name": "Searing Bursts 14 (SFX)", "creator": "ProSoundEffects", "volume": 0.55 },
+    "hit": { "id": 9113523853, "name": "Body Impact 19 (SFX)", "creator": "ProSoundEffects", "volume": 0.7 },
+    "hurt": { "id": 9120415730, "name": "Video Game Effects 1 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "break": { "id": 9125819216, "name": "Robot Impact Miscellaneous Metal Clangs 4 (SFX)", "creator": "ProSoundEffects", "volume": 0.7 },
+    "parry": { "id": 9119072660, "name": "Shield Clang As Hit Metal Sword Hubcap 1 (SFX)", "creator": "ProSoundEffects", "volume": 0.7 },
+    "dodge": { "id": 9120713942, "name": "Whoosh Fast Swish By 5 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "heal": { "id": 9116418035, "name": "Magic Tone Falling Shimmer Flanged 3 (SFX)", "creator": "ProSoundEffects", "volume": 0.5 },
+    "victory": { "id": 1836473422, "name": "Victory Fanfare Sting", "creator": "APMOfficial", "volume": 0.6 },
+    "battle_music": { "id": 98662458200229, "name": "Cinematic Orchestral JRPG Battle", "creator": "DistrokidOfficial", "volume": 0.3 }
+  }
+}

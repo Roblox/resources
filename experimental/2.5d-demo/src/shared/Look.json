@@ -1,0 +1,715 @@
+{
+ "about": "Light and post effects per mood, applied by LookApply.luau to Lighting (at server start). Colours are [r, g, b] from 0 to 255. images: the overlay images (vignette: art/look/vignette.png, clear inside 42 percent of the half-diagonal); a mood's vignette is the overlay's strength, 0 to 1. The game starts in Green Hills, so its mood (fields) is the default. Every outdoor mood of the walk (fields, town, arena) shares one sun, low in front of the scene and to its left (ClockTime 16 at latitude 41.7333: GetSunDirection (-0.82, 0.47, 0.31); a sun from behind darkens every camera-facing card and sprite), and nobody moves ClockTime or GeographicLatitude in one mood alone, since AreaMood swaps moods at a seam with no crossfade; src/client/AreaMood.luau applies the Mood attribute of the area the character stands in. town (StarterTown, BlacksmithTown) and arena are the fields mood with a few values changed. A mood's rain block holds the values its lighting, bloom, grade, sun rays and vignette take in a full shower; LookApply.rain blends toward it as the sky fills (src/client/Weather), and a rain block never names dof, which the battle camera holds.",
+ "mood": "fields",
+ "moods": {
+  "day": {
+   "lighting": {
+    "ClockTime": 14.5,
+    "GeographicLatitude": 41.7333,
+    "Brightness": 2.5,
+    "Ambient": [
+     70,
+     70,
+     80
+    ],
+    "OutdoorAmbient": [
+     128,
+     128,
+     140
+    ],
+    "ColorShift_Top": [
+     0,
+     0,
+     0
+    ],
+    "ColorShift_Bottom": [
+     0,
+     0,
+     0
+    ],
+    "EnvironmentDiffuseScale": 0.5,
+    "EnvironmentSpecularScale": 0.3,
+    "ExposureCompensation": 0,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.2,
+    "FogColor": [
+     190,
+     210,
+     230
+    ],
+    "FogStart": 400,
+    "FogEnd": 1500
+   },
+   "bloom": {
+    "Intensity": 0.8,
+    "Size": 30,
+    "Threshold": 0.95
+   },
+   "dof": {
+    "FarIntensity": 0,
+    "FocusDistance": 80,
+    "InFocusRadius": 16,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": 0,
+    "Contrast": 0.1,
+    "Saturation": 0.1,
+    "TintColor": [
+     255,
+     252,
+     245
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0,
+    "Spread": 1
+   },
+   "vignette": 0.45
+  },
+  "fields": {
+   "about": "Green Hills, a stage of its own behind portals. Its sun stays the walk's (ClockTime 16 at latitude 41.7333: GetSunDirection (-0.82, 0.47, 0.31), low in front and to the left, so the cards and sprites face it), and the field breaks it: Green Hills stands a canopy of shade casters on that sun's rays, out of every camera's sight, so the floor lies in dappled shade with a pool of full sun at each clearing, the near band and the tree line's foot in deep shade, and four clouds drift over (seed the area again after any change to ClockTime or GeographicLatitude). Most of the frame is shade, so OutdoorAmbient and Ambient carry it (shade 0.10 to 0.25 luma) and Brightness 7 the pools (0.6 to 0.8); Contrast 0.15, since 0.4 crushed the shade to black (0.04 to 0.06). Judged at Level21 against targets for a glade (p5 0.06 to 0.08, median 0.21, p95 0.63 to 0.70, p99 0.77 to 0.84).",
+   "lighting": {
+    "ClockTime": 16,
+    "GeographicLatitude": 41.7333,
+    "Brightness": 7,
+    "Ambient": [
+     135,
+     132,
+     142
+    ],
+    "OutdoorAmbient": [
+     185,
+     182,
+     195
+    ],
+    "ColorShift_Top": [
+     255,
+     218,
+     172
+    ],
+    "ColorShift_Bottom": [
+     72,
+     82,
+     120
+    ],
+    "EnvironmentDiffuseScale": 0.6,
+    "EnvironmentSpecularScale": 0.15,
+    "ExposureCompensation": 0.6,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.55,
+    "FogColor": [
+     96,
+     98,
+     108
+    ],
+    "FogStart": 110,
+    "FogEnd": 400
+   },
+   "bloom": {
+    "Intensity": 0.45,
+    "Size": 40,
+    "Threshold": 0.94
+   },
+   "dof": {
+    "FarIntensity": 0,
+    "FocusDistance": 80,
+    "InFocusRadius": 8,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": 0,
+    "Contrast": 0.15,
+    "Saturation": -0.2,
+    "TintColor": [
+     255,
+     236,
+     210
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0.03,
+    "Spread": 0.7
+   },
+   "vignette": 0.75,
+   "rain": {
+    "lighting": {
+     "Brightness": 1.8,
+     "Ambient": [
+      78,
+      80,
+      92
+     ],
+     "OutdoorAmbient": [
+      92,
+      98,
+      112
+     ],
+     "ColorShift_Top": [
+      170,
+      178,
+      190
+     ],
+     "ColorShift_Bottom": [
+      68,
+      80,
+      108
+     ],
+     "ExposureCompensation": 0.3,
+     "ShadowSoftness": 0.75,
+     "FogColor": [
+      156,
+      166,
+      178
+     ],
+     "FogStart": 90,
+     "FogEnd": 300
+    },
+    "bloom": {
+     "Intensity": 0.4,
+     "Threshold": 0.95
+    },
+    "grade": {
+     "Brightness": -0.01,
+     "Contrast": 0.1,
+     "Saturation": -0.36,
+     "TintColor": [
+      226,
+      234,
+      248
+     ]
+    },
+    "sunRays": {
+     "Intensity": 0
+    },
+    "vignette": 0.72
+   }
+  },
+  "painted": {
+   "about": "The painted strip: the fields' light on the characters, without what washes a painting out. Its layers draw at LightInfluence 0, so only the post effects reach them: the town's bloom (high threshold), a lower exposure, and no fog within the strip's 110 to 140 studs.",
+   "lighting": {
+    "ClockTime": 16,
+    "GeographicLatitude": 41.7333,
+    "Brightness": 7,
+    "Ambient": [
+     135,
+     132,
+     142
+    ],
+    "OutdoorAmbient": [
+     185,
+     182,
+     195
+    ],
+    "ColorShift_Top": [
+     255,
+     218,
+     172
+    ],
+    "ColorShift_Bottom": [
+     72,
+     82,
+     120
+    ],
+    "EnvironmentDiffuseScale": 0.6,
+    "EnvironmentSpecularScale": 0.15,
+    "ExposureCompensation": 0,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.55,
+    "FogColor": [
+     96,
+     98,
+     108
+    ],
+    "FogStart": 2000,
+    "FogEnd": 4000
+   },
+   "bloom": {
+    "Intensity": 0.22,
+    "Size": 24,
+    "Threshold": 1.15
+   },
+   "dof": {
+    "FarIntensity": 0,
+    "FocusDistance": 80,
+    "InFocusRadius": 8,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": 0,
+    "Contrast": 0.15,
+    "Saturation": -0.2,
+    "TintColor": [
+     255,
+     236,
+     210
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0.03,
+    "Spread": 0.7
+   },
+   "vignette": 0.75,
+   "rain": {
+    "lighting": {
+     "Brightness": 1.8,
+     "Ambient": [
+      78,
+      80,
+      92
+     ],
+     "OutdoorAmbient": [
+      92,
+      98,
+      112
+     ],
+     "ColorShift_Top": [
+      170,
+      178,
+      190
+     ],
+     "ColorShift_Bottom": [
+      68,
+      80,
+      108
+     ],
+     "ExposureCompensation": 0.3,
+     "ShadowSoftness": 0.75,
+     "FogColor": [
+      156,
+      166,
+      178
+     ],
+     "FogStart": 90,
+     "FogEnd": 300
+    },
+    "bloom": {
+     "Intensity": 0.4,
+     "Threshold": 0.95
+    },
+    "grade": {
+     "Brightness": -0.01,
+     "Contrast": 0.1,
+     "Saturation": -0.36,
+     "TintColor": [
+      226,
+      234,
+      248
+     ]
+    },
+    "sunRays": {
+     "Intensity": 0
+    },
+    "vignette": 0.72
+   }
+  },
+  "cave": {
+   "lighting": {
+    "ClockTime": 0,
+    "GeographicLatitude": 41.7333,
+    "Brightness": 0,
+    "Ambient": [
+     18,
+     18,
+     28
+    ],
+    "OutdoorAmbient": [
+     14,
+     14,
+     24
+    ],
+    "ColorShift_Top": [
+     0,
+     0,
+     0
+    ],
+    "ColorShift_Bottom": [
+     0,
+     0,
+     0
+    ],
+    "EnvironmentDiffuseScale": 0.3,
+    "EnvironmentSpecularScale": 0.3,
+    "ExposureCompensation": 0.4,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.2,
+    "FogColor": [
+     20,
+     26,
+     44
+    ],
+    "FogStart": 2000,
+    "FogEnd": 4000
+   },
+   "bloom": {
+    "Intensity": 1.2,
+    "Size": 48,
+    "Threshold": 0.92
+   },
+   "dof": {
+    "FarIntensity": 0.5,
+    "FocusDistance": 80,
+    "InFocusRadius": 6,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": 0.025,
+    "Contrast": 0.08,
+    "Saturation": 0.05,
+    "TintColor": [
+     255,
+     246,
+     255
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0,
+    "Spread": 1
+   },
+   "vignette": 0.55,
+   "about": "The baked-light cave: night with almost no ambient, so the campfire's real light lights the rock and the baked sprites carry their own (src/client/BakedLight)."
+  },
+  "town": {
+   "about": "StarterTown and BlacksmithTown, each a stage of its own behind portals, so this mood has its own sun: low behind the houses on the left (ClockTime 15.6 at latitude -6: GetSunDirection (-0.70, 0.51, -0.49); at (-0.78, 0.51, -0.37) a plaster wall turned to it clipped), so the house fronts stand in shade under a warm bounce (ColorShift_Bottom), the houses throw their shadows across the back of the street and the light falls in pools: the sun through the gaps, the lamps, the lit windows' spill, the lanterns over the lane under the walk's front wall and the forge's fire. A front sun of Brightness 7 is flat; at 3.3 and over, a plaster wall turned to it (the BlacksmithTown inn's west side) clipped, and at 1.5 the street is the lamps' alone (dusk). ExposureCompensation stays 0.55, as the sprites' glow (SpritePose.GLOW_CAP) and the Neon panes were judged under it: at 1.15, with every light 1.5 times dimmer, the same frame drew each townsperson near a lamp white. The shade is warm and the grade gentle: at Contrast 0.4, Saturation -0.38 and a blue Ambient (106, 109, 139) the bottom third read 0.05 to 0.10 mean luma with p5 0 and the walk's front wall a cool grey, against a target of 0.17 to 0.21 and warm; Contrast 0.25, Saturation -0.24, a warmer tint and a warm Ambient and OutdoorAmbient lifted the shade by a third and the frame's warmth (mean R - B) from 0.06 to 0.15 to 0.18. Judged at Level21 and Level15. Visual polish: lamp and shop spill peaks are capped; bloom is limited to small highlights. Far scenery stays sharp; foreground blur is authored separately.",
+   "lighting": {
+    "ClockTime": 15.6,
+    "GeographicLatitude": -6,
+    "Brightness": 2.4,
+    "Ambient": [
+     146,
+     128,
+     126
+    ],
+    "OutdoorAmbient": [
+     170,
+     160,
+     170
+    ],
+    "ColorShift_Top": [
+     255,
+     186,
+     126
+    ],
+    "ColorShift_Bottom": [
+     240,
+     176,
+     136
+    ],
+    "EnvironmentDiffuseScale": 0.61,
+    "EnvironmentSpecularScale": 0.23,
+    "ExposureCompensation": 0.55,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.2,
+    "FogColor": [
+     56,
+     66,
+     92
+    ],
+    "FogStart": 80,
+    "FogEnd": 200
+   },
+   "bloom": {
+    "Intensity": 0.22,
+    "Size": 24,
+    "Threshold": 1.15
+   },
+   "dof": {
+    "FarIntensity": 0,
+    "FocusDistance": 80,
+    "InFocusRadius": 8,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": 0.03,
+    "Contrast": 0.25,
+    "Saturation": -0.24,
+    "TintColor": [
+     255,
+     234,
+     212
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0.03,
+    "Spread": 0.7
+   },
+   "vignette": 0.85,
+   "rain": {
+    "lighting": {
+     "Brightness": 1.8,
+     "Ambient": [
+      78,
+      80,
+      94
+     ],
+     "OutdoorAmbient": [
+      96,
+      102,
+      118
+     ],
+     "ColorShift_Top": [
+      170,
+      178,
+      190
+     ],
+     "ColorShift_Bottom": [
+      68,
+      80,
+      108
+     ],
+     "ExposureCompensation": 0.3,
+     "ShadowSoftness": 0.75,
+     "FogColor": [
+      156,
+      166,
+      178
+     ],
+     "FogStart": 90,
+     "FogEnd": 520
+    },
+    "bloom": {
+     "Intensity": 0.2,
+     "Threshold": 1.15
+    },
+    "grade": {
+     "Brightness": -0.01,
+     "Contrast": 0.22,
+     "Saturation": -0.36,
+     "TintColor": [
+      226,
+      234,
+      248
+     ]
+    },
+    "sunRays": {
+     "Intensity": 0
+    },
+    "vignette": 0.72
+   }
+  },
+  "arena": {
+   "about": "The Arena, a stage of its own behind portals: the town's sun and bounce with a dimmer sun (Brightness 2), so the open sand under it stays under 0.85 luma; its shade and grade take the town's warmer, gentler values (Contrast 0.25: at 0.4 the bottom third read p5 0), a step darker.",
+   "lighting": {
+    "ClockTime": 15.6,
+    "GeographicLatitude": -6,
+    "Brightness": 2,
+    "Ambient": [
+     140,
+     122,
+     120
+    ],
+    "OutdoorAmbient": [
+     162,
+     152,
+     162
+    ],
+    "ColorShift_Top": [
+     255,
+     186,
+     126
+    ],
+    "ColorShift_Bottom": [
+     226,
+     164,
+     128
+    ],
+    "EnvironmentDiffuseScale": 0.57,
+    "EnvironmentSpecularScale": 0.21,
+    "ExposureCompensation": 0.55,
+    "GlobalShadows": true,
+    "ShadowSoftness": 0.2,
+    "FogColor": [
+     56,
+     66,
+     92
+    ],
+    "FogStart": 80,
+    "FogEnd": 200
+   },
+   "bloom": {
+    "Intensity": 0.22,
+    "Size": 24,
+    "Threshold": 1.15
+   },
+   "dof": {
+    "FarIntensity": 0,
+    "FocusDistance": 80,
+    "InFocusRadius": 8,
+    "NearIntensity": 1
+   },
+   "grade": {
+    "Brightness": -0.01,
+    "Contrast": 0.25,
+    "Saturation": -0.28,
+    "TintColor": [
+     255,
+     234,
+     212
+    ]
+   },
+   "sunRays": {
+    "Intensity": 0.03,
+    "Spread": 0.7
+   },
+   "vignette": 0.85,
+   "rain": {
+    "lighting": {
+     "Brightness": 1.8,
+     "Ambient": [
+      78,
+      80,
+      94
+     ],
+     "OutdoorAmbient": [
+      96,
+      102,
+      118
+     ],
+     "ColorShift_Top": [
+      170,
+      178,
+      190
+     ],
+     "ColorShift_Bottom": [
+      68,
+      80,
+      108
+     ],
+     "ExposureCompensation": 0.3,
+     "ShadowSoftness": 0.75,
+     "FogColor": [
+      156,
+      166,
+      178
+     ],
+     "FogStart": 90,
+     "FogEnd": 520
+    },
+    "bloom": {
+     "Intensity": 0.2,
+     "Threshold": 1.15
+    },
+    "grade": {
+     "Brightness": -0.01,
+     "Contrast": 0.22,
+     "Saturation": -0.36,
+     "TintColor": [
+      226,
+      234,
+      248
+     ]
+    },
+    "sunRays": {
+     "Intensity": 0
+    },
+    "vignette": 0.72
+   }
+  }
+ },
+ "styles": {
+  "about": "Looks laid over every mood by LookApply.resolve. storybook: the painted look the demo's ending turns to. Every value is set by eye.",
+  "storybook": {
+   "overrides": {
+    "*": {
+     "lighting": {
+      "ClockTime": 13.5,
+      "Brightness": 2.2,
+      "ExposureCompensation": 0.25,
+      "ShadowSoftness": 0.6,
+      "EnvironmentDiffuseScale": 0.7,
+      "EnvironmentSpecularScale": 0.1,
+      "Ambient": [
+       128,
+       122,
+       128
+      ],
+      "OutdoorAmbient": [
+       150,
+       146,
+       150
+      ],
+      "ColorShift_Top": [
+       255,
+       240,
+       215
+      ],
+      "ColorShift_Bottom": [
+       120,
+       130,
+       160
+      ]
+     },
+     "atmosphere": {
+      "Density": 0.28,
+      "Offset": 0.2,
+      "Color": [
+       236,
+       226,
+       210
+      ],
+      "Decay": [
+       196,
+       210,
+       232
+      ],
+      "Glare": 0.15,
+      "Haze": 1.6
+     },
+     "bloom": {
+      "Intensity": 0.45,
+      "Size": 48,
+      "Threshold": 0.92
+     },
+     "dof": {
+      "NearIntensity": 0.9,
+      "FarIntensity": 0,
+      "InFocusRadius": 16
+     },
+     "grade": {
+      "Brightness": 0.04,
+      "Contrast": -0.06,
+      "Saturation": 0.08,
+      "TintColor": [
+       255,
+       250,
+       240
+      ]
+     },
+     "sunRays": {
+      "Intensity": 0.03
+     },
+     "vignette": 0.15,
+     "rain": {
+      "lighting": {
+       "Brightness": 1.6,
+       "ExposureCompensation": 0.2,
+       "ColorShift_Top": [
+        226,
+        228,
+        236
+       ]
+      },
+      "bloom": {
+       "Intensity": 0.35
+      },
+      "grade": {
+       "Saturation": -0.05,
+       "TintColor": [
+        238,
+        242,
+        250
+       ]
+      },
+      "sunRays": {
+       "Intensity": 0
+      },
+      "vignette": 0.25
+     }
+    }
+   }
+  }
+ },
+ "images": {
+  "vignette": 87993353376937
+ }
+}

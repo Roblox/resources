@@ -1,0 +1,377 @@
+{
+ "about": "The ids of the pixel kit's material maps (src/materials), which the client preloads before an area shows.",
+ "images": {
+  "ashlar_color": {
+   "hash": "52f44ee73c97a524",
+   "id": 102593173635347
+  },
+  "ashlar_normal": {
+   "hash": "f05f176c67f9e5f6",
+   "id": 119102700981810
+  },
+  "ashlar_rough": {
+   "hash": "f9dee3421fb05cf1",
+   "id": 129217345086350
+  },
+  "brick_color": {
+   "hash": "fbfd3fbf59780bd6",
+   "id": 104570485254582
+  },
+  "brick_normal": {
+   "hash": "c9b01f175babde6d",
+   "id": 114429102256218
+  },
+  "brick_rough": {
+   "hash": "b192864aa700d4c6",
+   "id": 73068460777636
+  },
+  "cobble_color": {
+   "hash": "2307735ee00dd97d",
+   "id": 127295934635160
+  },
+  "cobble_normal": {
+   "hash": "5668038f18a1eaa1",
+   "id": 137501847929254
+  },
+  "cobble_rough": {
+   "hash": "66aadd622975f48d",
+   "id": 118180897493837
+  },
+  "creekbed_color": {
+   "hash": "693708ed30d741f8",
+   "id": 77902529709534
+  },
+  "creekbed_normal": {
+   "hash": "08ab5bac4715669f",
+   "id": 94793501080141
+  },
+  "creekbed_rough": {
+   "hash": "a18972dcc2593ef1",
+   "id": 89847604294096
+  },
+  "drystone_color": {
+   "hash": "e2af8da8a9d9439b",
+   "id": 140290125884394
+  },
+  "drystone_normal": {
+   "hash": "060fa052eaf02876",
+   "id": 94224912272087
+  },
+  "drystone_rough": {
+   "hash": "0631c595d04d061d",
+   "id": 110441250965176
+  },
+  "drystone_soft_color": {
+   "hash": "98a2089dd8a09474",
+   "id": 82124937471365
+  },
+  "drystone_soft_normal": {
+   "hash": "14c3ace8af0a562b",
+   "id": 80674146996440
+  },
+  "drystone_soft_rough": {
+   "hash": "ba55681b74937e2a",
+   "id": 138872540611505
+  },
+  "flagstone_color": {
+   "hash": "b383506bb7f43504",
+   "id": 121057267563734
+  },
+  "flagstone_normal": {
+   "hash": "a749d8fc72b2360e",
+   "id": 82076498733797
+  },
+  "flagstone_rough": {
+   "hash": "db2d54d78675af5c",
+   "id": 137343772256800
+  },
+  "grass_color": {
+   "hash": "5832e2a23a8fc0ce",
+   "id": 113029008166824
+  },
+  "grass_normal": {
+   "hash": "2f6da0a7725010d9",
+   "id": 90037033477440
+  },
+  "grass_rough": {
+   "hash": "1d6d351899a1ecad",
+   "id": 122162496534153
+  },
+  "grass_soft_color": {
+   "hash": "b7aba9c19324911f",
+   "id": 101328269331151
+  },
+  "grass_soft_normal": {
+   "hash": "1c27775c9930381a",
+   "id": 71278653357005
+  },
+  "grass_soft_rough": {
+   "hash": "051899fbe0a7b6fd",
+   "id": 122162496534153
+  },
+  "iron_color": {
+   "hash": "fc1eab22b08b8f64",
+   "id": 86352538730863
+  },
+  "iron_normal": {
+   "hash": "feca7c2b954ca439",
+   "id": 85188853842275
+  },
+  "iron_rough": {
+   "hash": "0f88c532cea36fe2",
+   "id": 99030747206591
+  },
+  "meadow_color": {
+   "hash": "c4629ee8de8bee16",
+   "id": 121002404147938
+  },
+  "meadow_normal": {
+   "hash": "36fb0404fb4cbd6b",
+   "id": 77887005405692
+  },
+  "meadow_rough": {
+   "hash": "051899fbe0a7b6fd",
+   "id": 122162496534153
+  },
+  "meadow_soft_color": {
+   "hash": "c319007a13c51f59",
+   "id": 95549674978350
+  },
+  "meadow_soft_normal": {
+   "hash": "07719fced4325489",
+   "id": 102328878710529
+  },
+  "meadow_soft_rough": {
+   "hash": "051899fbe0a7b6fd",
+   "id": 122162496534153
+  },
+  "path_color": {
+   "hash": "e4d3090d3046dde5",
+   "id": 100695087235130
+  },
+  "path_normal": {
+   "hash": "f899ba25769bdad9",
+   "id": 97681674511174
+  },
+  "path_rough": {
+   "hash": "fe991345f3a5b7f4",
+   "id": 107519189077522
+  },
+  "plaster_color": {
+   "hash": "658e31456f47df61",
+   "id": 132623569113228
+  },
+  "plaster_normal": {
+   "hash": "c3671cc603636380",
+   "id": 131514668043787
+  },
+  "plaster_rough": {
+   "hash": "1cb6534daf791602",
+   "id": 139941783077104
+  },
+  "plaster_soft_color": {
+   "hash": "1bb188fe639932fb",
+   "id": 138908701386095
+  },
+  "plaster_soft_normal": {
+   "hash": "f51c7be45dff19d3",
+   "id": 124649045606260
+  },
+  "plaster_soft_rough": {
+   "hash": "1cb6534daf791602",
+   "id": 139941783077104
+  },
+  "rock_color": {
+   "hash": "97029035a393d2a9",
+   "id": 82492747776274
+  },
+  "rock_normal": {
+   "hash": "4786006e1a0202ac",
+   "id": 136388398085606
+  },
+  "rock_rough": {
+   "hash": "28cb47e6560c2102",
+   "id": 82345939841617
+  },
+  "rockface_color": {
+   "hash": "55a0b911719b640b",
+   "id": 118600550788259
+  },
+  "rockface_normal": {
+   "hash": "c1cda7e00c309b10",
+   "id": 88743633780198
+  },
+  "rockface_rough": {
+   "hash": "5dc16fbf0e275106",
+   "id": 89155389823689
+  },
+  "roof_color": {
+   "hash": "e2c8b508e60daa4a",
+   "id": 140361935674445
+  },
+  "roof_normal": {
+   "hash": "5b28d06dfcce03ac",
+   "id": 117646966390336
+  },
+  "roof_rough": {
+   "hash": "9ed7dc76e0c5d4fa",
+   "id": 97001375944043
+  },
+  "roof_soft_color": {
+   "hash": "9a6b592722093c6f",
+   "id": 133647645142708
+  },
+  "roof_soft_normal": {
+   "hash": "9aac6fb2f6aff9c9",
+   "id": 134070895689618
+  },
+  "roof_soft_rough": {
+   "hash": "9ed7dc76e0c5d4fa",
+   "id": 97001375944043
+  },
+  "sand_color": {
+   "hash": "2cce6f168b77e6e2",
+   "id": 129450186167723
+  },
+  "sand_normal": {
+   "hash": "111e48952d1202da",
+   "id": 92847707406438
+  },
+  "sand_rough": {
+   "hash": "cf4e2af9c87cd2e0",
+   "id": 75592940615908
+  },
+  "slab_color": {
+   "hash": "4535fae998f0f16e",
+   "id": 125049023754989
+  },
+  "slab_normal": {
+   "hash": "c3ca920953a01816",
+   "id": 89876895800778
+  },
+  "slab_rough": {
+   "hash": "18395af86de20feb",
+   "id": 108572398583471
+  },
+  "soil_color": {
+   "hash": "3d2b7d378a2322da",
+   "id": 101874400728280
+  },
+  "soil_normal": {
+   "hash": "699e0e01a7934912",
+   "id": 123525989518420
+  },
+  "soil_rough": {
+   "hash": "36c98e93fb2e6dce",
+   "id": 136620282870323
+  },
+  "stone_color": {
+   "hash": "c2d4848391de2524",
+   "id": 101094557048926
+  },
+  "stone_normal": {
+   "hash": "9191d08e4174f580",
+   "id": 119866172267069
+  },
+  "stone_rough": {
+   "hash": "e5072f038028f569",
+   "id": 132785870879528
+  },
+  "turf_color": {
+   "hash": "03618c57858f5202",
+   "id": 74763304004717
+  },
+  "turf_normal": {
+   "hash": "d18c39eaab7d6dad",
+   "id": 119665561521635
+  },
+  "turf_rough": {
+   "hash": "0884c09b3dab01a2",
+   "id": 132208981239626
+  },
+  "water_color": {
+   "hash": "bf309293ccdc7c70",
+   "id": 74653448708408
+  },
+  "water_normal": {
+   "hash": "376e460935abd86f",
+   "id": 140556713055108
+  },
+  "water_rough": {
+   "hash": "40554838b2b70ff3",
+   "id": 74979237371739
+  },
+  "wood_color": {
+   "hash": "87f0e21042e346f1",
+   "id": 100498917393380
+  },
+  "wood_normal": {
+   "hash": "9d82642030517b66",
+   "id": 98793590089612
+  },
+  "wood_rough": {
+   "hash": "d2da65843cf8f5a4",
+   "id": 127061494259529
+  },
+  "ashlar_soft_color": {
+   "hash": "57c3b2d19ec54488",
+   "id": 93117217211826
+  },
+  "ashlar_soft_normal": {
+   "hash": "1287896156060c28",
+   "id": 137697607895352
+  },
+  "ashlar_soft_rough": {
+   "hash": "56b721eba98320c1",
+   "id": 129217345086350
+  },
+  "iron_soft_color": {
+   "hash": "f3b4504687096070",
+   "id": 106504280767253
+  },
+  "iron_soft_normal": {
+   "hash": "b033168ad7b25145",
+   "id": 123720361722840
+  },
+  "iron_soft_rough": {
+   "hash": "0f88c532cea36fe2",
+   "id": 99030747206591
+  },
+  "slab_soft_color": {
+   "hash": "d82a620cc53eac02",
+   "id": 129678423828948
+  },
+  "slab_soft_normal": {
+   "hash": "c52e71c832d5b073",
+   "id": 137942773661573
+  },
+  "slab_soft_rough": {
+   "hash": "18395af86de20feb",
+   "id": 108572398583471
+  },
+  "stone_soft_color": {
+   "hash": "4442b86d2157961e",
+   "id": 110722067739008
+  },
+  "stone_soft_normal": {
+   "hash": "7833394695aa0070",
+   "id": 79510258957015
+  },
+  "stone_soft_rough": {
+   "hash": "e5072f038028f569",
+   "id": 132785870879528
+  },
+  "wood_soft_color": {
+   "hash": "cfd083c5032d0842",
+   "id": 87223025915808
+  },
+  "wood_soft_normal": {
+   "hash": "d47b80d2a4ff86cf",
+   "id": 95389124716129
+  },
+  "wood_soft_rough": {
+   "hash": "d2da65843cf8f5a4",
+   "id": 127061494259529
+  }
+ }
+}

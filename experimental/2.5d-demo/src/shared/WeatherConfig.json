@@ -1,0 +1,80 @@
+{
+  "about": "The weather: src/server/WeatherServer.luau rolls the showers from this file, and src/client/Weather draws them. Times are in seconds. schedule: a clear spell of gap seconds (rolled between the two numbers) comes before each shower; a shower lasts length seconds with its ramps, never less than two ramps; ramp is how long its sky takes to fill and to clear (the rain comes in over the ramp's second half and is gone at the middle of the last ramp; the mist rises with the rain and clears with the sky); strength (0 to 1) scales a shower's rain, mist, light and wind. wind: the storm's wind in studs a second along X (across the field camera's view, either way) and, as a share of that, along Z; gust is how much harder a gust blows, and gustPeriod the seconds over which a gust comes and goes, about. drop: a rain streak's start speed down, gravity and drag (ParticleEmitter Drag with WindAffectsDrag), so it falls at gravity / drag and moves with the wind. clouds: Terrain's Clouds in a full shower. density, at quality 1: rain streaks a second for each 1,000 square studs of the rain's box around the camera's focus, splashes a second on the ground in view, mist puffs a second, and streaks on the screen. quality: the share of that density drawn (0 to 1); a touch device without a keyboard draws quality.touch, and the local player's WeatherQuality attribute (0 to 1) replaces both. The light in rain is a mood's rain block in Look.json.",
+  "schedule": {
+    "gap": [
+      180,
+      480
+    ],
+    "length": [
+      80,
+      160
+    ],
+    "ramp": 20,
+    "strength": [
+      0.65,
+      1
+    ]
+  },
+  "wind": {
+    "speed": [
+      8,
+      14
+    ],
+    "across": 0.25,
+    "gust": 0.45,
+    "gustPeriod": 4
+  },
+  "drop": {
+    "speed": 30,
+    "gravity": 120,
+    "drag": 3
+  },
+  "clouds": {
+    "Cover": 0.85,
+    "Density": 0.8,
+    "Color": [
+      92,
+      98,
+      110
+    ]
+  },
+  "density": {
+    "streaks": 100,
+    "splashes": 40,
+    "mist": 6,
+    "overlay": 30
+  },
+  "quality": {
+    "default": 1,
+    "touch": 0.6
+  },
+  "sounds": {
+    "about": "Rain and thunder from Roblox's licensed libraries in the Creator Store only (Pro Sound Effects, APM, DistroKid), never uploads of other games' audio, as BattleAudio.json's. An id of 0 plays nothing. rain loops at volume times the rain's level. While the rain's level is at least from, a thunder clip plays every few seconds (rolled between the two numbers of every), at volume times the rain's level.",
+    "rain": {
+      "id": 78612209314364,
+      "name": "Heavier Rain",
+      "creator": "DistrokidOfficial",
+      "volume": 0.5
+    },
+    "thunder": {
+      "volume": 0.7,
+      "every": [
+        12,
+        35
+      ],
+      "from": 0.6,
+      "clips": [
+        {
+          "id": 9116282646,
+          "name": "Lightning Strike Sharp Hissing Crack 3 (SFX)",
+          "creator": "ProSoundEffects"
+        },
+        {
+          "id": 9116282647,
+          "name": "Lightning Strike Sharp Hissing Crack 2 (SFX)",
+          "creator": "ProSoundEffects"
+        }
+      ]
+    }
+  }
+}

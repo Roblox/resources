@@ -1,0 +1,103 @@
+{
+ "about": "The battle UI's images (tools/ui/paint_ui.py): each image's id and the hash it was uploaded from.",
+ "images": {
+  "arrow_gold": {
+   "hash": "7db2adbb6b61fa77",
+   "id": 129395291212105
+  },
+  "badge_ally": {
+   "hash": "b3cab3ab75ed667b",
+   "id": 100555479037711
+  },
+  "badge_foe": {
+   "hash": "1ee0e52e45902c0b",
+   "id": 77297388524799
+  },
+  "band_select": {
+   "hash": "20edf8d36a663f07",
+   "id": 119347266131165,
+   "slice": [
+    15,
+    0,
+    81,
+    42
+   ]
+  },
+  "bracket": {
+   "hash": "b36edf5021a87cb2",
+   "id": 100797751480106
+  },
+  "cursor_hand": {
+   "hash": "8c0e0198c2aa5559",
+   "id": 109483576029920
+  },
+  "cursor_hand_down": {
+   "hash": "9fde7ac794910af6",
+   "id": 77423329555138
+  },
+  "frame_panel": {
+   "hash": "51ab2f36d4a3b52f",
+   "id": 70441893060832,
+   "slice": [
+    42,
+    42,
+    102,
+    102
+   ]
+  },
+  "glow_soft": {
+   "hash": "157494ecdf3c3da1",
+   "id": 108912731373912
+  },
+  "icon_bow": {
+   "hash": "a0d4da0b4e09acbe",
+   "id": 103915840973718
+  },
+  "icon_defend": {
+   "hash": "8e22543c5ebf2323",
+   "id": 86895086133002
+  },
+  "icon_flee": {
+   "hash": "debc784a088c697d",
+   "id": 130016612778876
+  },
+  "icon_potion": {
+   "hash": "a33f2cbff7a46449",
+   "id": 131720437390636
+  },
+  "icon_shield": {
+   "hash": "3b6ba3a92ce409e2",
+   "id": 94936185040004
+  },
+  "icon_skill": {
+   "hash": "b438a08cdda3defc",
+   "id": 107442905367929
+  },
+  "icon_staff": {
+   "hash": "c7cf17c81f3a08a9",
+   "id": 86208900528853
+  },
+  "icon_sword": {
+   "hash": "91220e4b0277a8cc",
+   "id": 80842244341110
+  },
+  "mark_ally": {
+   "hash": "e9cb7d12d35e8d02",
+   "id": 106581210848395
+  },
+  "mark_foe": {
+   "hash": "8e61570911f73fc8",
+   "id": 127189114237541
+  },
+  "plate_banner": {
+   "hash": "e590c41573d8a469",
+   "id": 126843091427992,
+   "slice": [
+    33,
+    0,
+    111,
+    54
+   ]
+  }
+ }
+}

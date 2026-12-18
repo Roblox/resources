@@ -1,0 +1,293 @@
+{
+ "about": "Each battle character's portrait (tools/portrait_crops.py): a square in sheet pixels from the idle pose's first frame's corner, centred across on the face, its eye line `eye` of the way down (one rule for every character); and `figure`, the idle frames' box together in the same pixels. `busts`: each field character's bust for the dialogue box, a square in sheet pixels from its front idle frame's corner, its eye line `eye` of the way down, and `drawn` (art pixels) when a drawn bust replaces it (images.bust_<name>); a speaker's or a class's own bust has `drawn` alone. `speakers`: the bust each story speaker (an Npc) shows. `emblems`: the things' emblems in art pixels (images.emblem_<name>, pre-scaled by `paint`), and `kinds` the emblem of each Interactable Kind. `images`: each uploaded image's id and the hash it was uploaded from.",
+ "busts": {
+  "archer": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "baker_mara": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "cleric": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "farmer": {
+   "drawn": [
+    60,
+    60
+   ],
+   "eye": 0.525,
+   "size": 40,
+   "x": 44,
+   "y": 48
+  },
+  "guild_adventurer": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "innkeeper": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "scholar_rowan": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "smith_garrick": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "steward": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "warrior": {
+   "drawn": [
+    60,
+    60
+   ]
+  },
+  "wizard": {
+   "drawn": [
+    60,
+    60
+   ]
+  }
+ },
+ "characters": {
+  "archer_battle": {
+   "eye": 0.48,
+   "figure": [
+    36,
+    46,
+    90,
+    124
+   ],
+   "size": 50,
+   "x": 43,
+   "y": 43
+  },
+  "cleric_battle": {
+   "eye": 0.48,
+   "figure": [
+    30,
+    44,
+    90,
+    124
+   ],
+   "size": 50,
+   "x": 44,
+   "y": 43
+  },
+  "goblin_bow_battle": {
+   "eye": 0.48,
+   "figure": [
+    38,
+    48,
+    86,
+    124
+   ],
+   "size": 50,
+   "x": 37,
+   "y": 45
+  },
+  "goblin_club_battle": {
+   "eye": 0.48,
+   "figure": [
+    26,
+    44,
+    88,
+    124
+   ],
+   "size": 50,
+   "x": 38,
+   "y": 45
+  },
+  "goblin_mage_battle": {
+   "eye": 0.48,
+   "figure": [
+    38,
+    48,
+    90,
+    124
+   ],
+   "size": 50,
+   "x": 39,
+   "y": 45
+  },
+  "warrior_battle": {
+   "eye": 0.48,
+   "figure": [
+    32,
+    44,
+    90,
+    124
+   ],
+   "size": 50,
+   "x": 37,
+   "y": 39
+  },
+  "wizard_battle": {
+   "eye": 0.48,
+   "figure": [
+    46,
+    42,
+    84,
+    122
+   ],
+   "size": 50,
+   "x": 40,
+   "y": 41
+  }
+ },
+ "emblems": {
+  "anvil": [
+   20,
+   20
+  ],
+  "board": [
+   20,
+   20
+  ],
+  "book": [
+   20,
+   20
+  ],
+  "chest": [
+   20,
+   20
+  ],
+  "sack": [
+   20,
+   20
+  ],
+  "sign": [
+   20,
+   20
+  ],
+  "sparkle": [
+   20,
+   20
+  ],
+  "speech": [
+   20,
+   20
+  ]
+ },
+ "images": {
+  "bust_archer": {
+   "hash": "015cec36a3f37acb",
+   "id": 91841007085717
+  },
+  "bust_baker_mara": {
+   "hash": "9ba88838253435a7",
+   "id": 100602021394046
+  },
+  "bust_cleric": {
+   "hash": "f2af02302843260a",
+   "id": 74928370421736
+  },
+  "bust_farmer": {
+   "hash": "2c199f5bb26112d7",
+   "id": 89977232760578
+  },
+  "bust_guild_adventurer": {
+   "hash": "dabec12d4110049a",
+   "id": 95164673361292
+  },
+  "bust_innkeeper": {
+   "hash": "f4e0f8c46424f748",
+   "id": 124361228398940
+  },
+  "bust_scholar_rowan": {
+   "hash": "f56adb140de88429",
+   "id": 89954978396432
+  },
+  "bust_smith_garrick": {
+   "hash": "c9027a4f56c84397",
+   "id": 114436244781269
+  },
+  "bust_steward": {
+   "hash": "8264c02cf424c690",
+   "id": 96737014853570
+  },
+  "bust_warrior": {
+   "hash": "3658d6fdbbf95115",
+   "id": 110433939958375
+  },
+  "bust_wizard": {
+   "hash": "65b0f942d5a26d59",
+   "id": 94786511002660
+  },
+  "emblem_anvil": {
+   "hash": "dd6247273830fed7",
+   "id": 106806856256956
+  },
+  "emblem_board": {
+   "hash": "2f00e5e6886021c5",
+   "id": 129485028350396
+  },
+  "emblem_book": {
+   "hash": "3af0e8cb8420b793",
+   "id": 82706276889014
+  },
+  "emblem_chest": {
+   "hash": "1eb831b21ac17d12",
+   "id": 72330723730764
+  },
+  "emblem_sack": {
+   "hash": "b8a47d78115b60a1",
+   "id": 105401581922899
+  },
+  "emblem_sign": {
+   "hash": "9cf5eab0d67496c6",
+   "id": 82415807563042
+  },
+  "emblem_sparkle": {
+   "hash": "48eed436f5d770d2",
+   "id": 99815307397715
+  },
+  "emblem_speech": {
+   "hash": "f25fa5ad1659a9a5",
+   "id": 130540490410495
+  }
+ },
+ "kinds": {
+  "chest": "chest",
+  "craft": "anvil",
+  "guild": "board",
+  "pickup": "sack",
+  "reveal": "book",
+  "sign": "sign",
+  "sparkle": "sparkle",
+  "talk": "speech"
+ },
+ "paint": 3,
+ "speakers": {
+  "adventurer": "guild_adventurer",
+  "forge": "smith_garrick",
+  "garrick": "smith_garrick",
+  "innkeeper": "innkeeper",
+  "mara": "baker_mara",
+  "rowan": "scholar_rowan",
+  "steward": "steward"
+ }
+}

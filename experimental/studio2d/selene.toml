@@ -1,0 +1,8 @@
+# The first standard library wins where both define a global: studio2d.yml
+# corrects two Roblox definitions and inherits everything else.
+std = "studio2d+roblox"
+
+[rules]
+# Rebinding a name in a nested scope (`local ok, err = ...` in each branch) is
+# the prevailing idiom here and is not a defect.
+shadowing = "allow"
